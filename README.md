@@ -49,3 +49,7 @@
 定時門票優先：聖家堂、奎爾公園，接著塞維亞王宮、普拉多與辛特拉。高鐵約提前兩個月開始查售票，非保證固定釋票日。
 
 入境說明以[歐盟駐台資訊](https://www.eeas.europa.eu/delegations/taiwan/travel-study_en)、[ETIAS](https://travel-europe.europa.eu/etias)、[EES](https://travel-europe.europa.eu/ees)與[臨時邊境管制](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en)為參考。台灣免簽條件包含護照身分證字號，出發前再次確認 2027 要求；申根內通常無例行查驗，仍須攜帶護照。
+
+## 旅行地圖
+
+[五城旅行地圖](assets/travel-map.svg)：標示五城、日期、住宿晚數、火車及跨境巴士路段。線段為順序示意，不是實際道路或鐵路。國界採 [Natural Earth](https://www.naturalearthdata.com/) 公有領域資料。
