@@ -20,7 +20,7 @@ const cities = [
   "color": "#bacfd7",
   "symbol": "≈",
   "stay": "Baixa／Chiado，優先近地鐵",
-  "intro": "保留辛特拉，在貝倫與老城之間挑喜歡的風景。"
+  "intro": "里斯本（Lisboa）是葡萄牙首都。保留辛特拉，在貝倫與老城之間挑喜歡的風景。"
  },
  {
   "id": "algarve",
