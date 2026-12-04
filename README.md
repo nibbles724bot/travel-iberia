@@ -53,6 +53,7 @@
 
 ## 參考來源
 
+- [Oscar 之前的西葡行程（Wanderlog）](https://wanderlog.com/view/eyhlkhdnsc/trip-to-spain-and-portugal/shared)。
 - [Renfe](https://www.renfe.com/es/en)、[CP](https://www.cp.pt/)、[TAP](https://www.flytap.com/)、[Aena 塞維亞機場](https://www.aena.es/es/sevilla.html)。
 - [科爾多瓦清真寺主教座堂](https://tickets.mezquita-catedraldecordoba.es/)、[阿爾罕布拉宮](https://tickets.alhambra-patronato.es/en/)、[馬德里王宮](https://tickets.patrimonionacional.es/en/)。
 - [修道院官方開放資訊](https://mosteirojeronimos.torrebelem.gov.pt/en/visitar)、[瓷磚博物館官方狀態](https://mnazulejo.gov.pt/museu)、[杜羅採收旅遊資訊](https://www.visitportugal.com/en/content/portugal-vindima-experience)。
