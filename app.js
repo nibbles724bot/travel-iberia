@@ -1,9 +1,9 @@
 const cities = [
-{id:'barcelona',name:'巴塞隆納',en:'BARCELONA',dates:'05.22 — 05.24',nights:3,color:'#d9ad83',symbol:'✺',stay:'Eixample／近地鐵',intro:'高第的曲線、彩色馬賽克，和地中海的第一陣風。'},
-{id:'madrid',name:'馬德里',en:'MADRID',dates:'05.25 — 05.27',nights:3,color:'#f4bd4b',symbol:'☀',stay:'Las Letras／Retiro 周邊',intro:'從美術館到小酒館，慢慢進入西班牙的節奏。'},
-{id:'seville',name:'塞維亞',en:'SEVILLE',dates:'05.28 — 05.30',nights:3,color:'#c7d1af',symbol:'❋',stay:'Santa Cruz／Centro',intro:'在橘樹與磁磚之間，遇見安達魯西亞。'},
-{id:'lisbon',name:'里斯本',en:'LISBON',dates:'05.31 — 06.05',nights:6,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
-{id:'porto',name:'波多',en:'PORTO',dates:'06.06 — 06.11',nights:5,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
+{id:'barcelona',name:'巴塞隆納',en:'BARCELONA',dates:'09.11 — 09.13',nights:3,color:'#d9ad83',symbol:'✺',stay:'Eixample／近地鐵',intro:'高第的曲線、彩色馬賽克，和地中海的第一陣風。'},
+{id:'madrid',name:'馬德里',en:'MADRID',dates:'09.14 — 09.16',nights:3,color:'#f4bd4b',symbol:'☀',stay:'Las Letras／Retiro 周邊',intro:'從美術館到小酒館，慢慢進入西班牙的節奏。'},
+{id:'seville',name:'塞維亞',en:'SEVILLE',dates:'09.17 — 09.19',nights:3,color:'#c7d1af',symbol:'❋',stay:'Santa Cruz／Centro',intro:'在橘樹與磁磚之間，遇見安達魯西亞。'},
+{id:'lisbon',name:'里斯本',en:'LISBON',dates:'09.20 — 09.25',nights:6,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
+{id:'porto',name:'波多',en:'PORTO',dates:'09.26 — 10.01',nights:5,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
 // One entry per calendar day. Arrival and departure days are included.
 const plan = [
  [
@@ -161,10 +161,10 @@ const plan = [
  [
   "porto",
   "最後一天，也要慢慢過",
-  "河畔吃早餐；市場與伴手禮採買改排前一天。",
+  "河畔吃早餐，慢慢整理旅途的回憶。",
   "搭車至 Foz 河海交會處散步。",
   "回市區吃告別晚餐、確認明日航班。",
-  "6/10 為葡萄牙國定假日，商店與市場可能休息；以海邊散步為主，確認餐廳營業。"
+  "宿波多；以海邊散步為主，依天候調整，出門帶件防風外套。"
  ],
  [
   "porto",
@@ -190,7 +190,7 @@ const routeList=document.querySelector('#route-list');
 routeList.innerHTML=cities.map(c=>`<a class="route-stop" href="#itinerary" data-jump="${c.id}"><span class="city-icon" style="background:${c.color}">${c.symbol}</span><span class="city-en">${c.en}</span><strong>${c.name}</strong><span>${c.dates}</span><small>${c.nights} 晚 · ${c.stay}</small></a>`).join('');
 function render(city='all'){
  document.querySelectorAll('[data-city]').forEach(b=>{const on=b.dataset.city===city;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
- document.querySelector('#days').innerHTML=cities.filter(c=>city==='all'||c.id===city).map(c=>`<article class="city-chapter"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${c.nights} NIGHTS</span></div><div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,4,22+i));return `<details><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${photoGallery(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.en+' '+c.stay.split('／')[0])}">查看城市與住宿區地圖 ↗</a></div></details>`}).join('')}</div></article>`).join('');
+ document.querySelector('#days').innerHTML=cities.filter(c=>city==='all'||c.id===city).map(c=>`<article class="city-chapter"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${c.nights} NIGHTS</span></div><div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,8,11+i));return `<details><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${photoGallery(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.en+' '+c.stay.split('／')[0])}">查看城市與住宿區地圖 ↗</a></div></details>`}).join('')}</div></article>`).join('');
 }
 document.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.city)));
 document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>render(a.dataset.jump)));
