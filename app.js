@@ -43,7 +43,7 @@ function budget(){
  let hotelLow=0,hotelHigh=0;
  document.querySelector('#lodging-breakdown').innerHTML=`<table><caption>每城房價 × 晚數 × 房間數，再除以人數</caption><thead><tr><th>城市／晚數</th><th>每房每晚</th><th>每人住宿小計</th></tr></thead><tbody>${cities.map(city=>{const [lo,hi]=hotelRates[city.id][mode],low=lo*city.nights*rooms/n,high=hi*city.nights*rooms/n;hotelLow+=low;hotelHigh+=high;return `<tr><td>${city.name} · ${city.nights} 晚</td><td>${range(lo,hi)}</td><td>${range(low,high)}</td></tr>`;}).join('')}</tbody></table>`;
  let transportLow=0,transportHigh=0;
- document.querySelector('#transport-breakdown').innerHTML=`<table><caption>每人交通估算；不含已計入杜羅一日遊的往返車資</caption><thead><tr><th>路段／項目</th><th>每人費用</th></tr></thead><tbody>${transportCosts.map(([name,type,lo,hi])=>{transportLow+=lo;transportHigh+=hi;return `<tr><td>${name}<small>${type}</small></td><td>${range(lo,hi)}</td></tr>`;}).join('')}<tr><td>法魯→塞維亞跨境巴士<small>規劃值，依實際巴士票價調整</small></td><td>€${money(regional)}</td></tr></tbody></table>`;
+ document.querySelector('#transport-breakdown').innerHTML=`<table><caption>每人交通估算；科爾多瓦以中停成功估，改直達時替換兩段火車及寄放費。杜羅往返車資不重複計入</caption><thead><tr><th>路段／項目</th><th>每人費用</th></tr></thead><tbody>${transportCosts.map(([name,type,lo,hi])=>{transportLow+=lo;transportHigh+=hi;return `<tr><td>${name}<small>${type}</small></td><td>${range(lo,hi)}</td></tr>`;}).join('')}<tr><td>法魯→塞維亞跨境巴士<small>規劃值，依實際巴士票價調整</small></td><td>€${money(regional)}</td></tr></tbody></table>`;
  transportLow+=regional;transportHigh+=regional;
  const meals=[[20,30],[30,40],[40,60]][mode],tickets=[[230,330],[270,380],[340,480]][mode];
  const costs=[[hotelLow,hotelHigh],[meals[0]*19,meals[1]*19],[transportLow,transportHigh],tickets,[douro,douro],[benagil,benagil]];
@@ -56,11 +56,11 @@ function budget(){
  document.querySelector('#trip-reserve-twd').textContent=rateValid&&airValid?`加計 15% 預備金：約 NT$${money(Math.round(low*1.15))}–${money(Math.round(high*1.15))}`:'';
 }
 ['budget-style','travelers','exchange-rate','airfare','regional-flight','douro-tour','benagil-tour'].forEach(id=>document.getElementById(id).addEventListener(id==='budget-style'?'change':'input',budget));budget();
-const tasks=['確認波多進、巴塞隆納出的機票及 9/12／10/1 抵達日','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 18 晚旅宿，優先可取消方案','先訂阿爾罕布拉宮，再約聖家堂、奎爾公園、皇宮與其他門票','確認各段火車、科爾多瓦寄放行李、法魯跨境巴士、杜羅一日遊及貝納吉爾船班','準備旅遊保險、網路、轉接頭與好走的鞋'];
-let checked=[];try{const saved=JSON.parse(localStorage.getItem('iberia-checklist-v7')||'[]');if(Array.isArray(saved))checked=saved.filter(v=>Number.isInteger(v)&&v>=0&&v<tasks.length);}catch{}
+const tasks=['確認波多進、巴塞隆納出的機票及 9/12／10/1 抵達日','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 18 晚可免費取消旅宿，核對取消期限與時區','先訂阿爾罕布拉宮，再約聖家堂、奎爾公園、皇宮與其他門票','確認各段火車、科爾多瓦寄放行李、法魯跨境巴士、杜羅一日遊及貝納吉爾船班','準備旅遊保險、網路、轉接頭與好走的鞋'];
+let checked=[];try{const saved=JSON.parse(localStorage.getItem('iberia-checklist-v8')||'[]');if(Array.isArray(saved))checked=saved.filter(v=>Number.isInteger(v)&&v>=0&&v<tasks.length);}catch{}
 document.querySelector('#checklist').innerHTML=tasks.map((t,i)=>`<label class="check"><input type="checkbox" value="${i}" ${checked.includes(i)?'checked':''}><span>${t}</span></label>`).join('');
 function progress(){document.querySelector('#check-progress').textContent=`已準備 ${document.querySelectorAll('#checklist input:checked').length} / ${tasks.length} 項`;}
-document.querySelector('#checklist').addEventListener('change',()=>{try{localStorage.setItem('iberia-checklist-v7',JSON.stringify([...document.querySelectorAll('#checklist input:checked')].map(i=>Number(i.value))));}catch{}progress();});progress();
+document.querySelector('#checklist').addEventListener('change',()=>{try{localStorage.setItem('iberia-checklist-v8',JSON.stringify([...document.querySelectorAll('#checklist input:checked')].map(i=>Number(i.value))));}catch{}progress();});progress();
 
 let beforePrintCity='all';
 window.addEventListener('beforeprint',()=>{beforePrintCity=document.querySelector('[data-city].active')?.dataset.city||'all';render('all');document.querySelectorAll('details').forEach(d=>d.open=true);});
