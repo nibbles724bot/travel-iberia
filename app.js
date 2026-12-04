@@ -2,8 +2,8 @@ const cities = [
 {id:'barcelona',name:'巴塞隆納',en:'BARCELONA',dates:'09.12 — 09.14',nights:3,color:'#d9ad83',symbol:'✺',stay:'Eixample／近地鐵',intro:'高第的曲線、彩色馬賽克，和地中海的第一陣風。'},
 {id:'madrid',name:'馬德里',en:'MADRID',dates:'09.15 — 09.17',nights:3,color:'#f4bd4b',symbol:'☀',stay:'Las Letras／Retiro 周邊',intro:'從美術館到小酒館，慢慢進入西班牙的節奏。'},
 {id:'seville',name:'塞維亞',en:'SEVILLE',dates:'09.18 — 09.20',nights:3,color:'#c7d1af',symbol:'❋',stay:'Santa Cruz／Centro',intro:'在橘樹與磁磚之間，遇見安達魯西亞。'},
-{id:'lisbon',name:'里斯本',en:'LISBON',dates:'09.21 — 09.26',nights:6,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
-{id:'porto',name:'波多',en:'PORTO',dates:'09.27 — 10.01',nights:4,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
+{id:'lisbon',name:'里斯本',en:'LISBON',dates:'09.21 — 09.25',nights:5,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
+{id:'porto',name:'波多',en:'PORTO',dates:'09.26 — 09.30',nights:4,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
 // One entry per calendar day. Arrival and departure days are included.
 const plan = [
  [
@@ -123,16 +123,8 @@ const plan = [
   "海邊或城市，選喜歡的步調",
   "天氣好搭車前往卡斯凱什，海邊散步。",
   "午餐後慢慢回里斯本，留時間逛 Baixa 與 Chiado。",
-  "回里斯本吃晚餐，早點回旅宿休息。",
+  "回里斯本吃晚餐，整理明天前往波多的行李。",
   "宿里斯本；雨天可改古本基安博物館，疲累可整天留在市區。"
- ],
- [
-  "lisbon",
-  "多留一天，讓里斯本慢下來",
-  "睡晚一點，在 Baixa 與 Chiado 找間咖啡館。",
-  "自由散步、補上喜歡的街區，或在旅宿午休。",
-  "河畔看夕陽，整理明天前往波多的行李。",
-  "新增的放鬆日，不排限時門票；可吸收天氣與前幾天的疲勞。"
  ],
  [
   "porto",
@@ -171,12 +163,20 @@ const plan = [
   "帶一口袋陽光回家",
   "退房，依航班時間前往波多機場。",
   "建議國際線起飛前至少 3 小時抵達，依航空公司要求。",
-  "返程／轉機；抵達出發地日期依實際機票。",
-  "10/1 從波多出發返台；依實際航班，抵達台北可能為 10/2 或之後。9/11–10/1 包含去程飛行日，不代表 10/1 已抵台。"
+  "搭機返台或轉機，在交通途中休息。",
+  "9/30 從波多出發，優先選擇 10/1 抵達台灣的班次；確認轉機等待、行李是否直掛與抵達日期。"
+ ],
+ [
+  "return",
+  "回到台灣，替假期畫下句點",
+  "搭機或轉機途中休息，依航班安排用餐。",
+  "預計抵達桃園機場，辦理入境、領取行李。",
+  "返家休息，調整時差。",
+  "10/1 預留作回程交通與抵台日；實際時間依所訂航班，訂票時確認可在當日抵台。"
  ]
 ];
 // Photos follow each day's named landmarks, including optional alternatives.
-const dayPlaces = [[], ["gothic", "barcelona-cathedral"], ["sagrada", "guell", "gracia"], ["batllo", "mila", "passeig", "barceloneta"], ["sol", "plaza-mayor", "letras"], ["prado", "retiro", "letras"], ["toledo-cathedral", "toledo-jewish", "toledo-view"], ["santa-cruz"], ["alcazar", "seville-cathedral", "giralda"], ["plaza-espana", "maria-luisa", "triana"], [], ["alfama", "lisbon-cathedral", "santa-luzia"], ["jeronimos", "discoveries", "belem", "chiado"], ["pena", "regaleira"], ["cascais", "baixa", "chiado", "gulbenkian"], ["baixa", "chiado"], ["ribeira"], ["sao-bento", "porto-cathedral", "clerigos", "lello", "luis", "morro"], ["gaia", "bolhao", "douro"], ["foz"], []];
+const dayPlaces = [[], ["gothic", "barcelona-cathedral"], ["sagrada", "guell", "gracia"], ["batllo", "mila", "passeig", "barceloneta"], ["sol", "plaza-mayor", "letras"], ["prado", "retiro", "letras"], ["toledo-cathedral", "toledo-jewish", "toledo-view"], ["santa-cruz"], ["alcazar", "seville-cathedral", "giralda"], ["plaza-espana", "maria-luisa", "triana"], [], ["alfama", "lisbon-cathedral", "santa-luzia"], ["jeronimos", "discoveries", "belem", "chiado"], ["pena", "regaleira"], ["cascais", "baixa", "chiado", "gulbenkian"], ["ribeira"], ["sao-bento", "porto-cathedral", "clerigos", "lello", "luis", "morro"], ["gaia", "bolhao", "douro"], ["foz"], [], []];
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 function photoGallery(index){
  const ids=dayPlaces[index]||[];
@@ -187,11 +187,12 @@ function photoGallery(index){
  }).join('')}</div>`;
 }
 const flightChapter={id:'transit',name:'台北出發',en:'TAIPEI · FLIGHT DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/11 留給國際飛行，9/12 抵達巴塞隆納。',stay:'臺灣桃園國際機場'};
+const returnChapter={id:'return',name:'返抵台北',en:'TAIPEI · RETURN DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/30 波多出發，10/1 預留回程交通與抵台。',stay:'臺灣桃園國際機場'};
 const routeList=document.querySelector('#route-list');
 routeList.innerHTML=cities.map(c=>`<a class="route-stop" href="#itinerary" data-jump="${c.id}"><span class="city-icon" style="background:${c.color}">${c.symbol}</span><span class="city-en">${c.en}</span><strong>${c.name}</strong><span>${c.dates}</span><small>${c.nights} 晚 · ${c.stay}</small></a>`).join('');
 function render(city='all'){
  document.querySelectorAll('[data-city]').forEach(b=>{const on=b.dataset.city===city;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
- document.querySelector('#days').innerHTML=[flightChapter,...cities].filter(c=>city==='all'||c.id===city).map(c=>`<article class="city-chapter"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${c.id==='transit'?'FLIGHT DAY':c.nights+' NIGHTS'}</span></div><div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,8,11+i));return `<details><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${photoGallery(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.en+' '+c.stay.split('／')[0])}">${c.id==='transit'?'查看出發機場地圖':'查看城市與住宿區地圖'} ↗</a></div></details>`}).join('')}</div></article>`).join('');
+ document.querySelector('#days').innerHTML=[flightChapter,...cities,returnChapter].filter(c=>city==='all'||c.id===city||(city==='transit'&&c.id==='return')).map(c=>`<article class="city-chapter"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${(c.id==='transit'||c.id==='return')?'FLIGHT DAY':c.nights+' NIGHTS'}</span></div><div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,8,11+i));return `<details><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${photoGallery(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.en+' '+c.stay.split('／')[0])}">${(c.id==='transit'||c.id==='return')?'查看出發機場地圖':'查看城市與住宿區地圖'} ↗</a></div></details>`}).join('')}</div></article>`).join('');
 }
 document.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.city)));
 document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>render(a.dataset.jump)));
@@ -216,7 +217,7 @@ function budget(){
  input.setCustomValidity(valid?'':'請輸入 1 至 20 位旅客');
  document.querySelector('#people-error').textContent=valid?'':'請輸入 1 至 20 的整數人數。';
  if(!valid){['total-twd','trip-total-twd','trip-reserve-twd'].forEach(id=>document.getElementById(id).textContent='');document.querySelector('#total').textContent='—';document.querySelector('#budget-items').innerHTML='';document.querySelector('#room-note').textContent='';return;}
- const amounts=budgets[document.querySelector('#budget-style').value].map((v,i)=>v.map(x=>x*(i===0?19/20:i===1?20/21:1))); // 19 hotel nights, 20 local calendar days
+ const amounts=budgets[document.querySelector('#budget-style').value].map((v,i)=>v.map(x=>x*(i===0?18/20:i===1?19/21:1))); // 18 hotel nights, 19 local calendar days
  const rooms=Math.ceil(n/2);
  const group=amounts.map((v,i)=>v.map(x=>i===0?x*2*rooms:x*n));
  const lower=group.reduce((sum,v)=>sum+v[0],0),upper=group.reduce((sum,v)=>sum+v[1],0);
@@ -226,15 +227,15 @@ function budget(){
  const tripLow=lower/n*rate+airfare,tripHigh=upper/n*rate+airfare;
  document.querySelector('#trip-total-twd').textContent=rateValid&&airfareValid?`約 NT$${money(Math.round(tripLow))}–${money(Math.round(tripHigh))}`:'請確認匯率與機票預算';
  document.querySelector('#trip-reserve-twd').textContent=rateValid&&airfareValid?`另留 15% 預備金後：約 NT$${money(Math.round(tripLow*1.15))}–${money(Math.round(tripHigh*1.15))}`:'';
- document.querySelector('#room-note').textContent=`${n} 人 · ${rooms} 間雙人房 × 19 晚${n%2?'（含 1 間單人入住，按整房估算）':''}`;
- document.querySelector('#budget-items').innerHTML=group.map((v,i)=>`<div><span>${['住宿 · 每人分攤 19 晚','餐飲 · 每人當地 20 天','交通 · 每人','門票與體驗 · 每人'][i]}</span><span class="cost-values"><b>${range(v[0]/n,v[1]/n)}</b><small>${twd(v[0]/n,v[1]/n)}</small></span></div>`).join('');
+ document.querySelector('#room-note').textContent=`${n} 人 · ${rooms} 間雙人房 × 18 晚${n%2?'（含 1 間單人入住，按整房估算）':''}`;
+ document.querySelector('#budget-items').innerHTML=group.map((v,i)=>`<div><span>${['住宿 · 每人分攤 18 晚','餐飲 · 每人當地 19 天','交通 · 每人','門票與體驗 · 每人'][i]}</span><span class="cost-values"><b>${range(v[0]/n,v[1]/n)}</b><small>${twd(v[0]/n,v[1]/n)}</small></span></div>`).join('');
 }
 document.querySelector('#budget-style').addEventListener('change',budget);document.querySelector('#travelers').addEventListener('input',budget);document.querySelector('#exchange-rate').addEventListener('input',budget);document.querySelector('#airfare').addEventListener('input',budget);budget();
-const tasks=['確認巴塞隆納進、波多出的多點進出機票','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 19 晚旅宿，優先可取消方案','預約聖家堂、奎爾公園、塞維亞王宮、普拉多與辛特拉門票','確認跨城火車與塞維亞－里斯本巴士班次','準備旅遊保險、網路、轉接頭與好走的鞋'];
-let checked=[];try{const saved=JSON.parse(localStorage.getItem('iberia-checklist-v4')||'[]');if(Array.isArray(saved))checked=saved.filter(v=>Number.isInteger(v)&&v>=0&&v<tasks.length);}catch{}
+const tasks=['確認巴塞隆納進、波多出的多點進出機票','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 18 晚旅宿，優先可取消方案','預約聖家堂、奎爾公園、塞維亞王宮、普拉多與辛特拉門票','確認跨城火車與塞維亞－里斯本巴士班次','準備旅遊保險、網路、轉接頭與好走的鞋'];
+let checked=[];try{const saved=JSON.parse(localStorage.getItem('iberia-checklist-v5')||'[]');if(Array.isArray(saved))checked=saved.filter(v=>Number.isInteger(v)&&v>=0&&v<tasks.length);}catch{}
 document.querySelector('#checklist').innerHTML=tasks.map((t,i)=>`<label class="check"><input type="checkbox" value="${i}" ${checked.includes(i)?'checked':''}><span>${t}</span></label>`).join('');
 function progress(){document.querySelector('#check-progress').textContent=`已準備 ${document.querySelectorAll('#checklist input:checked').length} / ${tasks.length} 項`;}
-document.querySelector('#checklist').addEventListener('change',()=>{try{localStorage.setItem('iberia-checklist-v4',JSON.stringify([...document.querySelectorAll('#checklist input:checked')].map(i=>Number(i.value))));}catch{}progress();});progress();
+document.querySelector('#checklist').addEventListener('change',()=>{try{localStorage.setItem('iberia-checklist-v5',JSON.stringify([...document.querySelectorAll('#checklist input:checked')].map(i=>Number(i.value))));}catch{}progress();});progress();
 
 let beforePrintCity='all';
 window.addEventListener('beforeprint',()=>{beforePrintCity=document.querySelector('[data-city].active')?.dataset.city||'all';render('all');document.querySelectorAll('details').forEach(d=>d.open=true);});
