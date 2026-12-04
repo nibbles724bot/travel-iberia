@@ -386,3 +386,17 @@
 - 作者：Toni Castillo Quero
 - 授權：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
 - [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg)
+
+## 貝納吉爾海蝕洞
+
+- 本地檔案：`assets/places/benagil.jpg`
+- 作者：Evarusso
+- 授權：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:A_Catedral_de_Benagil.JPG)
+
+## 馬里尼亞海灘
+
+- 本地檔案：`assets/places/marinha.jpg`
+- 作者：Klugschnacker
+- 授權：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Praia_da_Marinha_(2012-09-27),_by_Klugschnacker_in_Wikipedia_(86).JPG)

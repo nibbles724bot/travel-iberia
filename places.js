@@ -603,5 +603,27 @@ const places = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
     "page": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
+  },
+  "benagil": {
+    "name": "貝納吉爾海蝕洞",
+    "title": "Benagil",
+    "image": "assets/places/benagil.jpg",
+    "file": "A Catedral de Benagil.JPG",
+    "author": "Evarusso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Catedral_de_Benagil.JPG",
+    "page": "https://en.wikipedia.org/wiki/Benagil"
+  },
+  "marinha": {
+    "name": "馬里尼亞海灘",
+    "title": "Praia da Marinha",
+    "image": "assets/places/marinha.jpg",
+    "file": "Praia_da_Marinha_(2012-09-27),_by_Klugschnacker_in_Wikipedia_(86).JPG",
+    "author": "Klugschnacker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Praia_da_Marinha_(2012-09-27),_by_Klugschnacker_in_Wikipedia_(86).JPG",
+    "page": "https://en.wikipedia.org/wiki/Praia_da_Marinha"
   }
 };
