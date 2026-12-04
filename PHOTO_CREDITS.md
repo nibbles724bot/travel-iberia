@@ -1,6 +1,6 @@
 # 景點照片與授權
 
-照片來源為 Wikimedia Commons。前端以 object-fit 顯示縮圖；點開可查看完整比例。照片著作權及授權歸各原作者，未修改原始下載檔案內容。
+來源為 Wikimedia Commons。前端縮圖使用 object-fit；點開可見完整比例。照片權利與授權歸各原作者，未修改下載檔案內容。
 
 ## 太陽門廣場
 
@@ -372,3 +372,17 @@
 - 作者：Andrew
 - 授權：[CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/)
 - [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Via_Barcelona_Casa_Mil%C3%A0.JPG)
+
+## 馬德里王宮
+
+- 本地檔案：`assets/places/royal-madrid.jpg`
+- 作者：Tim Adams
+- 授權：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg)
+
+## 科爾多瓦清真寺主教座堂
+
+- 本地檔案：`assets/places/cordoba-mosque.jpg`
+- 作者：Toni Castillo Quero
+- 授權：[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg)

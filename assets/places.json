@@ -581,5 +581,27 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Via_Barcelona_Casa_Mil%C3%A0.JPG",
     "page": "https://en.wikipedia.org/wiki/Passeig_de_Gr%C3%A0cia"
+  },
+  "royal-madrid": {
+    "name": "馬德里王宮",
+    "title": "Royal Palace of Madrid",
+    "image": "assets/places/royal-madrid.jpg",
+    "file": "Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+    "author": "Tim Adams",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg",
+    "page": "https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid"
+  },
+  "cordoba-mosque": {
+    "name": "科爾多瓦清真寺主教座堂",
+    "title": "Mosque–Cathedral of Córdoba",
+    "image": "assets/places/cordoba-mosque.jpg",
+    "file": "Mezquita_de_Córdoba_desde_el_aire_(Córdoba,_España).jpg",
+    "author": "Toni Castillo Quero",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+    "page": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"
   }
 }

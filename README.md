@@ -2,55 +2,64 @@
 
 線上網站：[小兔的伊比利假期](https://nibbles724bot.github.io/travel-iberia)
 
-繁體中文的西班牙、葡萄牙 21 天旅行手帳網站，建議日期 **2027/9/11–10/1**（含來回飛行，18 晚旅宿＋2 晚國際交通）。巴塞隆納 3 晚 → 馬德里 3 晚 → 塞維亞 3 晚 → 里斯本 5 晚 → 波多 4 晚。9/11 台北出發、9/12 抵達巴塞隆納；9/30 從波多返程，預計 10/1 抵台，訂票時確認抵達日期。
+「伊比利」來自伊比利半島（Iberian Peninsula），西班牙與葡萄牙就位於這個半島上。繁體中文旅行手帳，以簡潔配色與原創小兔插畫呈現。
 
-簡潔配色，搭配本專案原創 SVG 小兔與建築插畫。無外部字型、追蹤碼或執行期依賴。
+## 目前路線：葡萄牙進、西班牙出
 
-## 使用
+**2027/9/11–10/1，含來回交通共 21 天，18 晚旅宿＋2 晚交通。**
 
-- `npm run dev`：在 http://localhost:5173 預覽（需 Python 3）。
-- `npm run check`：檢查 JavaScript 語法（需 Node.js）。
-- `npm run build`：輸出 `dist/`，可部署至任意靜態網站服務。
+| 目的地 | 日期 | 晚數 |
+|---|---|---:|
+| 台北出發／轉機 | 9/11 | 國際交通 |
+| 波多 | 9/12–9/14 | 3 |
+| 里斯本 | 9/15–9/18 | 4 |
+| 塞維亞 | 9/19–9/21 | 3 |
+| 格拉納達 | 9/22–9/23 | 2 |
+| 馬德里 | 9/24–9/26 | 3 |
+| 巴塞隆納 | 9/27–9/29 | 3 |
+| 巴塞隆納返程／預計抵台 | 9/30–10/1 | 國際交通 |
 
-城市篩選、每日景點照片與放大檢視、每日展開行程、依人數計算的三種預算試算與瀏覽器本機儲存的行前清單。清單不會跨裝置同步。列印時自動展開全部 21 天行程，完成後恢復原城市篩選。
+- 9/14：杜羅河谷正式一日遊，取代 Foz 海邊散步。預約含往返車、酒莊的團，午餐／遊船依團型；採收及踩葡萄活動不保證舉辦。
+- 9/19：里斯本→塞維亞優先比較直飛，空中估約 1 小時；整段含接駁與報到預留約 4–6 小時。巴士為備案。抵達日休息。
+- 9/22：塞維亞→科爾多瓦→格拉納達，清真寺主教座堂中停。先核對兩段車班、行李寄放及入場時間，不適合中停時直接前往格拉納達。
+- 9/23：阿爾罕布拉宮／納斯里德宮優先訂票，再鎖定旅宿與車票。
+- 9/24：格拉納達早班車到馬德里；只有抵達、寄放行李後仍有充足時間才預約午後皇宮，否則改外觀。
+- 9/26：托雷多為週日，上午先逛老城，大教堂依午後開放時段。
+- 葡萄牙國家瓷磚博物館僅列候選；官方目前有整修資訊，2027 重開時間待確認。可在 9/16 替代部分阿爾法瑪行程，不額外加塞。
 
-## 部署
+## 執行與部署
 
-已提供 GitHub Pages Actions workflow。儲存庫 Settings → Pages → Source 選擇 **GitHub Actions**，推送 main 後即可部署。不需要 npm install。相對資源路徑支援 `/travel-iberia/` 子目錄。
+- `npm run dev`：Python 3 靜態伺服器，http://localhost:5173。
+- `npm run check`：JavaScript 語法檢查。
+- `npm run build`：重建 SVG 旅行地圖，輸出 `dist/`。需 Node.js，無執行期外部依賴。
+- GitHub Pages：Settings → Pages → Source 選擇 GitHub Actions。
 
-## 規劃依據
+`trip-data.js` 集中管理城市、每日行程、照片對應、步行估計、預約提醒、旅宿房價與交通費用。`app.js` 處理篩選、展開、照片放大、清單及計算。清單儲存在瀏覽器本機，不跨裝置同步。列印會展開所有行程。
 
-資訊查核日期：2026/11/26。交通時數與預算是自主規劃估計，並非 2027 保證班次或即時報價。
+## 預算計算
 
-- [Renfe](https://www.renfe.com/es/en)：西班牙城際鐵路。
-- [CP](https://www.cp.pt/)：里斯本–波多鐵路，實際起訖站依訂票確認。
-- [ALSA](https://www.alsa.com/en/coach/seville-lisbon)：塞維亞–里斯本沒有直達火車；巴士約 6–7 小時，部分班次更久，另計兩端接駁。可選日間／夜間巴士或比較航班。本行程採日間移動，9/21 抵達後只入住、用餐與休息，不排景點。若改夜車需同步調整前晚住宿與清晨休息；葡萄牙慢 1 小時，須換算實際耗時。2027 班次待開賣核對。
-- [阿爾罕布拉官方參觀提醒](https://tickets.alhambra-patronato.es/en/helpful-tips/)：提早預約、具名票券、證件與納斯里德宮時段。
-- [塞維亞王宮](https://www.alcazarsevilla.org/)、[辛特拉宮殿](https://www.parquesdesintra.pt/en/)：門票與開放情形以官方公布為準。
+**餐飲一律按當地 19 天，住宿一律按 18 晚。**
 
-預算支援 1–20 人，顯示每人歐元與約當台幣預算。住宿以雙人房計，每房基礎費用為原本每人分攤費用的兩倍；房間數為人數除以二向上取整，單數的最後一位按整房費用估算。涵蓋 18 晚住宿與 當地 19 天餐飲，國際機票另以可調整台幣欄位計入每人總額，不含保險、購物，另備 15% 彈性金。入境規定依旅客國籍至官方查核。
+- 住宿依每個城市的每房每晚區間 × 該城晚數 × 房間數，再除以人數。提供經濟、中價、精品三種規劃值，不採全程平均房價。房間數為人數／2 向上取整，單數最後一位按整房計。
+- 交通分列每段高鐵／火車、里斯本→塞維亞機票、機場接駁、市區交通、托雷多與辛特拉近郊交通及科爾多瓦寄放行李。
+- 跨境機票預設 €120／人，可調整；接駁另列。杜羅團預設 €120／人，可調整，往返車資不重複計入交通表。若團費含午餐，餐飲估計保留作彈性額度。
+- 台北→波多、巴塞隆納→台北的多點進出國際機票暫抓 NT$35,000／人，為可編輯規劃值，非即時報價。
+- 每人總額 = 每人當地歐元費用（含跨境機票及杜羅團）× 自訂匯率＋每人國際機票台幣。另顯示加計 15% 預備金。未計購物及旅遊保險。
+- 匯率預設 1 EUR = 36.20 TWD，可調整，不即時抓取；未含換匯或刷卡手續費。
 
+## 每日體力及預約
 
-## 景點照片
+每天附估計步行公里數、坡度／階梯及體力等級；屬規劃估計，依旅宿位置、接駁與參觀範圍調整。重要付費景點附建議入場日期、官方連結、估計停留及休館提醒，均未標示為已預約。2027 班次、開放及票價須預訂時重新確認。
 
-景點照片儲存在 `assets/places/`，避免依賴外部圖片即時載入。每張照片保留原作者、授權與 Wikimedia Commons 來源，可在照片下方或放大視窗查看；完整清單見 [圖片授權](PHOTO_CREDITS.md)。`places.js` 為前端資料，`assets/places.json` 為可讀原始資料。
+## 參考來源
 
-新增巴塞隆納：聖家堂、奎爾公園與高第建築。官方預約：[聖家堂](https://sagradafamilia.org/en/tickets)、[奎爾公園](https://parkguell.barcelona/en/buy-tickets/)。
+- [Renfe](https://www.renfe.com/es/en)、[CP](https://www.cp.pt/)、[TAP](https://www.flytap.com/)、[Aena 塞維亞機場](https://www.aena.es/es/sevilla.html)。
+- [科爾多瓦清真寺主教座堂](https://tickets.mezquita-catedraldecordoba.es/)、[阿爾罕布拉宮](https://tickets.alhambra-patronato.es/en/)、[馬德里王宮](https://tickets.patrimonionacional.es/en/)。
+- [修道院官方開放資訊](https://mosteirojeronimos.torrebelem.gov.pt/en/visitar)、[瓷磚博物館官方狀態](https://mnazulejo.gov.pt/museu)、[杜羅採收旅遊資訊](https://www.visitportugal.com/en/content/portugal-vindima-experience)。
+- [歐盟駐台旅行資訊](https://www.eeas.europa.eu/delegations/taiwan/travel-study_en)、[ETIAS](https://travel-europe.europa.eu/etias)、[EES](https://travel-europe.europa.eu/ees)、[申根臨時邊境管制](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en)。
 
-台幣試算：每人總額與費用明細皆顯示約當 NT$。預設以 1 EUR = 36.20 TWD 作規劃參考，可在頁面調整匯率；不即時抓取匯率，未含換匯／刷卡手續費。[匯率參考](https://api.exchangerate.guru/eur/twd/)。
+## 地圖與照片
 
-## 五城慢旅行與行前確認
+[旅行地圖 SVG](assets/travel-map.svg) · [PNG](assets/travel-map.png)。路線為旅行順序示意，非實際交通道路；國界採 Natural Earth 公有領域資料。`scripts/render-travel-map.mjs` 由行程資料生成 SVG。
 
-刪除格拉納達，保留 21 天 18 晚：巴塞隆納 3 晚、馬德里 3 晚、塞維亞 3 晚、里斯本 5 晚、波多 4 晚。9/21 為跨境移動及休息日。將原馬德里緩衝日移為去程飛行日、里斯本自由日移為回程抵台日，9/29 保留海邊散步。格拉納達門票說明僅保留為恢復該城時的選讀。
-
-國際機票暫抓每人 NT$35,000，假設台北出發、巴塞隆納進／波多出，僅為可編輯規劃值，不是即時票價。每人總額 = 每人當地歐元費用 × 自訂匯率 + 每人機票台幣。另顯示加計 15% 預備金的總額；不顯示整團總額。
-
-定時門票優先：聖家堂、奎爾公園，接著塞維亞王宮、普拉多與辛特拉。高鐵約提前兩個月開始查售票，非保證固定釋票日。
-
-入境說明以[歐盟駐台資訊](https://www.eeas.europa.eu/delegations/taiwan/travel-study_en)、[ETIAS](https://travel-europe.europa.eu/etias)、[EES](https://travel-europe.europa.eu/ees)與[臨時邊境管制](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area/temporary-reintroduction-border-control_en)為參考。台灣免簽條件包含護照身分證字號，出發前再次確認 2027 要求；申根內通常無例行查驗，仍須攜帶護照。
-
-## 旅行地圖
-
-[五城旅行地圖](assets/travel-map.svg)：標示五城、日期、住宿晚數、火車及跨境巴士路段。線段為順序示意，不是實際道路或鐵路。國界採 [Natural Earth](https://www.naturalearthdata.com/) 公有領域資料。
-
-住宿分配：巴塞隆納 9/12–9/14（3 晚）、馬德里 9/15–9/17（3 晚）、塞維亞 9/18–9/20（3 晚）、里斯本 9/21–9/25（5 晚）、波多 9/26–9/29（4 晚），9/30 退房返程、預計 10/1 抵台。18 晚住宿與當地 19 天餐飲依原方案比例估算。
+照片儲存在 `assets/places/`，每張照片附原作者、授權與 Wikimedia Commons 來源。[完整圖片授權](PHOTO_CREDITS.md)；`places.js` 為前端資料，`assets/places.json` 為原始資料。
