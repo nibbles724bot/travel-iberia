@@ -1,9 +1,9 @@
 const cities = [
 {id:'barcelona',name:'巴塞隆納',en:'BARCELONA',dates:'09.11 — 09.13',nights:3,color:'#d9ad83',symbol:'✺',stay:'Eixample／近地鐵',intro:'高第的曲線、彩色馬賽克，和地中海的第一陣風。'},
-{id:'madrid',name:'馬德里',en:'MADRID',dates:'09.14 — 09.16',nights:3,color:'#f4bd4b',symbol:'☀',stay:'Las Letras／Retiro 周邊',intro:'從美術館到小酒館，慢慢進入西班牙的節奏。'},
-{id:'seville',name:'塞維亞',en:'SEVILLE',dates:'09.17 — 09.19',nights:3,color:'#c7d1af',symbol:'❋',stay:'Santa Cruz／Centro',intro:'在橘樹與磁磚之間，遇見安達魯西亞。'},
-{id:'lisbon',name:'里斯本',en:'LISBON',dates:'09.20 — 09.25',nights:6,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
-{id:'porto',name:'波多',en:'PORTO',dates:'09.26 — 10.01',nights:5,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
+{id:'madrid',name:'馬德里',en:'MADRID',dates:'09.14 — 09.17',nights:4,color:'#f4bd4b',symbol:'☀',stay:'Las Letras／Retiro 周邊',intro:'從美術館到小酒館，慢慢進入西班牙的節奏。'},
+{id:'seville',name:'塞維亞',en:'SEVILLE',dates:'09.18 — 09.20',nights:3,color:'#c7d1af',symbol:'❋',stay:'Santa Cruz／Centro',intro:'在橘樹與磁磚之間，遇見安達魯西亞。'},
+{id:'lisbon',name:'里斯本',en:'LISBON',dates:'09.21 — 09.26',nights:6,color:'#bacfd7',symbol:'≈',stay:'Baixa／Chiado，優先近地鐵',intro:'電車、蛋塔和海風，給城市留多一點時間。'},
+{id:'porto',name:'波多',en:'PORTO',dates:'09.27 — 10.01',nights:4,color:'#e7cb83',symbol:'♡',stay:'Bolhão／Aliados',intro:'在杜羅河畔，替這趟假期寫下最後一頁。'}];
 // One entry per calendar day. Arrival and departure days are included.
 const plan = [
  [
@@ -51,8 +51,16 @@ const plan = [
   "托雷多，一頁中世紀",
   "火車往返托雷多；先走老城與大教堂。",
   "午餐後慢逛猶太區，體力允許再去觀景台。",
-  "回馬德里整理行李。",
+  "回馬德里吃晚餐，早點休息。",
   "托雷多當日來回；預留車站至老城接駁。"
+ ],
+ [
+  "madrid",
+  "馬德里的留白，再多留一天",
+  "睡晚一點，在主廣場附近找間咖啡館吃早餐。",
+  "老城街巷慢逛，或再去麗池公園坐坐，留一段午休。",
+  "Las Letras 文學區晚餐，整理隔天前往塞維亞的行李。",
+  "新增的緩衝日，不安排限時門票；托雷多來回後有一天可放慢腳步。"
  ],
  [
   "seville",
@@ -152,14 +160,6 @@ const plan = [
  ],
  [
   "porto",
-  "波多的留白，一整天交給自己",
-  "在 Bolhão 市場慢慢吃早餐，逛街採買。",
-  "河畔喝咖啡，或選一處喜歡的景點重訪。",
-  "找一間小餐館吃晚餐，提早回旅宿休息。",
-  "新增的放鬆日；想去杜羅河谷可整天改一日團，需另訂，不與市區行程硬塞同一天。"
- ],
- [
-  "porto",
   "最後一天，也要慢慢過",
   "河畔吃早餐，慢慢整理旅途的回憶。",
   "搭車至 Foz 河海交會處散步。",
@@ -176,7 +176,7 @@ const plan = [
  ]
 ];
 // Photos follow each day's named landmarks, including optional alternatives.
-const dayPlaces = [["gothic", "barcelona-cathedral"], ["sagrada", "guell", "gracia"], ["batllo", "mila", "passeig", "barceloneta"], ["sol", "plaza-mayor", "letras"], ["prado", "retiro", "letras"], ["toledo-cathedral", "toledo-jewish", "toledo-view"], ["santa-cruz"], ["alcazar", "seville-cathedral", "giralda"], ["plaza-espana", "maria-luisa", "triana"], [], ["alfama", "lisbon-cathedral", "santa-luzia"], ["jeronimos", "discoveries", "belem", "chiado"], ["pena", "regaleira"], ["cascais", "baixa", "chiado", "gulbenkian"], ["baixa", "chiado"], ["ribeira"], ["sao-bento", "porto-cathedral", "clerigos", "lello", "luis", "morro"], ["gaia", "bolhao"], ["bolhao", "ribeira", "douro"], ["foz"], []];
+const dayPlaces = [["gothic", "barcelona-cathedral"], ["sagrada", "guell", "gracia"], ["batllo", "mila", "passeig", "barceloneta"], ["sol", "plaza-mayor", "letras"], ["prado", "retiro", "letras"], ["toledo-cathedral", "toledo-jewish", "toledo-view"], ["plaza-mayor", "retiro", "letras"], ["santa-cruz"], ["alcazar", "seville-cathedral", "giralda"], ["plaza-espana", "maria-luisa", "triana"], [], ["alfama", "lisbon-cathedral", "santa-luzia"], ["jeronimos", "discoveries", "belem", "chiado"], ["pena", "regaleira"], ["cascais", "baixa", "chiado", "gulbenkian"], ["baixa", "chiado"], ["ribeira"], ["sao-bento", "porto-cathedral", "clerigos", "lello", "luis", "morro"], ["gaia", "bolhao", "douro"], ["foz"], []];
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 function photoGallery(index){
  const ids=dayPlaces[index]||[];
