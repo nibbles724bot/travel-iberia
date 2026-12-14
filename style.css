@@ -252,3 +252,12 @@ header:before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;trans
  .route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources,.budget-section{border:0;border-radius:0;padding:16px 0;margin:0}
  .budget-paper{box-shadow:none;position:static}
 }
+
+/* App-style pages */
+@media screen{.page-off{display:none!important}}
+[data-page]:not(.page-off){animation:page-in .28s ease-out}
+@keyframes page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body:not([data-view="home"]) main{padding-top:8px;min-height:calc(100dvh - 200px)}
+.mainnav a.on{background:var(--sun);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+@media(max-width:700px){.tabbar{grid-template-columns:repeat(6,1fr);gap:2px}.tabbar svg{width:23px;height:23px}}
+@media(prefers-reduced-motion:reduce){[data-page]:not(.page-off){animation:none}}

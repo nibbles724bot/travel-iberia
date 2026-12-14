@@ -82,15 +82,18 @@ document.querySelector('#days').addEventListener('click',event=>{
 document.querySelector('#photo-close').addEventListener('click',()=>photoDialog.close());
 photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close();});
 
-// Mobile tab bar: highlight the section currently in view.
-const tabLinks=[...document.querySelectorAll('.tabbar [data-tab]')];
-const tabSections=tabLinks.map(a=>document.getElementById(a.dataset.tab)).filter(Boolean);
-let tabFrame=0;
-function syncTabs(){
- tabFrame=0;const line=innerHeight*.35;let current=tabSections[0]?.id;
- for(const s of tabSections)if(s.getBoundingClientRect().top<=line)current=s.id;
- if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)current=tabSections.at(-1)?.id;
- tabLinks.forEach(a=>{const on=a.dataset.tab===current;a.classList.toggle('on',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current');});
+// App-style pages: each nav button shows only its own page.
+const pages=[...document.querySelectorAll('[data-page]')];
+const pageNames=new Set(pages.map(p=>p.dataset.page));
+const navLinks=[...document.querySelectorAll('.mainnav a,.tabbar a')];
+function showPage(){
+ const id=decodeURIComponent(location.hash.slice(1));
+ let page='home',target=null;
+ if(pageNames.has(id))page=id;
+ else if(id){target=document.getElementById(id);const host=target?.closest('[data-page]');if(host)page=host.dataset.page;else target=null;}
+ pages.forEach(p=>p.classList.toggle('page-off',p.dataset.page!==page));
+ document.body.dataset.view=page;
+ navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+page;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
+ if(target)requestAnimationFrame(()=>target.scrollIntoView({behavior:'instant'}));else scrollTo({top:0,behavior:'instant'});
 }
-addEventListener('scroll',()=>{if(!tabFrame)tabFrame=requestAnimationFrame(syncTabs);},{passive:true});
-addEventListener('resize',syncTabs);syncTabs();
+addEventListener('hashchange',showPage);showPage();
