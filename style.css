@@ -29,3 +29,220 @@
 @media(max-width:700px){.ticket-entry{padding:20px}.ticket-heading h5{font-size:17px}.ticket-entry dl>div{grid-template-columns:1fr;gap:4px;margin-bottom:16px}.ticket-entry dt{font-size:12px}.ticket-entry dd{font-size:14px}.ticket-entry dd span{font-size:13px}.ticket-list{gap:14px}}
 
 .weather-scroll{overflow-x:auto;margin:24px 0;border-top:1px solid var(--ink)}.weather-table{width:100%;border-collapse:collapse;min-width:560px;font-size:14px;text-align:left}.weather-table caption{text-align:left;font-size:12px;color:var(--muted);padding:12px 0}.weather-table th,.weather-table td{padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:middle}.weather-table thead th{font-size:12px;color:var(--muted);font-weight:500;white-space:nowrap}.weather-table tbody th{font-weight:500;min-width:145px}.weather-table small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.weather-table td strong{color:var(--orange);font-size:21px}.weather-table td:nth-child(3){font-size:18px}.weather-section .weather-method{font-size:12px;color:var(--muted);line-height:1.8}.weather-table a{text-decoration:underline;text-underline-offset:4px}
+
+/* ============================================================
+   Cute theme · 小兔旅行手帳
+   Azulejo blue, Seville orange, bunny-cheek pink and sunshine.
+   Chunky "sticker" outlines are kept for the things you press.
+   ============================================================ */
+:root{--paper:#f3f7ff;--ink:#2b3a67;--orange:#f2803a;--muted:#66709a;--line:#dbe4f6;--pink:#ff9fb6;--pink-soft:#ffe6ec;--sun:#ffd46b;--sun-soft:#fff4d4;--mint:#8fd6c0;--mint-soft:#e3f6ef;--sky-soft:#e8f0ff;--card:#fff;--round:"Huninn","Nunito","PingFang TC","Microsoft JhengHei",sans-serif}
+html{scroll-padding-top:110px}
+body{background-color:var(--paper);background-image:radial-gradient(#d9e4fa 1.6px,transparent 1.7px);background-size:24px 24px;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4,h5,.brand,.button,.filters button,.day-title,.route-stop strong,.budget-paper>strong,.trip-total>strong,.chapter-heading h3,summary{font-family:var(--round)}
+h1,h2,h3,h4,h5{font-weight:400;letter-spacing:.02em}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:10px}
+.eyebrow{display:inline-block;font-family:"Nunito",sans-serif;font-weight:800;font-size:10.5px;letter-spacing:.1em;color:var(--ink);background:var(--sun-soft);border:1.5px solid #f3d892;border-radius:999px;padding:3px 12px}
+.eyebrow i{background:var(--pink)}
+
+/* Header: a floating sticker bar */
+header{position:sticky;top:12px;z-index:20;max-width:1240px;min-height:66px;margin:12px auto 0;padding:0 14px 0 22px;background:#fffffff2;border:2px solid var(--ink);border-radius:999px;box-shadow:0 4px 0 var(--ink);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brand{font-size:17px;font-weight:400}
+.brand img{width:30px;height:auto;transition:transform .3s}
+.brand:hover img{transform:rotate(-10deg)}
+.brand span{font-family:"Nunito",sans-serif;font-weight:800;color:var(--muted)}
+nav{gap:6px}
+nav a{padding:7px 14px;border-radius:999px;font-weight:600}
+nav a:hover{color:var(--ink);background:var(--sun-soft)}
+.print{border:2px solid var(--ink);background:var(--pink-soft);font-weight:600}
+.print:hover{background:var(--pink)}
+
+/* Hero */
+.hero h1{font-size:clamp(38px,4.4vw,64px);line-height:1.35;font-weight:400}
+.hero .orange{color:var(--orange);background:linear-gradient(transparent 62%,var(--sun-soft) 62%);border-radius:6px}
+.hero-copy>p{color:var(--muted)}
+.hero-copy>.name-note{background:#fff;border:1.5px dashed #c9d6f1;border-radius:18px;padding:12px 16px}
+.button{border-radius:999px;background:var(--orange);color:#fff;border:2px solid var(--ink);box-shadow:0 4px 0 var(--ink);padding:13px 22px 13px 26px;font-size:16px;gap:14px;transition:transform .12s,box-shadow .12s}
+.button:hover{background:#ff8f48}
+.button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.button span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;color:var(--orange);font-size:18px;line-height:1}
+.hero-meta{gap:8px}
+.hero-meta span,.hero-meta span+span{border:0;padding:5px 12px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:600}
+.hero-art{isolation:isolate}
+.hero-art:before{content:"";position:absolute;inset:6% 4% 4% 6%;z-index:-1;background:var(--sun-soft);border-radius:58% 42% 50% 50%/48% 55% 45% 52%}
+.art-note{font-family:var(--round);font-style:normal;color:var(--orange)}
+.stamp{border:2px dashed var(--pink);background:#fff;color:#e2678a;font-family:var(--round);font-style:normal}
+
+/* Sections become soft pages in the journal */
+.route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources{background:var(--card);border:2px solid var(--line);border-radius:32px;padding:44px 48px;margin-top:24px;margin-bottom:24px}
+.route-section,.comparison-section,.heat-note,.sources{border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.candidate-section{padding-top:36px;padding-bottom:36px}
+.section-intro{margin-bottom:30px}
+h2{font-size:34px}
+.note{background:var(--sun-soft);border-radius:18px;color:#6d6136}
+
+/* Route: stickers on a dotted path */
+.route-line:before{border-top:2px dashed #c3d0ec}
+.city-icon{border:2px solid var(--ink);outline:0;box-shadow:0 3px 0 var(--ink);color:var(--ink)}
+.route-stop{transition:transform .15s}
+.route-stop:hover{transform:translateY(-3px)}
+.route-stop strong{font-weight:400}
+.travel-map img{border:2px solid var(--line);border-radius:24px}
+
+/* Filters: candy chips */
+.filters button{background:#fff;border:2px solid var(--line);font-weight:600;padding:8px 18px;transition:background .15s}
+.filters button:hover{background:var(--sky-soft)}
+.filters button.active{background:var(--sun);color:var(--ink);border-color:var(--ink);box-shadow:0 3px 0 var(--ink)}
+
+/* Day list: rounded cards in each city chapter */
+.chapter-heading{border-radius:24px;background:var(--sky-soft);padding:18px 22px}
+.chapter-icon{border:2px solid var(--ink);color:var(--ink)}
+.chapter-heading h3{font-weight:400}
+.night-tag{background:#fff;border-radius:999px;padding:4px 12px;font-weight:700}
+.day-list{display:grid;gap:10px;margin-top:12px}
+.city-chapter details{border:2px solid var(--line);border-radius:22px;background:#fff;overflow:hidden;transition:border-color .15s}
+.city-chapter details[open]{border-color:#c3d0ec;background:#fbfcff}
+summary{padding:12px 18px 12px 12px;border-radius:20px}
+summary:hover{background:var(--sun-soft)}
+.day-thumbnail{border-radius:16px}
+.travel-thumbnail{background:var(--sun-soft);color:var(--orange)}
+.day-num{color:var(--orange);font-family:"Nunito",sans-serif;font-weight:800}
+.expand{flex-shrink:0;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink-soft);color:#d65a7e;font-size:18px;transition:transform .2s,background .2s}
+details[open]>summary .expand{background:var(--pink);color:#fff}
+.day-detail{padding:8px 22px 24px}
+.day-detail b{display:inline-block;background:var(--pink-soft);color:#c84f74;border-radius:999px;padding:1px 10px}
+.day-tip{background:var(--sun-soft);border-radius:16px;padding:12px 16px}
+.effort-note{background:var(--mint-soft);border-radius:16px}
+.photo-open{border-radius:18px}
+.photo-open>span{background:#ffffffee;font-weight:600}
+
+/* Comparison */
+.comparison-scroll{border:2px solid var(--line);border-radius:22px}
+.comparison-scroll thead{background:var(--sky-soft)}
+.comparison-scroll tbody td:last-child{background:#fff9ec}
+
+/* Budget: a mint pocket with a sticker receipt */
+.budget-section{max-width:1220px;margin:24px auto;padding:48px;border-radius:32px;background:var(--mint-soft);border:2px solid #bfe7d9;gap:48px}
+.budget-section p{color:#4f6c63}
+.budget-section label{font-weight:700;font-size:13px}
+select,.people-input input{border:2px solid #bfe7d9;border-radius:14px;background-color:#fff}
+.people-input input{padding:10px 14px}
+.flight-target{background:#fff;border-radius:20px;padding:6px 20px;margin:12px 0}
+.budget-paper{background:#fff;border:2px solid var(--ink);border-radius:28px;box-shadow:0 6px 0 var(--ink);padding:32px;align-self:start;position:sticky;top:100px}
+.budget-paper>span{font-weight:700;color:var(--muted)}
+.budget-paper>strong{font-weight:400}
+#budget-items>div{border-bottom:2px dotted var(--line)}
+.trip-total{border-top:2px dashed var(--ink);background:var(--sun-soft);margin:24px -16px 0;padding:18px 16px;border-radius:20px}
+.budget-breakdowns summary{font-size:18px}
+.budget-breakdowns details{border-bottom:2px solid var(--line)}
+
+/* Prepare */
+.check{border-bottom:0;background:var(--paper);border-radius:18px;padding:14px 16px;margin-bottom:8px}
+.check input{accent-color:var(--orange);width:22px;height:22px}
+.check:has(input:checked){background:var(--mint-soft)}
+#check-progress{background:var(--mint-soft);border-radius:999px;padding:5px 14px;font-weight:700;color:#3d7a66}
+aside{background:var(--pink-soft);border-radius:26px}
+aside .tag{border:2px solid var(--pink);background:#fff;font-weight:700}
+.ticket-entry{background:var(--sun-soft);border:2px solid #f3e2b0;border-radius:24px}
+.ticket-number{border:2px solid var(--ink);background:#fff;color:var(--ink);font-weight:800}
+.ticket-entry>a{border:2px solid var(--ink);border-radius:999px;background:#fff;font-weight:600;padding:6px 14px}
+.ticket-entry>a:hover{background:var(--sun)}
+.booking-secondary .booking-category{border-top:2px dashed var(--line)}
+.weather-scroll{border-top:0}
+.weather-table thead th{background:var(--sky-soft)}
+.weather-table thead th:first-child{border-radius:14px 0 0 14px}
+.weather-table thead th:last-child{border-radius:0 14px 14px 0}
+.weather-table th,.weather-table td{border-bottom:2px dotted var(--line)}
+.entry-links a,.sources>div a{text-decoration:none;background:var(--sky-soft);border-radius:999px;padding:5px 14px}
+.entry-links a:hover,.sources>div a:hover{background:var(--sun-soft);color:var(--ink)}
+.sources>div{gap:8px}
+
+#photo-dialog{border:2px solid var(--ink);border-radius:28px;box-shadow:0 6px 0 var(--ink)}
+#photo-close{border:2px solid var(--ink);background:var(--pink-soft);font-weight:600}
+.photo-dialog-content>img{border-radius:18px}
+footer{max-width:1240px;margin:0 auto;border-top:0;font-family:var(--round)}
+
+/* Tab bar only exists on phones */
+.tabbar{display:none}
+
+@media(max-width:1300px){
+ .route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources,.budget-section{margin-left:32px;margin-right:32px}
+ header{margin-left:20px;margin-right:20px}
+}
+@media(max-width:850px){
+ .route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources,.budget-section{margin-left:18px;margin-right:18px;padding:32px 26px}
+ header{border-radius:28px;padding:10px 14px 8px 18px}
+ nav{gap:2px}
+ .budget-paper{position:static}
+}
+
+/* ---------- Phone: app shell ---------- */
+@media(max-width:700px){
+ html{scroll-padding-top:80px}
+ body{padding-bottom:calc(96px + env(safe-area-inset-bottom));background-size:20px 20px}
+ header{top:0;margin:0;min-height:0;padding:calc(10px + env(safe-area-inset-top)) 18px 10px;border:0;border-radius:0 0 24px 24px;box-shadow:0 2px 0 var(--line);flex-wrap:nowrap;background:#ffffffeb}
+ header nav,.print{display:none}
+ .brand{font-size:17px;gap:10px}
+ .brand img{width:26px}
+ .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;z-index:30;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;background:#fffffff5;border:2px solid var(--ink);border-radius:26px;box-shadow:0 4px 0 var(--ink);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+ .tabbar a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0 5px;border-radius:18px;font-size:11px;font-weight:700;color:var(--muted);transition:background .2s,color .2s}
+ .tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+ .tabbar a.on{background:var(--sun);color:var(--ink)}
+ .tabbar a.on svg{transform:translateY(-1px) scale(1.08)}
+ .tabbar a:active svg{transform:scale(.88)}
+
+ .hero{padding:22px 18px 12px;gap:0}
+ .hero-copy{text-align:left}
+ .hero h1{font-size:34px;margin:14px 0 12px}
+ .hero-copy>p{margin-bottom:18px}
+ .button{width:100%;justify-content:center}
+ .hero-meta{margin-top:18px}
+ .hero-art{max-width:340px;margin-top:10px}
+
+ .route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources,.budget-section{margin:14px 10px;padding:24px 16px;border-radius:26px}
+ .section-intro{margin-bottom:18px}
+ h2{font-size:26px;line-height:1.4}
+ .travel-map{margin-bottom:22px}
+ .travel-map img{border-radius:18px}
+ .route-line:before{left:28px}
+ .route-stop{padding:10px 0}
+ .route-stop:hover{transform:none}
+ .city-icon{width:50px;height:50px;font-size:22px}
+
+ /* swipeable chip row, edge to edge inside the card */
+ .filters{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 18px;padding:4px 16px 8px;scroll-snap-type:x proximity;scrollbar-width:none}
+ .filters::-webkit-scrollbar{display:none}
+ .filters button{flex-shrink:0;scroll-snap-align:start;padding:7px 15px}
+ .chapter-heading{padding:14px;border-radius:20px}
+ .day-list{gap:8px}
+ .city-chapter details{border-radius:20px}
+ summary{padding:8px 10px 8px 8px;gap:12px}
+ .day-thumbnail{width:58px;height:58px;border-radius:14px}
+ .expand{width:30px;height:30px;font-size:16px;padding:0}
+ .day-detail{padding:4px 12px 18px}
+ .place-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+ .budget-section{gap:22px}
+ .budget-paper{padding:22px 18px;border-radius:24px}
+ .trip-total{margin:20px -8px 0;padding:14px 12px}
+ .check{padding:13px 14px}
+ aside{padding:20px;border-radius:22px}
+ .ticket-entry{border-radius:20px;padding:18px}
+ .booking-guide-heading h3{font-size:22px}
+
+ /* photo viewer becomes a bottom sheet */
+ #photo-dialog{width:100%;max-width:100%;margin:auto 0 0;border-radius:28px 28px 0 0;border-bottom:0;box-shadow:none;max-height:92dvh;padding-bottom:env(safe-area-inset-bottom)}
+ #photo-dialog[open]{animation:sheet-up .28s cubic-bezier(.2,.9,.3,1.1)}
+ .photo-dialog-content{padding:12px 16px 20px}
+ .photo-dialog-content:before{content:"";display:block;width:44px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 10px}
+ footer{padding:22px 18px 10px;text-align:center;justify-content:center}
+ footer .brand{justify-content:center;width:100%}
+}
+@keyframes sheet-up{from{transform:translateY(40%);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){#photo-dialog[open]{animation:none}.route-stop,.brand img,.tabbar svg{transition:none}}
+@media print{
+ .tabbar{display:none!important}
+ body{background:#fff;padding:0}
+ header{position:static;box-shadow:none;border:0}
+ .route-section,.itinerary-section,.comparison-section,.prepare-section,.budget-breakdowns,.candidate-section,.entry-section,.sources,.budget-section{border:0;border-radius:0;padding:16px 0;margin:0}
+ .budget-paper{box-shadow:none;position:static}
+}

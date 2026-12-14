@@ -1,0 +1,12 @@
+{
+  "name": "小兔的伊比利假期",
+  "short_name": "小兔旅行",
+  "description": "2027 西班牙與葡萄牙 21 天慢旅行手帳",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7ff",
+  "theme_color": "#f3f7ff",
+  "lang": "zh-Hant",
+  "icons": [{"src": "assets/bunny.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

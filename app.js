@@ -81,3 +81,16 @@ document.querySelector('#days').addEventListener('click',event=>{
 });
 document.querySelector('#photo-close').addEventListener('click',()=>photoDialog.close());
 photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close();});
+
+// Mobile tab bar: highlight the section currently in view.
+const tabLinks=[...document.querySelectorAll('.tabbar [data-tab]')];
+const tabSections=tabLinks.map(a=>document.getElementById(a.dataset.tab)).filter(Boolean);
+let tabFrame=0;
+function syncTabs(){
+ tabFrame=0;const line=innerHeight*.35;let current=tabSections[0]?.id;
+ for(const s of tabSections)if(s.getBoundingClientRect().top<=line)current=s.id;
+ if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)current=tabSections.at(-1)?.id;
+ tabLinks.forEach(a=>{const on=a.dataset.tab===current;a.classList.toggle('on',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current');});
+}
+addEventListener('scroll',()=>{if(!tabFrame)tabFrame=requestAnimationFrame(syncTabs);},{passive:true});
+addEventListener('resize',syncTabs);syncTabs();
