@@ -261,3 +261,8 @@ body:not([data-view="home"]) main{padding-top:8px;min-height:calc(100dvh - 200px
 .mainnav a.on{background:var(--sun);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 @media(max-width:700px){.tabbar{grid-template-columns:repeat(6,1fr);gap:2px}.tabbar svg{width:23px;height:23px}}
 @media(prefers-reduced-motion:reduce){[data-page]:not(.page-off){animation:none}}
+
+/* Crisp text: Huninn has a single weight, so never let the browser fake bold */
+html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.filters button{font-family:"Avenir Next","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:600;letter-spacing:.02em}
+.day-title{font-weight:400}
