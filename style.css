@@ -161,6 +161,10 @@ aside .tag{border:2px solid var(--pink);background:#fff;font-weight:700}
 .photo-dialog-content>img{border-radius:18px}
 footer{max-width:1240px;margin:0 auto;border-top:0;font-family:var(--round)}
 
+/* Pin the header: a paper band fills the gap above it, fading out below */
+html{overflow-x:clip}
+header{top:10px}
+header:before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);top:-12px;bottom:-22px;background:linear-gradient(var(--paper) 72%,#f3f7ff00);pointer-events:none}
 /* Tab bar only exists on phones */
 .tabbar{display:none}
 
@@ -180,6 +184,7 @@ footer{max-width:1240px;margin:0 auto;border-top:0;font-family:var(--round)}
  html{scroll-padding-top:80px}
  html,body{overflow-x:clip}
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom));background-size:20px 20px}
+ header:before{display:none}
  header{top:0;margin:0;min-height:0;padding:calc(10px + env(safe-area-inset-top)) 18px 10px;border:0;border-radius:0 0 24px 24px;box-shadow:0 2px 0 var(--line);flex-wrap:nowrap;background:#ffffffeb}
  header nav,.print{display:none}
  .brand{font-size:17px;gap:10px}
