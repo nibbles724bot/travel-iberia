@@ -17,7 +17,7 @@ function dayPractical(index){
 const flightChapter={id:'transit',name:'台北出發',en:'TAIPEI · FLIGHT DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/11 留給國際飛行，9/12 抵達波多。',stay:'臺灣桃園國際機場'};
 const returnChapter={id:'return',name:'返抵台北',en:'TAIPEI · RETURN DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/30 巴塞隆納出發，10/1 預留回程交通與抵台。',stay:'臺灣桃園國際機場'};
 const routeList=document.querySelector('#route-list');
-// September climate averages (°C, high/low) — same figures as the weather table.
+// September climate averages (°C, high/low), rounded: IPMA 1991–2020 normals (Portugal; Faro for Algarve), AEMET 1981–2010 normals (Spain).
 const septemberTemps={porto:[24,15],lisbon:[27,17],algarve:[26,18],seville:[32,18],granada:[29,13],madrid:[26,15],barcelona:[26,17]};
 routeList.innerHTML=cities.map(c=>{const [hi,lo]=septemberTemps[c.id]||[];return `<a class="route-stop" href="#itinerary" data-jump="${c.id}"><span class="city-icon" style="background:${c.color}">${c.symbol}</span><span class="city-en">${c.en}</span><strong>${c.name}</strong><span>${c.dates}</span>${hi?`<em class="stop-temp${hi>=30?' hot':''}" title="九月平均日高溫／日低溫"><b>${hi}°</b> / ${lo}°</em>`:''}<small>${c.nights} 晚 · ${c.stay}</small></a>`;}).join('');
 function render(city='all'){
