@@ -259,10 +259,19 @@ header:before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;trans
 @keyframes page-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 body:not([data-view="home"]) main{padding-top:8px;min-height:calc(100dvh - 200px)}
 .mainnav a.on{background:var(--sun);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-@media(max-width:700px){.tabbar{grid-template-columns:repeat(6,1fr);gap:2px}.tabbar svg{width:23px;height:23px}}
+@media(max-width:700px){.tabbar{grid-template-columns:repeat(5,1fr);gap:4px}}
 @media(prefers-reduced-motion:reduce){[data-page]:not(.page-off){animation:none}}
 
 /* Crisp text: Huninn has a single weight, so never let the browser fake bold */
 html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .filters button{font-family:"Avenir Next","PingFang TC","Microsoft JhengHei",sans-serif;font-weight:600;letter-spacing:.02em}
 .day-title{font-weight:400}
+
+/* September temperature on each route stop */
+.stop-temp{display:inline-flex;align-items:baseline;gap:3px;font-style:normal;font-size:12px;color:var(--muted);background:var(--sky-soft);border-radius:999px;padding:1px 10px;margin:2px 0 4px;white-space:nowrap}
+.stop-temp:before{content:"☀";font-size:11px;color:var(--orange);margin-right:2px}
+.stop-temp b{font-size:14px;color:var(--ink);font-weight:700}
+.stop-temp.hot{background:#ffe9dc}
+.stop-temp.hot b{color:#d45f1e}
+.weather-section{border-top:2px solid var(--line)}
+@media(max-width:600px){.route-stop .stop-temp{grid-column:3;grid-row:3;justify-self:end;margin:0}}
