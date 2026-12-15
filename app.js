@@ -40,7 +40,7 @@ const septemberTemps={porto:[24,15],lisbon:[27,17],algarve:[26,18],seville:[32,1
 routeList.innerHTML=cities.map(c=>{const [hi,lo]=septemberTemps[c.id]||[];return `<a class="route-stop" href="#itinerary" data-jump="${c.id}"><span class="city-icon" style="background:${c.color}">${c.symbol}</span><span class="city-en">${c.en}</span><strong>${c.name}</strong><span>${c.dates}</span>${hi?`<em class="stop-temp${hi>=30?' hot':''}" title="九月平均日高溫／日低溫"><b>${hi}°</b> / ${lo}°</em>`:''}<small>${c.nights} 晚 · ${c.stay}</small></a>`;}).join('');
 function render(city='all'){
  document.querySelectorAll('[data-city]').forEach(b=>{const on=b.dataset.city===city;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
- document.querySelector('#days').innerHTML=[flightChapter,...cities,returnChapter].filter(c=>city==='all'||c.id===city||(city==='transit'&&c.id==='return')).map(c=>`<article class="city-chapter"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${(c.id==='transit'||c.id==='return')?'FLIGHT DAY':c.nights+' NIGHTS'}</span></div>${c.caution?`<p class="chapter-caution" role="note"><strong>小心扒手</strong>${escapeHTML(c.caution)}</p>`:''}${cityStory(c.id)}<div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,8,11+i));return `<details><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${lodgingNote(i)}${photoGallery(i)}${dayPractical(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((c.id==='transit'||c.id==='return')?c.stay:c.en+' '+c.stay.split('／')[0])}">${(c.id==='transit'||c.id==='return')?'查看機場地圖':'查看城市與住宿區地圖'} ↗</a></div></details>`}).join('')}</div></article>`).join('');
+ document.querySelector('#days').innerHTML=[flightChapter,...cities,returnChapter].filter(c=>city==='all'||c.id===city||(city==='transit'&&c.id==='return')).map(c=>`<article class="city-chapter" style="--city:${c.color}"><div class="chapter-heading"><span class="chapter-icon" style="background:${c.color}">${c.symbol}</span><div><h3>${c.name} <span>${c.en}</span></h3><p>${c.intro}</p></div><span class="night-tag">${(c.id==='transit'||c.id==='return')?'FLIGHT DAY':c.nights+' NIGHTS'}</span></div>${c.caution?`<p class="chapter-caution" role="note"><strong>小心扒手</strong>${escapeHTML(c.caution)}</p>`:''}${cityStory(c.id)}<div class="day-list">${plan.map((d,i)=>{if(d[0]!==c.id)return '';const date=new Date(Date.UTC(2027,8,11+i));return `<details data-day="${i}"><summary>${dayPlaces[i]?.length && places[dayPlaces[i][0]]?`<img class="day-thumbnail" src="${places[dayPlaces[i][0]].image}" width="104" height="78" alt="" loading="lazy" decoding="async">`:'<span class="day-thumbnail travel-thumbnail" aria-hidden="true">☀</span>'}<span class="day-num">DAY ${String(i+1).padStart(2,'0')}<small>${date.getUTCMonth()+1}/${String(date.getUTCDate()).padStart(2,'0')}</small></span><span class="day-title">${d[1]}<small>${d[2]}</small></span><span class="expand" aria-hidden="true">＋</span></summary><div class="day-detail">${lodgingNote(i)}${photoGallery(i)}${dayPractical(i)}<div><b>上午</b><p>${d[2]}</p></div><div><b>午後</b><p>${d[3]}</p></div><div><b>晚上</b><p>${d[4]}</p></div><p class="day-tip">小提醒 · ${d[5]}</p><a class="map-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((c.id==='transit'||c.id==='return')?c.stay:c.en+' '+c.stay.split('／')[0])}">${(c.id==='transit'||c.id==='return')?'查看機場地圖':'查看城市與住宿區地圖'} ↗</a></div></details>`}).join('')}</div></article>`).join('');
 }
 document.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.city)));
 document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>render(a.dataset.jump)));
@@ -102,6 +102,15 @@ document.querySelector('#days').addEventListener('click',event=>{
 document.querySelector('#photo-close').addEventListener('click',()=>photoDialog.close());
 photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close();});
 
+// Phone sub-tabs on the prepare page (desktop shows every part).
+function setPrep(name){
+ document.body.dataset.prep=name;
+ document.querySelectorAll('[data-prep]').forEach(b=>{if(b.tagName!=='BUTTON')return;const on=b.dataset.prep===name;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+}
+document.querySelectorAll('.prep-tabs button').forEach(b=>b.addEventListener('click',()=>setPrep(b.dataset.prep)));
+document.querySelectorAll('a[href="#booking-guide"]').forEach(a=>a.addEventListener('click',()=>{if(location.hash==='#booking-guide')setPrep('booking');}));
+const pageTitles={home:'小兔的旅行手帳',route:'旅行路線',itinerary:'每日行程',comparison:'行程比較',budget:'旅行預算',prepare:'行前準備'};
+
 // App-style pages: each nav button shows only its own page.
 const pages=[...document.querySelectorAll('[data-page]')];
 const pageNames=new Set(pages.map(p=>p.dataset.page));
@@ -113,7 +122,59 @@ function showPage(){
  else if(id){target=document.getElementById(id);const host=target?.closest('[data-page]');if(host)page=host.dataset.page;else target=null;}
  pages.forEach(p=>p.classList.toggle('page-off',p.dataset.page!==page));
  document.body.dataset.view=page;
- navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+page;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
+ document.querySelector('#page-title').textContent=pageTitles[page]||'';
+ if(page==='prepare')setPrep(target?.closest('#booking-guide')?'booking':target?.closest('.entry-section')?'entry':target?.closest('.sources')?'links':'list');
+ navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+(page==='comparison'&&a.dataset.tab?'home':page);a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
  if(target)requestAnimationFrame(()=>target.scrollIntoView({behavior:'instant'}));else scrollTo({top:0,behavior:'instant'});
 }
 addEventListener('hashchange',showPage);showPage();
+// The browser's own jump to #section lands under the app bar; undo it once loaded.
+addEventListener('load',()=>{if(pageNames.has(location.hash.slice(1)))requestAnimationFrame(()=>scrollTo({top:0,behavior:'instant'}));});
+
+// Tapping the tab you are already on scrolls back to the top, like a native app.
+document.querySelectorAll('.tabbar a').forEach(a=>a.addEventListener('click',e=>{if(a.classList.contains('on')&&a.hash===location.hash){e.preventDefault();scrollTo({top:0,behavior:'smooth'});}}));
+document.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',()=>{
+ const list=document.querySelector('#days');if(list.getBoundingClientRect().top<0)list.scrollIntoView({behavior:'instant'});
+}));
+
+// Home: countdown before the trip, today's plan during it, and the next unfinished task.
+function centreChip(){
+ const b=document.querySelector('.filters .active'),bar=b?.parentElement;if(!bar||!bar.clientWidth)return;
+ bar.scrollLeft+=b.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-b.offsetWidth)/2;
+}
+document.querySelectorAll('[data-city]').forEach(b=>b.addEventListener('click',centreChip));
+addEventListener('hashchange',()=>requestAnimationFrame(centreChip));
+function openOnItinerary(city,selector){
+ if(location.hash!=='#itinerary')location.hash='#itinerary';
+ render(city);
+ setTimeout(()=>{centreChip();const el=document.querySelector(selector);if(el){el.open=true;el.scrollIntoView({behavior:'instant'});}},60);
+}
+document.querySelectorAll('[data-open-story]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openOnItinerary(a.dataset.openStory,'.city-story');}));
+function homeBoard(){
+ const now=new Date(),day=Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2027,8,11))/864e5);
+ const card=document.querySelector('#count-card');
+ if(day<0)card.innerHTML=`<p>距離出發還有</p><strong>${-day}<small>天</small></strong><p>2027/9/11 出發，10/1 回家</p>`;
+ else if(day<plan.length){card.innerHTML=`<p>今天是旅行第 ${day+1} 天</p><strong class="today">${escapeHTML(plan[day][1])}</strong><button type="button">看今天的行程</button>`;card.querySelector('button').addEventListener('click',()=>openOnItinerary('all',`[data-day="${day}"]`));}
+ else card.innerHTML='<p>旅行結束了</p><strong class="today">歡迎回家</strong><p>每一天的照片和行程都還在這裡。</p>';
+ const boxes=[...document.querySelectorAll('#checklist input')],done=boxes.filter(b=>b.checked).length,next=boxes.find(b=>!b.checked),pct=Math.round(done/boxes.length*100);
+ document.querySelector('#prep-bar').style.width=pct+'%';
+ document.querySelector('#next-card').innerHTML=`<span class="next-label">${next?'下一件要準備的事':'都準備好了'}</span><strong>${next?escapeHTML(next.nextElementSibling.textContent):'行李拉鍊拉好，等著出發。'}</strong><span class="next-bar"><i style="width:${pct}%"></i></span><small>已完成 ${done} / ${boxes.length} 項</small>`;
+}
+document.querySelector('#checklist').addEventListener('change',homeBoard);homeBoard();
+
+// Budget: one-tap style picker, +/- traveller buttons and a total that stays in view on phones.
+const styleSelect=document.querySelector('#budget-style'),peopleField=document.querySelector('#travelers');
+const picker=document.createElement('div');picker.className='style-picker';picker.setAttribute('role','group');picker.setAttribute('aria-label','你的旅行步調');
+picker.innerHTML=[['simple','輕巧'],['comfort','舒服'],['treat','寵愛']].map(([v,t])=>`<button type="button" data-style="${v}">${t}</button>`).join('');
+styleSelect.after(picker);
+const syncBudget=()=>{
+ picker.querySelectorAll('button').forEach(b=>{const on=b.dataset.style===styleSelect.value;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ document.querySelector('#mini-total').textContent=document.querySelector('#trip-total-twd').textContent;
+};
+picker.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;styleSelect.value=b.dataset.style;styleSelect.dispatchEvent(new Event('change',{bubbles:true}));});
+[['before',-1,'減少一人','−'],['after',1,'增加一人','＋']].forEach(([where,step,label,text])=>{
+ const b=document.createElement('button');b.type='button';b.className='step-btn';b.setAttribute('aria-label',label);b.textContent=text;
+ b.addEventListener('click',()=>{peopleField.value=Math.min(20,Math.max(1,(Number(peopleField.value)||1)+step));peopleField.dispatchEvent(new Event('input',{bubbles:true}));});
+ peopleField[where](b);
+});
+document.querySelector('#budget').addEventListener('input',syncBudget);document.querySelector('#budget').addEventListener('change',syncBudget);syncBudget();
