@@ -3,6 +3,7 @@ function placeMapUrl(place){
  return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.title||place.name);
 }
 function photoGallery(index){
+ if(['transit','return'].includes(plan[index][0]))return '';
  const ids=dayPlaces[index]||[];
  if(!ids.length)return '<p class="travel-day-note">這天留給移動與休息，輕輕鬆鬆就好。</p>';
  return `<div class="place-gallery" aria-label="當日景點照片">${ids.map(id=>{
@@ -11,6 +12,7 @@ function photoGallery(index){
  }).join('')}</div>`;
 }
 function dayPractical(index){
+ if(['transit','return'].includes(plan[index][0]))return '';
  const date=new Date(Date.UTC(2027,8,11+index));
  const visitDate=`2027/${date.getUTCMonth()+1}/${date.getUTCDate()}`;
  const effort=dayEffort[index];
@@ -19,8 +21,8 @@ function dayPractical(index){
 }
 function lodgingNote(index){
  const city=plan[index][0];
- if(city==='transit')return '<div class="stay-note stay-away"><b>今晚住哪</b><p>在機上或轉機途中，不訂歐洲旅宿。</p></div>';
- if(city==='return')return '<div class="stay-note stay-away"><b>今晚住哪</b><p>回到家，好好睡一覺。</p></div>';
+ if(city==='transit')return '';
+ if(city==='return')return '';
  const info=cities.find(c=>c.id===city),guide=lodgingGuide[city];if(!info||!guide)return '';
  const night=plan.slice(0,index+1).filter(d=>d[0]===city).length;
  if(night>info.nights)return '<div class="stay-note stay-away"><b>今晚住哪</b><p>今天退房前往機場，不需住宿。</p></div>';
