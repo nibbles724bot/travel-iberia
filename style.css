@@ -275,3 +275,9 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .stop-temp.hot b{color:#d45f1e}
 .weather-section{border-top:2px solid var(--line)}
 @media(max-width:600px){.route-stop .stop-temp{grid-column:3;grid-row:3;justify-self:end;margin:0}}
+
+/* Pickpocket warning in a city chapter */
+.chapter-caution{margin:10px 0 0;padding:14px 18px 14px 52px;position:relative;background:#fff0f3;border:2px solid #ffc2d1;border-radius:20px;font-size:14px;line-height:1.8;color:#7a3a4d}
+.chapter-caution:before{content:"!";position:absolute;left:16px;top:14px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e5547a;color:#fff;font-weight:800;font-family:"Nunito",sans-serif;font-size:14px}
+.chapter-caution strong{display:block;color:#c23d63;font-size:15px}
+@media(max-width:700px){.chapter-caution{font-size:13px;padding:12px 14px 12px 46px}.chapter-caution:before{left:12px;top:13px}}
