@@ -36,7 +36,12 @@ function portoTransport(story){
 }
 function cityStory(id,dayIndex=null){
  const storyDay=story=>id!=='porto'?null:story.title==='波多怎麼走'?1:['一日散步路線','藍白花磚散步'].includes(story.title)?2:null;
- return [].concat(cityStories[id]||[]).filter(story=>storyDay(story)===dayIndex).map(story=>id==='porto'&&story.title==='波多怎麼走'?portoTransport(story):`<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
+ let stories=[].concat(cityStories[id]||[]).filter(story=>storyDay(story)===dayIndex);
+ if(id==='porto'&&dayIndex===2){
+  const route=stories.find(story=>story.title==='一日散步路線'),tiles=stories.find(story=>story.title==='藍白花磚散步');
+  stories=[{...route,title:'一日散步路線與花磚景點',lead:'上午老城 → 下午河岸 → 傍晚加亞；花磚景點已併入當天路線。',parts:route.parts.map((part,i)=>({...part,photo:undefined,text:part.text+(i===0?' 花磚重點：'+tiles.parts.slice(0,3).map(t=>t.title+'：'+t.text).join(' '):i===1?' 花磚重點：'+tiles.parts[3].text:'')}))}];
+ }
+ return (id==='porto'&&dayIndex===2?document.getElementById('porto-day3-overview').innerHTML:'')+stories.map(story=>id==='porto'&&story.title==='波多怎麼走'?portoTransport(story):`<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
   const p=places[part.photo];
   return `<li>${p?`<button type="button" class="photo-open" data-photo="${part.photo}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"></button>`:''}<div><span class="story-when">${escapeHTML(part.when)}</span><h4>${escapeHTML(part.title)}</h4><p>${escapeHTML(part.text)}</p>${part.visit?`<span class="story-visit">${escapeHTML(part.visit)}</span>`:''}${part.map||p?`<a class="story-map map-icon-link" href="${escapeHTML(part.map||placeMapUrl(p))}" target="_blank" rel="noopener" aria-label="在 Google Maps 查看位置與導航（另開視窗）" title="Google Maps · 位置與導航"><span class="map-pin-icon" aria-hidden="true"></span></a>`:''}</div></li>`;
  }).join('')}</ol></details>`).join('');
