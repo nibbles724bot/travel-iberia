@@ -860,7 +860,7 @@ const placeNotes = {
 };
 // A short story shown at the top of a city's chapter. photo = key in places.
 const cityStories = {
- lisbon: {
+ lisbon: [{
   title: "Fado 法朵之夜",
   lead: "一把吉他、一個歌聲，9/16 晚餐時聽一場。",
   parts: [
@@ -870,6 +870,113 @@ const cityStories = {
    {when: "備案", title: "在波多也聽得到", text: "波多同樣有法朵餐廳和小型演出。9/13 看完夕陽還有體力，也可以提前在波多聽，9/16 就能早點休息。"}
   ]
  },
+{
+  "title": "Lisboa Card · 先算再買",
+  "lead": "交通＋指定景點通行；不是所有景點都免費，也不一定需要買滿 72 小時。",
+  "parts": [
+    {
+      "when": "使用方式",
+      "title": "24／48／72 小時，首次使用啟用",
+      "text": "里斯本官方城市卡，含適用交通與部分景點免費或折扣。首次使用才啟用；連續時數不是日曆天。2027/9 月價格尚待公布，購買前查官網，不把現行票價當成旅期報價。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ask%20Me%20Lisboa",
+      "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    },
+    {
+      "when": "交通範圍",
+      "title": "市區交通與辛特拉／卡斯凱什市郊火車",
+      "text": "適用地鐵、CARRIS 指定公車與電車，以及 CP 適用市郊路線。辛特拉火車不等於佩納宮門票、山區接駁或所有交通都包含；波多→里斯本的 AP／IC 長途車也不在此範圍。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Lisboa%20Rossio%20train%20station",
+      "source": "https://www.cp.pt/info/en/w/lisboa-card-benefits"
+    },
+    {
+      "when": "目前行程怎麼選",
+      "title": "先比較 9/16 貝倫日，再決定時數",
+      "text": "先加總真正會入內的景點票價與交通費，再和卡價比較。只逛街巷、吃蛋塔或看建築外觀時，不必為回本多塞景點；9/17 辛特拉以指定時段門票優先。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Belem%20Lisboa",
+      "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    },
+    {
+      "when": "預約限制",
+      "title": "持卡仍可能要預約",
+      "text": "目前官方對熱羅尼莫斯修道院與貝倫塔要求持實體卡號另約時段，卡友名額有限，買卡不保證入場；辛特拉宮殿折扣與預售票限制另查。先確認能否配合門票，再決定是否買卡，預算不重複加計已涵蓋費用。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+      "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    }
+  ]
+},
+{
+  "title": "上城、Bica 與希亞多慢逛",
+  "lead": "9/15 下午依抵達時間選一小段；咖啡與晚餐為候選，不全排。",
+  "parts": [
+    {
+      "when": "城市氣氛",
+      "title": "Bairro Alto 上城",
+      "text": "上城位於下城西北側的山丘，與希亞多街區相接。白天看老街與小店，夜間則有酒吧、餐廳與音樂文化；抵達日走累就回旅宿，不必為夜生活熬夜。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bairro%20Alto%20Lisboa",
+      "source": "https://www.visitlisboa.com/en/places/bairro-alto"
+    },
+    {
+      "when": "交通與拍照 · 選配",
+      "title": "Bica 登山纜車街道",
+      "text": "這是沿斜坡街道行駛的登山纜車，不是一般路面電車，也不是空中纜車。2026/12/15 查核 CARRIS：Bica、Glória、Lavra 與 Santa Justa 仍列暫停服務；2027 是否恢復須出發前再查。以街景外觀選配，不預設可搭乘，勿走入軌道拍照。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica%20Lisboa",
+      "source": "https://carris.pt/viaje/alteracoes-de-servico/ascensores-e-elevador-da-carris-temporariamente-encerrados/"
+    },
+    {
+      "when": "咖啡停留 · 選配",
+      "title": "A Brasileira 巴西人咖啡館",
+      "text": "1905 年創立於希亞多，是里斯本文人與藝術家的歷史聚會地，門外有佩索亞銅像。散步途中可喝咖啡、看建築；先看菜單與現場候位，不把它當成必排正餐。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20A%20Brasileira%20Chiado%20Lisboa",
+      "source": "https://www.visitportugal.com/pt-pt/content/cafe-a-brasileira-lisboa"
+    },
+    {
+      "when": "9/15 晚餐候選",
+      "title": "Café Buenos Aires 阿根廷小酒館",
+      "text": "位於 Calçada do Duque 31 B，可配合希亞多周邊散步，想去先訂位。官網目前列週一至週六晚間營業，且不接受信用卡／簽帳金融卡，2027 再確認營業與付款方式。這是晚餐候選，非 9/16 法朵演出餐廳。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Buenos%20Aires%20Calcada%20do%20Duque%2031%20B%20Lisboa",
+      "source": "https://www.cafebuenosaires.pt/en/"
+    }
+  ]
+},
+{
+  "title": "貝倫半日 · 修道院、蛋塔與河岸",
+  "lead": "9/16 修道院＋蛋塔為主；河岸看體力，不為四個點壓縮休息與法朵。",
+  "parts": [
+    {
+      "when": "優先 · 依入場時段",
+      "title": "熱羅尼莫斯修道院",
+      "text": "貝倫區的核心參觀重點，與貝倫塔同在 1983 年列入世界遺產。依已確認的票種、時段與當日開放安排，參觀後再去附近蛋塔店。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+      "source": "https://whc.unesco.org/en/list/263",
+      "photo": "jeronimos"
+    },
+    {
+      "when": "順路點心",
+      "title": "Pastéis de Belém 百年蛋塔老店",
+      "text": "店家自 1837 年開始製作貝倫蛋塔，位在修道院附近。外帶或內用擇一，排隊過長就縮短停留，不另排第二間分店。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa",
+      "source": "https://pasteisdebelem.pt/en/history/"
+    },
+    {
+      "when": "河岸選配 · 外觀為主",
+      "title": "發現者紀念碑",
+      "text": "從修道院往河岸方向走，感受葡萄牙航海歷史；當天以外觀與河景為主，不預設登頂。往河岸須依合法人行通道穿越道路與鐵路，不能照示意圖直穿。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Padrao%20dos%20Descobrimentos%20Lisboa",
+      "source": "https://www.visitportugal.com/en/content/discovering-lisbon",
+      "photo": "discoveries"
+    },
+    {
+      "when": "再往西 · 有體力才去",
+      "title": "貝倫塔 Torre de Belém",
+      "text": "16 世紀港口防禦建築，也是葡萄牙航海時代的象徵；1983 年與修道院一起列入世界遺產。位於紀念碑西側河岸，當天以外觀選配；入內與持卡預約另確認，時間不足就省略。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa",
+      "source": "https://whc.unesco.org/en/list/263",
+      "photo": "belem"
+    }
+  ]
+}
+ ],
+
  porto: [{
   title: "波多怎麼走",
   lead: "市區靠雙腳就夠，但要小心石板路大魔王。",
