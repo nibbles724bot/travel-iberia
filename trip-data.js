@@ -836,3 +836,13 @@ const transportCosts = [
   30
  ]
 ];
+// Where to sleep in each city: planning suggestions, confirm against the booked tickets and boat pier.
+const lodgingGuide = {
+ porto: {area: "Bolhão／Aliados", why: "機場地鐵 E 線直達 Trindade 站，步行可到聖本篤車站、主教座堂與 Ribeira 河畔；杜羅河谷一日遊多在市中心集合。", alt: "Ribeira 河畔景色最好，但坡陡、石板路多，拖行李辛苦，夜裡也較熱鬧。"},
+ lisbon: {area: "Baixa／Chiado", why: "Baixa 是里斯本少數的平地，近 Baixa-Chiado 地鐵站；步行到 Rossio 車站搭火車去辛特拉，往貝倫的電車也在附近。", alt: "Avenida da Liberdade／Restauradores 一樣平坦、近 Rossio；阿爾法瑪氣氛好但坡多，不建議拖大行李入住。"},
+ algarve: {area: "Portimão 波爾蒂芒或 Lagos 拉古什", why: "先訂好貝納吉爾船遊，再住出發碼頭附近：Portimão 離貝納吉爾較近，Lagos 老城較有味道。兩地都有往法魯的火車與巴士，9/20 跨境比較順。", alt: "選火車站或巴士站步行可到的旅宿；法魯只轉車、不住宿。"},
+ seville: {area: "Santa Cruz／Centro", why: "走路就到王宮與大教堂，趕得上上午最早的入場時段，中午也能回旅宿避暑。", alt: "Santa Cruz 巷弄窄、車子進不去，挑靠 Puerta de Jerez 或 Menéndez Pelayo 大道的旅宿，計程車才停得到門口；Arenal 區是備選。"},
+ granada: {area: "Centro／大教堂周邊", why: "地勢平坦，往阿爾罕布拉宮的小巴從市中心 Plaza Isabel la Católica 出發，車站接駁與吃飯都方便。", alt: "Albaicín 下段（Paseo de los Tristes 一帶）看得到阿爾罕布拉宮，但上坡多；不建議拖行李住山坡上段。"},
+ madrid: {area: "Las Letras／Retiro 周邊", why: "步行可到普拉多美術館與 Retiro 公園；離 Atocha 車站近，往托雷多與巴塞隆納的火車都從這裡出發。", alt: "Sol／Ópera 離皇宮近、餐廳多，但晚上比較吵。"},
+ barcelona: {area: "Eixample（Passeig de Gràcia／Diagonal 地鐵站附近）", why: "街道寬、晚上較安靜；走路到巴特婁之家與米拉之家，地鐵直達聖家堂（L2／L5）與奎爾公園一帶（L3），機場巴士停 Plaça Catalunya。", alt: "避開蘭布拉大道沿線：扒手多、夜裡吵；哥德區有氣氛但巷弄窄，拖行李不方便。"}
+};

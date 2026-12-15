@@ -281,3 +281,17 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .chapter-caution:before{content:"!";position:absolute;left:16px;top:14px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e5547a;color:#fff;font-weight:800;font-family:"Nunito",sans-serif;font-size:14px}
 .chapter-caution strong{display:block;color:#c23d63;font-size:15px}
 @media(max-width:700px){.chapter-caution{font-size:13px;padding:12px 14px 12px 46px}.chapter-caution:before{left:12px;top:13px}}
+
+/* Tonight's stay */
+.stay-note{grid-column:1/-1;background:var(--sky-soft);border:2px solid #cfdcf6;border-radius:20px;padding:14px 18px 14px 56px;position:relative}
+.stay-note:before{content:"";position:absolute;left:16px;top:15px;width:26px;height:26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a67' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z'/%3E%3C/svg%3E") center/16px no-repeat;border:2px solid var(--ink)}
+.day-detail .stay-note b{background:none;color:var(--muted);padding:0;font-size:12px}
+.stay-note p{margin:4px 0;font-size:14px}
+.stay-note strong{font-family:var(--round);font-weight:400;font-size:17px;color:var(--ink);margin-right:10px}
+.stay-note strong+span{font-size:12px;color:var(--muted);white-space:nowrap}
+.stay-note .stay-alt{color:var(--muted);font-size:13px;border-top:2px dotted #cfdcf6;padding-top:8px;margin-top:8px}
+.stay-again,.stay-away{padding-top:10px;padding-bottom:10px;background:#f6f9ff;border-color:var(--line)}
+.stay-again:before,.stay-away:before{top:50%;transform:translateY(-50%)}
+.stay-again p,.stay-away p{margin:0}
+.stay-again strong{font-size:15px}
+@media(max-width:700px){.stay-note{padding:12px 14px 12px 50px}.stay-note:before{left:12px}.stay-note strong{display:block;font-size:16px}}
