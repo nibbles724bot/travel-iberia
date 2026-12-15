@@ -1009,6 +1009,63 @@ const cityStories = {
    {when: "第 4 站 · 河岸線起點", title: "聖本篤車站 São Bento", text: "走進大廳，四面牆都是科拉索的花磚畫，描繪葡萄牙的歷史與生活。這裡是使用中的車站，拍照時留意旅客和隨身包包。", photo: "sao-bento"}
   ]
  }],
+ seville: [
+  {
+    "title": "塞維亞佛朗明哥 · 晚間選配",
+    "lead": "9/21 若還有體力再選一場，不排在 9/20 跨境抵達日。",
+    "parts": [
+      {
+        "when": "認識表演",
+        "title": "歌聲、吉他與舞蹈",
+        "text": "佛朗明哥是安達魯西亞的重要表演文化，塞維亞有劇場、tablao 與小酒館等不同形式。比較演出長度、座位、是否含餐飲及費用後，只選一場；原定西班牙廣場若與演出時間衝突，就調整傍晚安排，不硬塞。",
+        "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+        "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+      },
+      {
+        "when": "候選 · 營運待確認",
+        "title": "La Carbonería 小酒館",
+        "text": "你提供的參考是曾以輕鬆小酒館氣氛著名的 La Carbonería。已有暫停營業的相關訊息，尚未核實恢復；2027 年先向店家確認是否營業，再問場次、入場與消費方式。不把舊文章的「免費、每天三場」寫成已確認安排，也不預先專程前往。",
+        "map": "https://www.google.com/maps/search/?api=1&query=La%20Carboneria%20Sevilla",
+        "source": "https://lacarboneria.com"
+      },
+      {
+        "when": "選擇方式",
+        "title": "小酒館或售票表演，擇一",
+        "text": "若 La Carbonería 未確認開放，從塞維亞官方佛朗明哥指南找其他場館，再核對各館當日節目與票價。沒有合適時段就保留晚餐與休息；表演費目前未另加到預算，確定後再更新。",
+        "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+        "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+      }
+    ]
+  },
+  {
+    "title": "塞維亞鬥牛 · 場館與賽事分開看",
+    "lead": "Real Maestranza 鬥牛場與博物館列為候選，實際賽事尚未確認。",
+    "parts": [
+      {
+        "when": "文化與建築",
+        "title": "Real Maestranza 鬥牛場／博物館",
+        "text": "位於舊城西側、瓜達幾維河附近的 El Arenal 區。可透過場館與博物館了解塞維亞鬥牛文化，展覽包含歷史圖像與相關文物；一般參觀票與觀看鬥牛賽事是不同票種。",
+        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+        "source": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/museos-y-otros-espacios-expositivos/plaza-de-toros-de-la-real-maestranza"
+      },
+      {
+        "when": "實際比賽 · 尚未安排",
+        "title": "不是每天都有鬥牛",
+        "text": "尚未確認 2027/9/21 有賽事，不把一般場館導覽當成表演。若想看實際鬥牛，先從場館官方入口核對賽程、票種與座位，再決定是否調整 9/21 傍晚；不以代售網站的預售頁當成確認場次。",
+        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+        "source": "https://www.realmaestranza.com/"
+      },
+      {
+        "when": "9/21 如何取捨",
+        "title": "維持王宮、大教堂與西班牙廣場優先",
+        "text": "當天已是塞維亞唯一完整日。若特別想入內參觀鬥牛場，應替換部分下午或傍晚安排，不把鬥牛場、鬥牛賽與佛朗明哥全排；9/20 維持純交通、晚餐與休息。",
+        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+        "source": "https://www.realmaestranza.com/"
+      }
+    ]
+  }
+],
+
  barcelona: {
   title: "高第的故事",
   lead: "出發前花三分鐘認識他，9/28 和 9/29 看到的曲線會更有意思。",
