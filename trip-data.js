@@ -543,8 +543,8 @@ const bookingCatalog = {
   "萊羅書店（選配）",
   "https://www.livrarialello.pt/en/",
   "45–60 分鐘",
-  "開放／活動時段以官方日曆確認",
-  "與加亞酒窖擇一，主行程不強制購票。"
+  "每天 9:00–19:00（2026/12 官網），出發前再確認",
+  "與證券交易所宮、加亞酒窖三選一。門票要先選時段，可折抵買書。"
  ],
  "douro": [
   "杜羅河谷正式一日遊",
@@ -849,6 +849,8 @@ const lodgingGuide = {
 };
 // Short introductions shown under a landmark's photo. Key = id in places.
 const placeNotes = {
+ lello: "紅色弧形樓梯、彩繪玻璃天窗和木雕書架都很美，人也很多。常聽說它是哈利波特的靈感來源，但 J.K. 羅琳 2020 年澄清自己從沒來過。門票可以折抵買書。",
+ clerigos: "又譯教士塔，高約 75 公尺，在老城抬頭常常看得到。18 世紀的巴洛克建築，由建築師納索尼（Nicolau Nasoni）設計，1763 年完工。買票可以登頂看 360 度市景，要爬 200 多階。",
  ribeira: "杜羅河邊的小廣場，彩色老屋圍著露天座位，餐廳和小店很多。適合點杯飲料配河景，坐下來歇歇腳。",
  luis: "橫跨杜羅河的雙層鐵橋，上下層都可步行，是看河景與日落的經典位置。白天和亮燈後是兩種風景，9/13 傍晚可以一次看到。"
 };
@@ -868,11 +870,11 @@ const cityStories = {
   title: "波多怎麼走",
   lead: "市區靠雙腳就夠，但要小心石板路大魔王。",
   parts: [
-   {when: "9/12 抵達", title: "機場到市區", text: "搭地鐵 E 線到 Bolhão 約 30–40 分鐘，不用換車；住 São Bento 就在 Trindade 轉 D 線。單程（Z4）€2.30，第一次另付 Andante 卡 €0.60，每人要有自己的卡，上車前先感應。兩人帶大行李，叫 Uber 或 Bolt 約 €15–22，直接到門口更輕鬆。"},
-   {when: "市區移動", title: "景點集中，走路就能走透透", text: "聖本篤車站、主教座堂、牧師塔、Ribeira 河畔和路易一世大橋都在步行範圍內，不需要買交通一日券。走累了再搭地鐵或叫車。"},
+   {when: "9/12 抵達", title: "波多機場（OPO）到市區", text: "搭地鐵 E 線到 Bolhão 約 30–40 分鐘，不用換車；住 São Bento 就在 Trindade 轉 D 線。單程（Z4）€2.30，第一次另付 Andante 卡 €0.60，每人要有自己的卡，上車前先感應。兩人帶大行李，叫 Uber 或 Bolt 約 20 分鐘、€15–25，直接到門口更輕鬆，通常也比排班計程車便宜。地鐵開到半夜 12 點半左右；更晚抵達就叫車、預約接送（約 €25–50），或搭深夜巴士 3M。"},
+   {when: "市區移動", title: "景點集中，走路就能走透透", text: "聖本篤車站、主教座堂、牧師塔、Ribeira 河畔和路易一世大橋都在步行範圍內，不需要買交通一日券。地鐵只要記兩條：紫色 E 線往機場，黃色 D 線貫穿老城，經過 São Bento，再走路易一世大橋上層到對岸的 Jardim do Morro；兩線在 Trindade 站轉乘。"},
    {when: "石板路大魔王", title: "最殘酷的是腳下", text: "石板路凹凸不平，加上陡坡和階梯，下雨還會滑。穿好走的防滑鞋，別穿新鞋或高跟鞋。行李箱的輪子也很受考驗，出發前先檢查輪子和拉桿；拖行李時不要硬走，直接叫車到旅宿門口。逛街盡量從高處往河邊走，回程再搭車上坡。"},
    {when: "有空再搭", title: "復古電車：坐著看河景", text: "波多也有路面電車，觀光成分比交通大，部分車身還有花磚圖樣。1 號線從 Ribeira 旁的 Infante 沿河開到海邊的 Passeio Alegre，約 40 分鐘，去程坐靠河那一側。單程約 €6，上車向司機買票，地鐵的 Andante 卡不能用。中午前後常要排隊，9 點剛開或 17 點後人較少；隊伍太長就改搭 500 號公車，同樣沿河到海邊，約 €2.50。"},
-   {when: "9/15 離開", title: "火車到里斯本", text: "搭葡萄牙國鐵（CP），最快約 3 小時。長途車從 Campanhã 站出發，不是聖本篤；從 Bolhão 搭地鐵、從聖本篤搭區間車都能到。票約提前 60 天開賣，大約 7 月中就能查；早買最多省 65%，優惠票通常不能退。火車票賣完時，巴士約 3.5 小時，從 Campanhã 旁的轉運站出發。"}
+   {when: "9/15 離開", title: "火車到里斯本", text: "搭葡萄牙國鐵（CP）：高速列車 AP 約 2 小時 50 分，城際列車 IC 約 3 小時 15 分；區域列車 R 很慢，不要買。長途車從 Campanhã 站出發，不是聖本篤；從 Bolhão 搭地鐵、從聖本篤搭區間車都能到。票約提前 60 天開賣，大約 7 月中就能查；早買最多省 65%，優惠票通常不能退。葡萄牙鐵路偶爾罷工，出發前一週和前一天都看一下 CP 官網公告。火車停駛或賣完時，改搭 Rede Expressos 或 FlixBus 巴士，約 3 小時 15 分到 3 小時半，從 Campanhã 旁的轉運站出發。飛機雖然只飛 1 小時，加上機場往返要 3–4 小時，不划算。"}
   ]
  }, {
   title: "一日散步路線",
@@ -880,9 +882,11 @@ const cityStories = {
   parts: [
    {when: "上午 · 市區線約 2.7 公里", title: "聖伊德豐索教堂 → 卡爾莫教堂", text: "聖伊德豐索教堂 → Majestic 咖啡館 → 靈魂禮拜堂 → Bolhão 市場 → 市政廳 → 同盟大道 → 自由廣場 → 牧師塔 → 萊羅書店 → 卡爾莫教堂。牧師塔可以登頂看全城；自由廣場旁有一間裝潢很美的麥當勞，可以進去歇腳。", photo: "clerigos", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Igreja%20de%20Santo%20Ildefonso%2C%20Porto&destination=Igreja%20do%20Carmo%2C%20Porto&waypoints=Capela%20das%20Almas%2C%20Porto%7CC%C3%A2mara%20Municipal%20do%20Porto%7CTorre%20dos%20Cl%C3%A9rigos%2C%20Porto"},
    {when: "下午 · 河岸線約 3.6 公里", title: "聖本篤車站 → 加亞碼頭", text: "聖本篤車站 → 花街（Rua das Flores）→ 證券交易所宮 → 里貝拉廣場 → 路易一世大橋下層 → 加亞河岸。到河邊大多是下坡，可以在里貝拉廣場的露天座位吃下午茶、看河景，再過橋。想看主教座堂室內，就從聖本篤先繞過去，別留到晚上。", photo: "ribeira", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=S%C3%A3o%20Bento%20Station%2C%20Porto&destination=Telef%C3%A9rico%20de%20Gaia%2C%20Cais%20de%20Gaia&waypoints=Rua%20das%20Flores%2C%20Porto%7CPal%C3%A1cio%20da%20Bolsa%2C%20Porto%7CPra%C3%A7a%20da%20Ribeira%2C%20Porto"},
-   {when: "傍晚到晚上 · 夕陽和夜景", title: "上山等日落，看大橋亮燈再回來", text: "從加亞碼頭搭纜車到 Jardim do Morro 花園，單程約 €7，不用爬坡。九月中開到 20:00，建議 19:00 前搭上去。想用走的，從橋下到對岸修道院約 20 分鐘，沿路都是河景，但全程上坡。Serra do Pilar 修道院外的觀景台看大橋和老城最完整，日落約 19:45，多留一小時等大橋亮燈。最後走大橋上層回波多，會經過主教座堂外面；上層有地鐵通過，走在人行道上。", photo: "morro", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"},
-   {when: "付費景點", title: "萊羅書店、證券交易所宮、酒窖，挑一個", text: "三個都要先訂時段，全排會太趕。書店是哈利波特迷的朝聖點；證券交易所宮只能跟導覽參觀；加亞酒窖可以試喝波特酒。"},
-   {when: "順路吃喝", title: "地圖上的幾個選擇", text: "Café Santiago 的濕答答三明治（Francesinha）、老咖啡館 Majestic Café。想在波多聽法朵，有 Ideal Clube de Fado、Casa do Fado、Fado na Baixa 和 Fado Maior do Porto，先看最新評價再訂位。"}
+   {when: "傍晚到晚上 · 夕陽和夜景", title: "上山等日落，看大橋亮燈再回來", text: "從加亞碼頭搭纜車到 Jardim do Morro 花園，單程約 €7，不用爬坡。九月中開到 20:00，建議 19:00 前搭上去。想用走的，從橋下到對岸修道院約 20 分鐘，沿路都是河景，但全程上坡。Serra do Pilar 修道院外的觀景台看大橋和老城最完整，日落約 19:45，多留一小時等大橋亮燈。最後走大橋上層回波多，會經過主教座堂外面；上層有地鐵通過，走在人行道上。走不動就從 Jardim do Morro 站搭地鐵 D 線過橋，住 Bolhão 在 Trindade 轉車。", photo: "morro", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"},
+   {when: "付費景點", title: "萊羅書店、證券交易所宮、酒窖，挑一個", text: "三個都要先訂時段，全排會太趕。萊羅書店每天 9:00–19:00，剛開門人較少；證券交易所宮只能跟導覽參觀；加亞酒窖可以試喝波特酒。牧師塔登頂另外買票，上午經過時看體力決定。"},
+   {when: "咖啡 · 上午會經過", title: "Majestic Café：羅琳真的寫作過的地方", text: "1920 年代的華麗老咖啡館，木雕、大鏡子和水晶燈都還在，常被列入世界最美咖啡館。J.K. 羅琳說自己在這裡寫過作，哈利波特迷來這裡才對。週一到週六 9:00–23:00，週日休息，9/13 是週一有開。價格比一般咖啡館高，坐下前先看門口菜單；9 點剛開門比較不用等。"},
+   {when: "購物 · 下午會經過", title: "花街 Rua das Flores", text: "從聖本篤車站旁走到底約 500 公尺，不停下來只要 6 分鐘，兩邊都是紀念品和特色小店，建議留 40 分鐘慢慢逛。走到底有蛋塔店 Castro，買一顆再往河邊走。"},
+   {when: "正餐和法朵", title: "其他順路選擇", text: "Café Santiago 的濕答答三明治（Francesinha）份量大，可以兩人分一份。想在波多聽法朵，有 Ideal Clube de Fado、Casa do Fado、Fado na Baixa 和 Fado Maior do Porto，先看最新評價再訂位。"}
   ]
  }, {
   title: "藍白花磚散步",
