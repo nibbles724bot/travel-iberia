@@ -35,6 +35,6 @@ for(const c of [zh,en]){
  c.escapeHTML=v=>String(v??'');c.optimizedPhoto=p=>p.image;c.placeMapUrl=p=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.title);c.portoTransport=()=>'<transport-guide />';c.document.getElementById=()=>({innerHTML:'<map />'});
  const source=await readFile(c===en?'en/app.js':'app.js','utf8');vm.runInContext(source.slice(source.indexOf('function cityStory('),source.indexOf('const flightChapter='))+';this.story=cityStory;',c);
  assert.equal(c.story('porto',null),'');assert(c.story('porto',1).includes('<transport-guide />'));
- assert(c.story('porto',2).includes('<map />'));assert(c.story('lisbon',5).includes('<map />'));assert(c.story('seville',10).includes('<map />'));assert(c.story('madrid',14).includes('Palacio de Cristal'));
+ assert(c.story('porto',2).includes('<map />'));assert(c.story('lisbon',5).includes('<map />'));assert(c.story('seville',10).includes('<map />'));assert(c.story('madrid',13).includes('Palacio de Cristal'));assert(!c.story('madrid',14).includes('Palacio de Cristal'));
 }
 console.log('Passed English route, booking links, local assets, day-specific stories and bilingual budget parity.');

@@ -53,7 +53,7 @@ const cities = [
   "color": "#e8ad95",
   "symbol": "✿",
   "stay": "Centro／大教堂周邊",
-  "intro": "順路停科爾多瓦，紅色宮殿是這段的主角。"
+  "intro": "從塞維亞直達，省去科爾多瓦中停，把完整一天留給阿爾罕布拉宮。"
  },
  {
   "id": "madrid",
@@ -90,19 +90,19 @@ const plan = [
  ],
  [
   "porto",
-  "抵達波多，把步調放慢",
-  "抵達波多機場，接駁至旅宿並寄放行李。",
-  "有體力再到 Ribeira 河畔散步，累了就休息。",
-  "旅宿附近晚餐，調整時差。",
-  "宿波多；抵達日不排付費預約，保留延誤與補眠彈性。"
+  "抵達波多，河畔與加亞輕散步",
+  "抵達波多機場，接駁旅宿、寄放行李並休息；不訂固定時段的酒窖導覽。",
+  "若航班早到且精神足夠，從 Ribeira 河畔走路易一世大橋下層到加亞酒窖區；可現場選簡單品酒，不再排市區登塔。",
+  "在旅宿或河畔附近晚餐；累了直接搭車回去，不勉強過河。",
+  "宿波多。抵達日以恢復體力為主，加亞與品酒都是有餘裕才做；若延誤就取消，不移到隔天硬塞。"
  ],
  [
   "porto",
-  "瓷磚、老城與一座河上的橋",
-  "走市區線：聖伊德豐索教堂、靈魂禮拜堂、同盟大道、牧師塔，到卡爾莫教堂看花磚牆。",
-  "走河岸線：聖本篤車站、波多主教座堂、花街，下坡到里貝拉廣場。萊羅書店、證券交易所宮、加亞酒窖三選一，都要先訂時段。",
-  "過路易一世大橋下層到加亞，搭纜車上 Jardim do Morro 花園看夕陽，等大橋亮燈後走上層回來。",
-  "宿波多；坡路與階梯多，搭配叫車。付費景點三選一，主行程以老城為主。"
+  "老城與萊羅書店，傍晚 Jardim do Morro",
+  "優先預約萊羅書店最早可訂場次，再依體力看附近卡爾莫教堂外觀與牧師塔；登塔選配。",
+  "參觀聖本篤車站與波多主教座堂，午餐後回旅宿休息；其他花磚教堂、咖啡館只選順路一處。",
+  "傍晚走大橋上層或搭地鐵 D 線到 Jardim do Morro 看夕陽；回程可搭車，不再繞加亞酒窖或橋下河岸。",
+  "宿波多。今天只走老城核心與夕陽兩段，步行約 4–6 公里，可用地鐵縮短；不追求所有清單打卡，酒窖已移到抵達日選配。"
  ],
  [
   "porto",
@@ -138,27 +138,27 @@ const plan = [
  ],
  [
   "algarve",
-  "向南到阿爾加維，先安頓下來",
-  "里斯本前往拉古什或波爾蒂芒；先依船遊出發碼頭選住宿，再比較城際巴士或 Tunes 轉乘火車。",
-  "南下含轉乘及接駁先留半天；波爾蒂芒估約 4–5 小時，拉古什依班次另留餘裕，入住後午休。",
-  "旅宿附近晚餐，確認明日船班集合點與海況通知。",
-  "住宿只選 Lagos 拉古什或 Portimão 波爾蒂芒，法魯僅作轉車點、不住宿。若搭火車需確認 Tunes 接續班次，這天只移動與休息。"
+  "南下阿爾加維，海邊慢慢安頓",
+  "早上搭 CP Alfa Pendular／Intercidades 到 Tunes，再轉區間車或叫車至拉古什／波爾蒂芒。里斯本到 Tunes 約 2.5–3.5 小時僅為火車段估計。",
+  "含轉乘、接駁與放行李，先保留半天，住宿地整段約 3.5–5 小時或更久。抵達後首選附近海灘散步；若早到且體力足夠，可叫車到七懸谷步道走一小段。",
+  "在天黑前離開懸崖步道，回旅宿附近晚餐；確認隔日集合碼頭、取消規則與海況通知。",
+  "住拉古什或波爾蒂芒，法魯不住宿。9/18 不安排第二次海蝕洞船遊；七懸谷步道非必走，需另計來回車資、留返回時間，不拖行李走。若業者因 9/19 海況建議提前，只有早到且已安頓時才改期至今天，兩天擇一、不重複付費。"
  ],
  [
   "algarve",
-  "貝納吉爾海蝕洞，光從天窗落下",
-  "預訂合規業者的貝納吉爾沿岸船遊，優先選較早船班；依業者到指定碼頭集合。",
-  "船遊估 1.5–2 小時，集合與接駁另留時間。午餐後可短暫看馬里尼亞海灘／海岸景觀，累了就回旅宿。",
-  "回拉古什或波爾蒂芒的旅宿休息，整理隔天跨境移動的行李。",
-  "宿拉古什或波爾蒂芒，不住法魯。海況與港務管制可能取消或禁止進洞，選有明確改退規則的團；不游泳進洞、不登上洞內沙灘，不安排自行划艇。海浪不適合時改海岸散步，不強行出海。2027 規定須再確認。"
+  "貝納吉爾主行程，海岸依體力選配",
+  "上午參加合規業者的貝納吉爾船班，依實際海況決定是否出航／進洞；上午不保證海況或採光最好。只訂一次海蝕洞活動。",
+  "船遊約 1.5–2 小時，集合接駁另計。若碼頭位置與體力允許，再接 Praia da Marinha 馬里尼亞海灘；不預設從拉古什或波爾蒂芒碼頭可直接步行到海灘。",
+  "回住宿地休息，整理 9/20 跨境行李，別再排第二次船遊。",
+  "船遊為主；若偏好獨木舟，只考慮官方允許、持牌業者帶領的替代活動，另核對集合點、海況與報價，不自行划艇。不游泳進洞、不登洞內沙灘；取消則改陸上海岸活動，9/20 不補船遊。"
  ],
  [
   "seville",
-  "全程最累的跨境日，只移動與晚餐",
-  "由拉古什或波爾蒂芒前往法魯轉車；波爾蒂芒段先留約 1.5–2 小時含轉乘，拉古什出發需另留更長緩衝，依實際班次確認。",
-  "法魯→塞維亞巴士保守估約 3.5–4 小時；加上住宿地到法魯、候車與轉乘，預留一整天，可能傍晚才抵達。",
-  "抵達後只辦理入住、在旅宿附近吃晚餐與休息；完全不排景點或門票。",
-  "兩段車班先確認接續，西班牙比葡萄牙快 1 小時，票面抵達時間須換算。法魯只轉車、不住宿；9/20 不補塞任何觀光點，9/21 才是塞維亞唯一完整觀光日。"
+  "跨境移動日：上午巴士或包車",
+  "葡萄牙南部與安達魯西亞沒有直達跨境火車。A 案：優先查住宿地附近直達塞維亞的上午巴士；若沒有合適班次，再由 Faro 或 Albufeira 轉 ALSA／FlixBus。",
+  "A 案 Faro→塞維亞巴士約 2.5–4 小時依停站與班次而異，住宿地接駁、候車另計。B 案包車可直送飯店，從拉古什／波爾蒂芒起算約 3–4 小時或更久，不把 Faro 出發的時間套用全段。",
+  "抵達後入住、附近散步吃 Tapas、休息；完全不排景點與定時門票。",
+  "先核對整段銜接與行李規則，西班牙比葡萄牙快 1 小時。包車須先拿整車含稅、過路費及行李報價，兩人分攤後再決定；若採包車，替換現有接駁與跨境巴士預算，不重複加計。"
  ],
  [
   "seville",
@@ -170,11 +170,11 @@ const plan = [
  ],
  [
   "granada",
-  "科爾多瓦有條件中停，行李與車班先確認",
-  "A 案：早班火車塞維亞→科爾多瓦。出發前確認寄放地點、營業時間、行李尺寸及可用性，再訂兩段車票。",
-  "扣除寄取行李與車站往返後，市區先保守抓約 3 小時；只參觀清真寺主教座堂約 1.5–2 小時，中午以室內為主，不再塞橋、花巷或購物。",
-  "取回行李搭車前往格拉納達，抵達後用餐與休息，為明日阿爾罕布拉留體力。",
-  "2027/9/22 為週三，不是週日；仍須查當日宗教活動與開放日曆。B 案：行李寄放不確定或兩段車班接不上，就取消中停，直接搭塞維亞→格拉納達巴士（約 3–4 小時，依班次），不趕末班車。"
+  "塞維亞慢早餐，直達格拉納達",
+  "悠閒早餐後，搭 Renfe Avant 直達格拉納達，常見車程約 2.5–3 小時；以 2027 車班確認，不下車中停科爾多瓦。",
+  "寄放行李、午餐與休息後，依開放時段參觀格拉納達大教堂，再走一小段 Alcaicería 阿拉伯市集街。",
+  "在市中心簡單晚餐，提早休息，為翌日阿爾罕布拉宮保留體力。",
+  "取消科爾多瓦中停，沒有寄物櫃與兩段車票的壓力；直達指免換車，不代表途中不停站。若當日直達火車不合適，可改 ALSA 塞維亞→格拉納達巴士約 3–4 小時。大教堂入內依抵達時間與體力，太晚就只看外觀。"
  ],
  [
   "granada",
@@ -186,19 +186,19 @@ const plan = [
  ],
  [
   "madrid",
-  "抵達馬德里，留白與藝術的午後",
-  "早班火車格拉納達→馬德里，估約 3.5–4.5 小時。",
-  "預設不進皇宮。抵達、寄放行李及午餐後，若有體力與合適入場時段，才選普拉多；較晚抵達就只到麗池公園短暫散步。",
-  "旅宿附近晚餐，早點休息，不補塞皇宮。",
-  "格拉納達早班火車估約 4 小時，另留車站接駁及行李時間。普拉多為彈性選擇，不預約無法銜接的門票；若今天沒參觀，改 9/25 下午並刪減公園。皇宮固定移至 9/25。"
+  "抵達馬德里，普拉多與短暫公園散步",
+  "早上搭格拉納達→馬德里火車，估約 3.5–4.5 小時；加上接駁與寄放行李，下午開始市區行程。",
+  "以普拉多美術館為今天唯一主要入內景點，預約下午購票時段；若抵達順利，參觀後可到附近麗池公園短暫散步，不逛完整公園。",
+  "若改用普拉多目前週一至週六 18:00–20:00 免費時段，須確認 2027 規則與候位，公園可省略；晚餐後休息。",
+  "預設不進皇宮。普拉多只安排 9/24，不再重列到 9/25；免費入場不保證免排隊。若火車延誤，縮短或取消美術館／公園，不硬塞隔天。"
  ],
  [
   "madrid",
-  "皇宮的一個上午，午後保留彈性",
-  "預約馬德里王宮，預留約 2–3 小時，從容欣賞宮殿。",
-  "若前一天已看普拉多，今天逛麗池公園與午休；若未看，下午改普拉多並取消公園，不兩者全排。",
-  "Las Letras 文學區晚餐，早點休息。",
-  "宿馬德里；皇宮依 9/25 官方開放預約，國事活動可能調整。9/26 保留托雷多，不再挪皇宮過去。"
+  "王宮上午，文學區與太陽門慢逛",
+  "預約馬德里王宮開門第一批可訂時段，預留約 2–3 小時。",
+  "中午聖米格爾市場若已恢復開放就順路用餐；目前有整修公告，未確認重開則改在主廣場附近用餐。午後依體力散步至太陽門廣場與 Las Letras 文學區。",
+  "挑喜歡的街區晚餐，回旅宿休息；不再排普拉多或麗池公園。",
+  "宿馬德里。今天以王宮＋市中心為主，午後不用走完全部街區；市場 2027 開放須先確認，水晶宮只屬前一天公園的外觀選配。"
  ],
  [
   "madrid",
@@ -210,27 +210,27 @@ const plan = [
  ],
  [
   "barcelona",
-  "搭高鐵到海邊，走進哥德區",
-  "Madrid Puerta de Atocha 搭高鐵到 Barcelona Sants，估約 3–3.5 小時。",
-  "入住後逛哥德區與巴塞隆納主教座堂外觀。",
-  "旅宿附近晚餐，為明天預留體力。",
-  "宿巴塞隆納；起訖車站與時間依車票確認，抵達日不排硬性入場。Sants 車站與地鐵上拖著行李最容易被盯上，包包放身前、手機收好。"
+  "到巴塞隆納，老城與音樂宮",
+  "選早班高鐵 Madrid Puerta de Atocha→Barcelona Sants，常見約 2.5–3.5 小時；依車票核對，抵達後放行李、午餐。",
+  "先在哥德區與巴塞隆納主教座堂周邊散步；音樂宮安排較晚、確定接得上的參觀時段，約 50 分鐘。主教座堂以外觀為主，避免再多一張定時票。",
+  "老城簡單晚餐後休息，不再繞到格拉西亞大道。",
+  "音樂宮已由 9/29 移到今天。只在車票與入場緩衝確定後買可接受條款的票；若怕誤點，就將音樂宮保留 9/29 並替換高第住宅入內，絕不買兩次或塞兩個住宅。"
  ],
  [
   "barcelona",
-  "早上奎爾公園，午後進聖家堂聽導覽",
-  "奎爾公園選最早對一般遊客開放的可訂時段；避開中午戶外高溫，不把居民專用晨間當成可入場。",
-  "午餐與休息後進聖家堂：先跟真人導覽約 50 分鐘，再用中文語音導覽自己慢慢看，共留 2–3 小時。",
-  "Gràcia 街區簡單晚餐，累了就回旅宿。",
-  "聖家堂遲到就不能入場，請提早到；帶護照正本與耳機，遵守服裝規定。兩處分別預約，保留至少 3 小時間隔與上山交通時間。音樂宮改排 9/29，取代高第住宅入內，不另加聖保羅醫院。"
+  "上午聖家堂，午後奎爾公園",
+  "預約聖家堂上午 09:00–10:30 間可訂的入場／導覽場次，含真人導覽與自行參觀共留 2–3 小時；不是必須 10:30 離場。",
+  "午餐與休息後前往奎爾公園，選下午較晚的一般遊客時段避開最熱時段。兩張票的入場時間至少留 4 小時，再依導覽長度與交通增加餘裕。",
+  "公園後依體力在 Gràcia 街區喝咖啡、晚餐，累了直接回旅宿。",
+  "兩處分開預約，別只為特定採光壓縮參觀；上午光線受季節、天氣與館內位置影響。聖家堂遲到可能拒絕入場，帶護照正本、耳機並遵守服裝規定。"
  ],
  [
   "barcelona",
-  "音樂宮參觀，告別地中海",
-  "上午依預約參觀加泰隆尼亞音樂宮。官方參觀約 50 分鐘，連同提早抵達與入場預留 1–1.5 小時。",
-  "格拉西亞大道看巴特婁之家、米拉之家外觀，之後回旅宿午休與整理行李；不再另訂高第住宅入內。",
-  "依體力到巴塞隆內塔海灘散步、告別晚餐。",
-  "宿巴塞隆納；音樂宮取代原本的高第住宅入內，門票不重複加計。參觀票不等於音樂會票，想聽演出須另確認；累了縮短下午散步。海灘上隨時顧好包包與手機。"
+  "格拉西亞大道與地中海收尾",
+  "正式參觀巴特婁之家；米拉之家先看外觀。若更喜歡米拉之家，可一對一替換巴特婁之家，不買兩座入內票。",
+  "格拉西亞大道慢逛、午休後，依體力去巴塞隆內塔海灘吹海風；不再排音樂宮。",
+  "海邊或住宿附近吃海鮮燉飯／告別晚餐，整理回程行李。",
+  "宿巴塞隆納。音樂宮原則已於 9/27 參觀；若因抵達日誤點風險改回今天，就用它取代高第住宅入內，兩者擇一。海灘看好手機、包包，餐廳先看菜單與份量。"
  ],
  [
   "barcelona",
@@ -252,16 +252,16 @@ const plan = [
 const dayPlaces = [
  [],
  [
-  "ribeira"
+  "ribeira",
+  "luis",
+  "gaia"
  ],
  [
+  "lello",
+  "clerigos",
   "sao-bento",
   "porto-cathedral",
-  "clerigos",
-  "lello",
-  "luis",
-  "morro",
-  "gaia"
+  "morro"
  ],
  [
   "douro"
@@ -281,9 +281,7 @@ const dayPlaces = [
   "pena",
   "regaleira"
  ],
- [
-  "benagil"
- ],
+ [],
  [
   "benagil",
   "marinha"
@@ -296,7 +294,6 @@ const dayPlaces = [
   "plaza-espana"
  ],
  [
-  "cordoba-mosque",
   "granada-cathedral"
  ],
  [
@@ -312,8 +309,8 @@ const dayPlaces = [
  ],
  [
   "royal-madrid",
-  "retiro",
-  "prado",
+  "sol",
+  "plaza-mayor",
   "letras"
  ],
  [
@@ -323,15 +320,15 @@ const dayPlaces = [
  ],
  [
   "gothic",
-  "barcelona-cathedral"
+  "barcelona-cathedral",
+  "palau"
  ],
  [
-  "guell",
   "sagrada",
+  "guell",
   "gracia"
  ],
  [
-  "palau",
   "batllo",
   "mila",
   "passeig",
@@ -347,14 +344,14 @@ const dayEffort = [
   "低"
  ],
  [
-  "2–4",
-  "河畔平路，回旅宿有坡",
+  "1–3",
+  "河畔為主，過橋選配；抵達疲累可取消",
   "低"
  ],
  [
-  "6–9",
-  "陡坡、石階與橋面",
-  "高"
+  "4–6",
+  "老城坡道與階梯，夕陽段可用地鐵縮短",
+  "中"
  ],
  [
   "2–4",
@@ -378,8 +375,8 @@ const dayEffort = [
  ],
  [
   "1–3",
-  "車站平路、轉乘及久坐",
-  "低"
+  "車站轉乘與短海岸散步，懸崖步道選配會增加體力負擔",
+  "低至中"
  ],
  [
   "2–4",
@@ -397,9 +394,9 @@ const dayEffort = [
   "中高"
  ],
  [
-  "3–5",
-  "寄取行李、轉乘與室內參觀，時間較緊",
-  "中高"
+  "2–4",
+  "免中停寄物，格拉納達市中心慢逛",
+  "低至中"
  ],
  [
   "6–9",
@@ -408,12 +405,12 @@ const dayEffort = [
  ],
  [
   "2–4",
-  "長途移動後少量步行，博物館依體力選配",
+  "移動後美術館久站，公園只短暫散步",
   "中"
  ],
  [
-  "4–7",
-  "宮殿室內久站，午後二擇一",
+  "4–6",
+  "王宮久站、市中心平路；街區可縮短",
   "中"
  ],
  [
@@ -460,7 +457,7 @@ const bookingCatalog = {
   "https://www.museodelprado.es/en/visit-the-museum",
   "2.5–3 小時",
   "通常每日開放；特定假日休館，以官網日曆確認",
-  "9/24 下午僅在抵達時間與體力足夠時安排；否則改 9/25 下午，替代公園。二選一日期，不重複購票。"
+  "只安排 9/24。優先預約下午購票場次；目前週一至週六 18:00–20:00 免費時段須再核對 2027 規則與候位，若選免費時段就可省略公園，不在 9/25 重複安排。"
  ],
  "cordoba-mosque": [
   "清真寺主教座堂",
@@ -474,7 +471,7 @@ const bookingCatalog = {
   "https://tickets.alhambra-patronato.es/en/",
   "整園區 4–5 小時",
   "通常每日開放；特殊節日與活動依官方日曆",
-  "阿爾罕布拉宮門票熱門，納斯里德宮（Nasrid Palaces，亦譯奈斯爾宮殿）尤其搶手。提前準備姓名與護照資料，開放旅期售票後優先訂指定時段；具名票需與護照一致。"
+  "現在就查官方售票日曆；官方旅遊資料有提前三個月與一年等不同說明，不把六月當成保證開賣點。納斯里德宮指定時段優先，姓名須與護照一致。"
  ],
  "alcazar": [
   "塞維亞王宮",
@@ -516,7 +513,7 @@ const bookingCatalog = {
   "https://sagradafamilia.org/en/sagrada-familia-and-guided-tour",
   "2–3 小時",
   "通常每日開放；宗教活動會調整時段",
-  "9/28 午後預約。選「Sagrada Família with guided tour」：含入場、約 50 分鐘真人導覽與語音導覽 App，目前每人 €30。導覽語言依季節與時段而異，訂票時選聽得懂的場次；語音導覽有中文。",
+  "9/28 選上午 09:00–10:30 間可訂入場／導覽場次，共留 2–3 小時。選能理解的真人導覽語言，帶耳機；到奎爾公園下一張票入場至少留 4 小時，依導覽與交通加長緩衝。",
   "必進・必聽導覽"
  ],
  "guell": [
@@ -524,7 +521,7 @@ const bookingCatalog = {
   "https://parkguell.barcelona/en/buy-tickets/",
   "1.5–2 小時",
   "通常每日開放，部分時段限制一般遊客",
-  "9/28 選最早對一般遊客開放的可訂時段，非居民專用晨間；聖家堂改午後，保留至少 3 小時間隔。"
+  "9/28 改選較晚的下午一般遊客場次，在聖家堂、午餐與休息後前往。官方目前可提前三個月預約，約 2027/6/28 開始留意，不必等到七月底。"
  ],
  "batllo": [
   "巴特婁之家（擇一）",
@@ -545,7 +542,7 @@ const bookingCatalog = {
   "https://www.livrarialello.pt/en/",
   "45–60 分鐘",
   "每天 9:00–19:00（2026/12 官網），出發前再確認",
-  "與證券交易所宮、加亞酒窖三選一。門票要先選時段，可折抵買書。"
+  "預約 9/13 最早可訂場次，作為當天主要付費市區景點；不再同日加證券交易所宮或定時酒窖導覽。票券與購書折抵規則依官網確認。"
  ],
  "douro": [
   "杜羅河谷正式一日遊",
@@ -566,15 +563,22 @@ const bookingCatalog = {
   "https://www.visitportugal.com/en/content/praia-de-benagil",
   "船遊約 1.5–2 小時，集合接駁另留時間",
   "依海況與港務公告開停，不保證能進洞",
-  "先確認出發碼頭、是否進洞、退改與取消規則；選合規業者，不游泳進洞、不登洞內沙灘。連結為官方旅遊資訊，實際訂票須向業者確認。"
+  "只安排一次，9/19 為主；僅在業者建議且 9/18 早到安頓後才提前改期，不重複訂兩團。確認碼頭、接駁、進洞限制與改退規則；上午不保證海況穩定。"
  ],
  "palau": [
   "加泰隆尼亞音樂宮",
   "https://www.palaumusica.cat/en/buy-tickets_1641072/",
   "參觀約 50 分鐘；含入場預留 1–1.5 小時",
   "依排練、音樂會與官方參觀日曆調整，先查可預訂時段。",
-  "安排 9/29 上午；可選導覽或自行參觀，參觀票與音樂會票分開。取代原本高第住宅入內，不同時預購兩者門票。",
+  "改排 9/27 下午較晚時段，須先確認早班火車、放行李與午餐後有充足誤點緩衝。若不想冒移動日風險，可改 9/29 並取代高第住宅入內；參觀票與音樂會票不同，不重複購票。",
   "建議預約"
+ ],
+ "granada-cathedral": [
+  "格拉納達大教堂",
+  "https://catedraldegranada.com/precios-horarios-de-la-visita/",
+  "約 1 小時",
+  "禮拜與宗教活動可能限制參觀，以官方日曆確認。",
+  "9/22 抵達並休息後參觀；若晚到或疲累，改看外觀，把體力留給翌日阿爾罕布拉宮。"
  ]
 };
 const bookingDays = [
@@ -604,7 +608,7 @@ const bookingDays = [
   "seville-cathedral"
  ],
  [
-  "cordoba-mosque"
+  "granada-cathedral"
  ],
  [
   "nasrid"
@@ -618,13 +622,15 @@ const bookingDays = [
  [
   "toledo-cathedral"
  ],
- [],
- [
-  "guell",
-  "sagrada"
- ],
  [
   "palau"
+ ],
+ [
+  "sagrada",
+  "guell"
+ ],
+ [
+  "batllo"
  ],
  [],
  []
@@ -761,22 +767,10 @@ const transportCosts = [
   35
  ],
  [
-  "塞維亞→科爾多瓦",
-  "火車",
-  15,
-  35
- ],
- [
-  "科爾多瓦→格拉納達",
-  "火車",
-  25,
-  55
- ],
- [
-  "科爾多瓦行李寄放",
-  "行李",
-  5,
-  12
+  "塞維亞→格拉納達直達火車",
+  "規劃估值，依 2027 車票確認",
+  35,
+  65
  ],
  [
   "格拉納達→馬德里",
@@ -865,362 +859,354 @@ const placeNotes = {
  "clerigos": "又譯教士塔，高約 75 公尺，在老城抬頭常常看得到。18 世紀的巴洛克建築，由建築師納索尼（Nicolau Nasoni）設計，1763 年完工。買票可以登頂看 360 度市景，要爬 200 多階。",
  "ribeira": "杜羅河邊的小廣場，彩色老屋圍著露天座位，餐廳和小店很多。適合點杯飲料配河景，坐下來歇歇腳。",
  "luis": "橫跨杜羅河的雙層鐵橋，上下層都可步行，是看河景與日落的經典位置。白天和亮燈後是兩種風景，9/13 傍晚可以一次看到。",
- "palau": "現代主義音樂廳，以彩色玻璃天窗、馬賽克與室內裝飾聞名。9/29 上午正式安排入內；參觀票與音樂會票分開。"
+ "palau": "現代主義音樂廳，以彩色玻璃天窗、馬賽克與室內裝飾聞名。9/27 午後較晚時段參觀，抵達後留充分緩衝；參觀票與音樂會票分開。"
 };
 // A short story shown at the top of a city's chapter. photo = key in places.
 const cityStories = {
- "lisbon": [
-  {
-   "title": "Fado 法朵之夜",
-   "lead": "一把吉他、一個歌聲，9/16 晚餐時聽一場。",
-   "parts": [
+  "lisbon": [
     {
-     "when": "先認識它",
-     "title": "葡萄牙的靈魂歌謠",
-     "text": "法朵（Fado）是葡萄牙傳統音樂，19 世紀在里斯本的老街區傳唱開來。歌手配著葡萄牙吉他，唱思念、命運、愛情與大海。2011 年列入聯合國教科文組織非物質文化遺產。"
+      "title": "Fado 法朵之夜",
+      "lead": "一把吉他、一個歌聲，9/16 晚餐時聽一場。",
+      "parts": [
+        {
+          "when": "先認識它",
+          "title": "葡萄牙的靈魂歌謠",
+          "text": "法朵（Fado）是葡萄牙傳統音樂，19 世紀在里斯本的老街區傳唱開來。歌手配著葡萄牙吉他，唱思念、命運、愛情與大海。2011 年列入聯合國教科文組織非物質文化遺產。"
+        },
+        {
+          "when": "9/16 晚上",
+          "title": "找一間小酒館，邊吃邊聽",
+          "text": "阿爾法瑪（Alfama）和莫拉里亞（Mouraria）的老巷裡，有很多法朵小酒館與餐廳。演出多在晚餐後開始，熱門店先訂位，並問清楚開演時間、低消和表演費。隔天要去辛特拉，聽完前段就回旅宿，老街坡多，直接叫車。"
+        },
+        {
+          "when": "入場禮儀",
+          "title": "燈光暗下來，就別說話",
+          "text": "歌手開唱時，全場會安靜下來。請停下聊天和點餐，手機靜音，拍照前先問店家、不開閃光燈，唱完再鼓掌。"
+        },
+        {
+          "when": "備案",
+          "title": "在波多也聽得到",
+          "text": "波多同樣有法朵餐廳和小型演出。9/13 看完夕陽還有體力，也可以提前在波多聽，9/16 就能早點休息。"
+        }
+      ]
     },
     {
-     "when": "9/16 晚上",
-     "title": "找一間小酒館，邊吃邊聽",
-     "text": "阿爾法瑪（Alfama）和莫拉里亞（Mouraria）的老巷裡，有很多法朵小酒館與餐廳。演出多在晚餐後開始，熱門店先訂位，並問清楚開演時間、低消和表演費。隔天要去辛特拉，聽完前段就回旅宿，老街坡多，直接叫車。"
+      "title": "Lisboa Card · 先算再買",
+      "lead": "交通＋指定景點通行；不是所有景點都免費，也不一定需要買滿 72 小時。",
+      "parts": [
+        {
+          "when": "使用方式",
+          "title": "24／48／72 小時，首次使用啟用",
+          "text": "里斯本官方城市卡，含適用交通與部分景點免費或折扣。首次使用才啟用；連續時數不是日曆天。2027/9 月價格尚待公布，購買前查官網，不把現行票價當成旅期報價。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Ask%20Me%20Lisboa",
+          "source": "https://shop.visitlisboa.com/products/lisboa-card"
+        },
+        {
+          "when": "交通範圍",
+          "title": "市區交通與辛特拉／卡斯凱什市郊火車",
+          "text": "適用地鐵、CARRIS 指定公車與電車，以及 CP 適用市郊路線。辛特拉火車不等於佩納宮門票、山區接駁或所有交通都包含；波多→里斯本的 AP／IC 長途車也不在此範圍。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Lisboa%20Rossio%20train%20station",
+          "source": "https://www.cp.pt/info/en/w/lisboa-card-benefits"
+        },
+        {
+          "when": "目前行程怎麼選",
+          "title": "先比較 9/16 貝倫日，再決定時數",
+          "text": "先加總真正會入內的景點票價與交通費，再和卡價比較。只逛街巷、吃蛋塔或看建築外觀時，不必為回本多塞景點；9/17 辛特拉以指定時段門票優先。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Belem%20Lisboa",
+          "source": "https://shop.visitlisboa.com/products/lisboa-card"
+        },
+        {
+          "when": "預約限制",
+          "title": "持卡仍可能要預約",
+          "text": "目前官方對熱羅尼莫斯修道院與貝倫塔要求持實體卡號另約時段，卡友名額有限，買卡不保證入場；辛特拉宮殿折扣與預售票限制另查。先確認能否配合門票，再決定是否買卡，預算不重複加計已涵蓋費用。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+          "source": "https://shop.visitlisboa.com/products/lisboa-card"
+        }
+      ]
     },
     {
-     "when": "入場禮儀",
-     "title": "燈光暗下來，就別說話",
-     "text": "歌手開唱時，全場會安靜下來。請停下聊天和點餐，手機靜音，拍照前先問店家、不開閃光燈，唱完再鼓掌。"
+      "title": "上城、Bica 與希亞多慢逛",
+      "lead": "9/15 下午依抵達時間選一小段；咖啡與晚餐為候選，不全排。",
+      "parts": [
+        {
+          "when": "城市氣氛",
+          "title": "Bairro Alto 上城",
+          "text": "上城位於下城西北側的山丘，與希亞多街區相接。白天看老街與小店，夜間則有酒吧、餐廳與音樂文化；抵達日走累就回旅宿，不必為夜生活熬夜。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Bairro%20Alto%20Lisboa",
+          "source": "https://www.visitlisboa.com/en/places/bairro-alto"
+        },
+        {
+          "when": "交通與拍照 · 選配",
+          "title": "Bica 登山纜車街道",
+          "text": "這是沿斜坡街道行駛的登山纜車，不是一般路面電車，也不是空中纜車。2026/12/15 查核 CARRIS：Bica、Glória、Lavra 與 Santa Justa 仍列暫停服務；2027 是否恢復須出發前再查。以街景外觀選配，不預設可搭乘，勿走入軌道拍照。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica%20Lisboa",
+          "source": "https://carris.pt/viaje/alteracoes-de-servico/ascensores-e-elevador-da-carris-temporariamente-encerrados/"
+        },
+        {
+          "when": "咖啡停留 · 選配",
+          "title": "A Brasileira 巴西人咖啡館",
+          "text": "1905 年創立於希亞多，是里斯本文人與藝術家的歷史聚會地，門外有佩索亞銅像。散步途中可喝咖啡、看建築；先看菜單與現場候位，不把它當成必排正餐。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20A%20Brasileira%20Chiado%20Lisboa",
+          "source": "https://www.visitportugal.com/pt-pt/content/cafe-a-brasileira-lisboa"
+        },
+        {
+          "when": "9/15 晚餐候選",
+          "title": "Café Buenos Aires 阿根廷小酒館",
+          "text": "位於 Calçada do Duque 31 B，可配合希亞多周邊散步，想去先訂位。官網目前列週一至週六晚間營業，且不接受信用卡／簽帳金融卡，2027 再確認營業與付款方式。這是晚餐候選，非 9/16 法朵演出餐廳。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Buenos%20Aires%20Calcada%20do%20Duque%2031%20B%20Lisboa",
+          "source": "https://www.cafebuenosaires.pt/en/"
+        }
+      ]
     },
     {
-     "when": "備案",
-     "title": "在波多也聽得到",
-     "text": "波多同樣有法朵餐廳和小型演出。9/13 看完夕陽還有體力，也可以提前在波多聽，9/16 就能早點休息。"
+      "title": "貝倫半日 · 修道院、蛋塔與河岸",
+      "lead": "9/16 修道院＋蛋塔為主；河岸看體力，不為四個點壓縮休息與法朵。",
+      "parts": [
+        {
+          "when": "優先 · 依入場時段",
+          "title": "熱羅尼莫斯修道院",
+          "text": "貝倫區的核心參觀重點，與貝倫塔同在 1983 年列入世界遺產。依已確認的票種、時段與當日開放安排，參觀後再去附近蛋塔店。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+          "source": "https://whc.unesco.org/en/list/263",
+          "photo": "jeronimos"
+        },
+        {
+          "when": "順路點心",
+          "title": "Pastéis de Belém 百年蛋塔老店",
+          "text": "店家自 1837 年開始製作貝倫蛋塔，位在修道院附近。外帶或內用擇一，排隊過長就縮短停留，不另排第二間分店。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa",
+          "source": "https://pasteisdebelem.pt/en/history/"
+        },
+        {
+          "when": "河岸選配 · 外觀為主",
+          "title": "發現者紀念碑",
+          "text": "從修道院往河岸方向走，感受葡萄牙航海歷史；當天以外觀與河景為主，不預設登頂。往河岸須依合法人行通道穿越道路與鐵路，不能照示意圖直穿。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Padrao%20dos%20Descobrimentos%20Lisboa",
+          "source": "https://www.visitportugal.com/en/content/discovering-lisbon",
+          "photo": "discoveries"
+        },
+        {
+          "when": "再往西 · 有體力才去",
+          "title": "貝倫塔 Torre de Belém",
+          "text": "16 世紀港口防禦建築，也是葡萄牙航海時代的象徵；1983 年與修道院一起列入世界遺產。位於紀念碑西側河岸，當天以外觀選配；入內與持卡預約另確認，時間不足就省略。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa",
+          "source": "https://whc.unesco.org/en/list/263",
+          "photo": "belem"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Lisboa Card · 先算再買",
-   "lead": "交通＋指定景點通行；不是所有景點都免費，也不一定需要買滿 72 小時。",
-   "parts": [
+  ],
+  "porto": [
     {
-     "when": "使用方式",
-     "title": "24／48／72 小時，首次使用啟用",
-     "text": "里斯本官方城市卡，含適用交通與部分景點免費或折扣。首次使用才啟用；連續時數不是日曆天。2027/9 月價格尚待公布，購買前查官網，不把現行票價當成旅期報價。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Ask%20Me%20Lisboa",
-     "source": "https://shop.visitlisboa.com/products/lisboa-card"
+      "title": "波多怎麼走",
+      "lead": "市區靠雙腳就夠，但要小心石板路大魔王。",
+      "parts": [
+        {
+          "when": "9/12 抵達",
+          "title": "波多機場（OPO）到市區",
+          "text": "搭地鐵 E 線到 Bolhão 約 30–40 分鐘，不用換車；住 São Bento 就在 Trindade 轉 D 線。單程（Z4）€2.30，第一次另付 Andante 卡 €0.60，每人要有自己的卡，上車前先感應。兩人帶大行李，叫 Uber 或 Bolt 約 20 分鐘、€15–25，直接到門口更輕鬆，通常也比排班計程車便宜。地鐵開到半夜 12 點半左右；更晚抵達就叫車、預約接送（約 €25–50），或搭深夜巴士 3M。"
+        },
+        {
+          "when": "市區移動",
+          "title": "景點集中，走路就能走透透",
+          "text": "聖本篤車站、主教座堂、牧師塔、Ribeira 河畔和路易一世大橋都在步行範圍內，不需要買交通一日券。地鐵只要記兩條：紫色 E 線往機場，黃色 D 線貫穿老城，經過 São Bento，再走路易一世大橋上層到對岸的 Jardim do Morro；兩線在 Trindade 站轉乘。"
+        },
+        {
+          "when": "石板路大魔王",
+          "title": "最殘酷的是腳下",
+          "text": "石板路凹凸不平，加上陡坡和階梯，下雨還會滑。穿好走的防滑鞋，別穿新鞋或高跟鞋。行李箱的輪子也很受考驗，出發前先檢查輪子和拉桿；拖行李時不要硬走，直接叫車到旅宿門口。逛街盡量從高處往河邊走，回程再搭車上坡。"
+        },
+        {
+          "when": "有空再搭",
+          "title": "復古電車：坐著看河景",
+          "text": "波多也有路面電車，觀光成分比交通大，部分車身還有花磚圖樣。1 號線從 Ribeira 旁的 Infante 沿河開到海邊的 Passeio Alegre，約 40 分鐘，去程坐靠河那一側。單程約 €6，上車向司機買票，地鐵的 Andante 卡不能用。中午前後常要排隊，9 點剛開或 17 點後人較少；隊伍太長就改搭 500 號公車，同樣沿河到海邊，約 €2.50。"
+        },
+        {
+          "when": "9/15 離開",
+          "title": "火車到里斯本",
+          "text": "搭葡萄牙國鐵（CP）：高速列車 AP 約 2 小時 50 分，城際列車 IC 約 3 小時 15 分；區域列車 R 很慢，不要買。長途車從 Campanhã 站出發，不是聖本篤；從 Bolhão 搭地鐵、從聖本篤搭區間車都能到。票約提前 60 天開賣，大約 7 月中就能查；早買最多省 65%，優惠票通常不能退。葡萄牙鐵路偶爾罷工，出發前一週和前一天都看一下 CP 官網公告。火車停駛或賣完時，改搭 Rede Expressos 或 FlixBus 巴士，約 3 小時 15 分到 3 小時半，從 Campanhã 旁的轉運站出發。飛機雖然只飛 1 小時，加上機場往返要 3–4 小時，不划算。"
+        }
+      ]
     },
     {
-     "when": "交通範圍",
-     "title": "市區交通與辛特拉／卡斯凱什市郊火車",
-     "text": "適用地鐵、CARRIS 指定公車與電車，以及 CP 適用市郊路線。辛特拉火車不等於佩納宮門票、山區接駁或所有交通都包含；波多→里斯本的 AP／IC 長途車也不在此範圍。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Lisboa%20Rossio%20train%20station",
-     "source": "https://www.cp.pt/info/en/w/lisboa-card-benefits"
+      "title": "一日散步路線",
+      "lead": "9/13 老城重點散步，中午休息，傍晚到 Jardim do Morro 看夕陽。",
+      "parts": [
+        {
+          "when": "上午 · 預約入場",
+          "title": "萊羅書店 → 牧師塔",
+          "text": "萊羅書店預約最早可訂場次；之後看牧師塔外觀，登塔依體力選配。卡爾莫花磚牆可短暫繞訪，不再增加定時入內景點。",
+          "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Livraria%20Lello%20Porto&destination=Torre%20dos%20Clerigos%20Porto"
+        },
+        {
+          "when": "下午 · 老城短線",
+          "title": "聖本篤車站 → 波多主教座堂",
+          "text": "午餐與充分休息後，看車站花磚，再到主教座堂，入內依體力決定。今天不再下坡去河畔與酒窖，這兩處已挪到抵達日選配。",
+          "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Sao%20Bento%20Porto&destination=Se%20do%20Porto"
+        },
+        {
+          "when": "傍晚 · 上坡搭車",
+          "title": "Jardim do Morro 夕陽",
+          "text": "搭地鐵 D 線或叫車減少爬坡；也可從主教座堂一側走大橋上層過河。到花園坐著看夕陽，Serra do Pilar 觀景台僅有餘力才加。累了搭地鐵或叫車回旅宿。",
+          "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Se%20do%20Porto&destination=Jardim%20do%20Morro"
+        },
+        {
+          "when": "步調",
+          "title": "只保留一個主要付費景點",
+          "text": "今天主要預約萊羅書店；酒窖品酒移到 9/12 抵達順利且有體力才選配，不預付緊接航班的時段。其他教堂、咖啡館與商店都不是必走清單。"
+        }
+      ]
     },
     {
-     "when": "目前行程怎麼選",
-     "title": "先比較 9/16 貝倫日，再決定時數",
-     "text": "先加總真正會入內的景點票價與交通費，再和卡價比較。只逛街巷、吃蛋塔或看建築外觀時，不必為回本多塞景點；9/17 辛特拉以指定時段門票優先。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Belem%20Lisboa",
-     "source": "https://shop.visitlisboa.com/products/lisboa-card"
-    },
-    {
-     "when": "預約限制",
-     "title": "持卡仍可能要預約",
-     "text": "目前官方對熱羅尼莫斯修道院與貝倫塔要求持實體卡號另約時段，卡友名額有限，買卡不保證入場；辛特拉宮殿折扣與預售票限制另查。先確認能否配合門票，再決定是否買卡，預算不重複加計已涵蓋費用。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
-     "source": "https://shop.visitlisboa.com/products/lisboa-card"
+      "title": "藍白花磚散步",
+      "lead": "三間花磚教堂加一座車站，都在 9/13 的散步路線上。",
+      "parts": [
+        {
+          "when": "第 1 站 · Batalha 廣場",
+          "title": "聖伊德豐索教堂 Igreja de Santo Ildefonso",
+          "text": "正面約有 11,000 片花磚，1932 年由喬治．科拉索（Jorge Colaço）製作。記住這個名字，最後一站也是他的作品。"
+        },
+        {
+          "when": "第 2 站 · Bolhão 地鐵站旁",
+          "title": "靈魂禮拜堂 Capela das Almas",
+          "text": "整面外牆貼滿藍白花磚，1929 年完成，畫的是聖方濟各與聖加大利納的故事。就在熱鬧的 Santa Catarina 街上，人多時要等一下才拍得到整面牆。"
+        },
+        {
+          "when": "第 3 站 · 牧師塔附近",
+          "title": "卡爾莫教堂 Igreja do Carmo",
+          "text": "教堂側面整片都是藍白花磚，20 世紀初貼上，是波多最有名的拍照牆之一。站到對街，才能把整面牆拍進去。"
+        },
+        {
+          "when": "第 4 站 · 河岸線起點",
+          "title": "聖本篤車站 São Bento",
+          "text": "走進大廳，四面牆都是科拉索的花磚畫，描繪葡萄牙的歷史與生活。這裡是使用中的車站，拍照時留意旅客和隨身包包。",
+          "photo": "sao-bento"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "上城、Bica 與希亞多慢逛",
-   "lead": "9/15 下午依抵達時間選一小段；咖啡與晚餐為候選，不全排。",
-   "parts": [
+  ],
+  "seville": [
     {
-     "when": "城市氣氛",
-     "title": "Bairro Alto 上城",
-     "text": "上城位於下城西北側的山丘，與希亞多街區相接。白天看老街與小店，夜間則有酒吧、餐廳與音樂文化；抵達日走累就回旅宿，不必為夜生活熬夜。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Bairro%20Alto%20Lisboa",
-     "source": "https://www.visitlisboa.com/en/places/bairro-alto"
+      "title": "塞維亞佛朗明哥 · 晚間選配",
+      "lead": "9/21 若還有體力再選一場，不排在 9/20 跨境抵達日。",
+      "parts": [
+        {
+          "when": "認識表演",
+          "title": "歌聲、吉他與舞蹈",
+          "text": "佛朗明哥是安達魯西亞的重要表演文化，塞維亞有劇場、tablao 與小酒館等不同形式。比較演出長度、座位、是否含餐飲及費用後，只選一場；原定西班牙廣場若與演出時間衝突，就調整傍晚安排，不硬塞。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+          "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+        },
+        {
+          "when": "候選 · 營運待確認",
+          "title": "La Carbonería 小酒館",
+          "text": "你提供的參考是曾以輕鬆小酒館氣氛著名的 La Carbonería。已有暫停營業的相關訊息，尚未核實恢復；2027 年先向店家確認是否營業，再問場次、入場與消費方式。不把舊文章的「免費、每天三場」寫成已確認安排，也不預先專程前往。",
+          "map": "https://www.google.com/maps/search/?api=1&query=La%20Carboneria%20Sevilla",
+          "source": "https://lacarboneria.com"
+        },
+        {
+          "when": "選擇方式",
+          "title": "小酒館或售票表演，擇一",
+          "text": "若 La Carbonería 未確認開放，從塞維亞官方佛朗明哥指南找其他場館，再核對各館當日節目與票價。沒有合適時段就保留晚餐與休息；表演費目前未另加到預算，確定後再更新。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+          "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+        }
+      ]
     },
     {
-     "when": "交通與拍照 · 選配",
-     "title": "Bica 登山纜車街道",
-     "text": "這是沿斜坡街道行駛的登山纜車，不是一般路面電車，也不是空中纜車。2026/12/15 查核 CARRIS：Bica、Glória、Lavra 與 Santa Justa 仍列暫停服務；2027 是否恢復須出發前再查。以街景外觀選配，不預設可搭乘，勿走入軌道拍照。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica%20Lisboa",
-     "source": "https://carris.pt/viaje/alteracoes-de-servico/ascensores-e-elevador-da-carris-temporariamente-encerrados/"
-    },
-    {
-     "when": "咖啡停留 · 選配",
-     "title": "A Brasileira 巴西人咖啡館",
-     "text": "1905 年創立於希亞多，是里斯本文人與藝術家的歷史聚會地，門外有佩索亞銅像。散步途中可喝咖啡、看建築；先看菜單與現場候位，不把它當成必排正餐。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20A%20Brasileira%20Chiado%20Lisboa",
-     "source": "https://www.visitportugal.com/pt-pt/content/cafe-a-brasileira-lisboa"
-    },
-    {
-     "when": "9/15 晚餐候選",
-     "title": "Café Buenos Aires 阿根廷小酒館",
-     "text": "位於 Calçada do Duque 31 B，可配合希亞多周邊散步，想去先訂位。官網目前列週一至週六晚間營業，且不接受信用卡／簽帳金融卡，2027 再確認營業與付款方式。這是晚餐候選，非 9/16 法朵演出餐廳。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Buenos%20Aires%20Calcada%20do%20Duque%2031%20B%20Lisboa",
-     "source": "https://www.cafebuenosaires.pt/en/"
+      "title": "塞維亞鬥牛 · 場館與賽事分開看",
+      "lead": "Real Maestranza 鬥牛場與博物館列為候選，實際賽事尚未確認。",
+      "parts": [
+        {
+          "when": "文化與建築",
+          "title": "Real Maestranza 鬥牛場／博物館",
+          "text": "位於舊城西側、瓜達幾維河附近的 El Arenal 區。可透過場館與博物館了解塞維亞鬥牛文化，展覽包含歷史圖像與相關文物；一般參觀票與觀看鬥牛賽事是不同票種。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+          "source": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/museos-y-otros-espacios-expositivos/plaza-de-toros-de-la-real-maestranza"
+        },
+        {
+          "when": "實際比賽 · 尚未安排",
+          "title": "不是每天都有鬥牛",
+          "text": "尚未確認 2027/9/21 有賽事，不把一般場館導覽當成表演。若想看實際鬥牛，先從場館官方入口核對賽程、票種與座位，再決定是否調整 9/21 傍晚；不以代售網站的預售頁當成確認場次。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+          "source": "https://www.realmaestranza.com/"
+        },
+        {
+          "when": "9/21 如何取捨",
+          "title": "維持王宮、大教堂與西班牙廣場優先",
+          "text": "當天已是塞維亞唯一完整日。若特別想入內參觀鬥牛場，應替換部分下午或傍晚安排，不把鬥牛場、鬥牛賽與佛朗明哥全排；9/20 維持純交通、晚餐與休息。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+          "source": "https://www.realmaestranza.com/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "貝倫半日 · 修道院、蛋塔與河岸",
-   "lead": "9/16 修道院＋蛋塔為主；河岸看體力，不為四個點壓縮休息與法朵。",
-   "parts": [
+  ],
+  "madrid": [
     {
-     "when": "優先 · 依入場時段",
-     "title": "熱羅尼莫斯修道院",
-     "text": "貝倫區的核心參觀重點，與貝倫塔同在 1983 年列入世界遺產。依已確認的票種、時段與當日開放安排，參觀後再去附近蛋塔店。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
-     "source": "https://whc.unesco.org/en/list/263",
-     "photo": "jeronimos"
+      "title": "麗池公園筆記 · 9/24 選配",
+      "lead": "普拉多後有餘力才短暫散步。",
+      "day": 13,
+      "parts": [
+        {
+          "when": "麗池公園 · 選配",
+          "title": "水晶宮 Palacio de Cristal",
+          "text": "水晶宮是麗池公園內的玻璃與鐵構建築。2026/12/15 查核：官方仍有整修閉館資訊，工程預計在 2027 年進行，未確認 9 月已重新開放。行程先以公園散步與可見外觀為主；若出發前確認開放，再依現場規則參觀，不預設能進大廳拍照。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Madrid",
+          "source": "https://www.museoreinasofia.es/en/visit/retiro-park-galleries/"
+        }
+      ]
     },
     {
-     "when": "順路點心",
-     "title": "Pastéis de Belém 百年蛋塔老店",
-     "text": "店家自 1837 年開始製作貝倫蛋塔，位在修道院附近。外帶或內用擇一，排隊過長就縮短停留，不另排第二間分店。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa",
-     "source": "https://pasteisdebelem.pt/en/history/"
-    },
-    {
-     "when": "河岸選配 · 外觀為主",
-     "title": "發現者紀念碑",
-     "text": "從修道院往河岸方向走，感受葡萄牙航海歷史；當天以外觀與河景為主，不預設登頂。往河岸須依合法人行通道穿越道路與鐵路，不能照示意圖直穿。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Padrao%20dos%20Descobrimentos%20Lisboa",
-     "source": "https://www.visitportugal.com/en/content/discovering-lisbon",
-     "photo": "discoveries"
-    },
-    {
-     "when": "再往西 · 有體力才去",
-     "title": "貝倫塔 Torre de Belém",
-     "text": "16 世紀港口防禦建築，也是葡萄牙航海時代的象徵；1983 年與修道院一起列入世界遺產。位於紀念碑西側河岸，當天以外觀選配；入內與持卡預約另確認，時間不足就省略。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa",
-     "source": "https://whc.unesco.org/en/list/263",
-     "photo": "belem"
+      "title": "馬德里市中心 · 9/25",
+      "lead": "上午皇宮後，下午彈性走市中心。",
+      "parts": [
+        {
+          "when": "太陽門廣場 · 市中心選配",
+          "title": "零公里標誌與舊郵政大樓",
+          "text": "太陽門廣場上的零公里標誌，代表西班牙放射狀公路的里程起點，不是西班牙地理中心。標誌在舊郵政大樓 Real Casa de Correos 前的人行道，經過時可短暫拍照，留意人潮與隨身物品。大樓現為馬德里自治區政府所在地；每年跨年夜，大家隨鐘聲吃十二顆葡萄迎接新年，並非每天午夜都有這項活動。",
+          "photo": "sol",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kilometro+Cero+Puerta+del+Sol+Madrid",
+          "source": "https://www.comunidad.madrid/real-casa-correos"
+        }
+      ],
+      "day": 14
     }
-   ]
+  ],
+  "barcelona": {
+    "title": "高第的故事",
+    "lead": "出發前花三分鐘認識他，9/28 和 9/29 看到的曲線會更有意思。",
+    "parts": [
+      {
+        "when": "1852–1878",
+        "title": "看著大自然長大的孩子",
+        "text": "安東尼．高第（Antoni Gaudí）出生在加泰隆尼亞南部的銅匠家庭。他小時候受風濕病所苦，不能常和同伴玩，便花很多時間觀察植物、動物與石頭。這些形狀後來都長進了他的建築。相傳他從建築學校畢業時，校長說：不知道這張文憑是給了天才，還是瘋子。"
+      },
+      {
+        "when": "1900–1914",
+        "title": "奎爾公園：賣不出去的社區",
+        "text": "實業家奎爾欣賞高第，成為他最重要的贊助人。兩人原本想在山坡上蓋一座花園住宅區，規劃約 60 塊建地，最後只蓋了兩棟房子。計畫失敗了，卻留下彩色碎瓷磚長椅與像樹林的石柱，後來成為市民的公園。",
+        "visit": "9/28 上午去看",
+        "photo": "guell"
+      },
+      {
+        "when": "1904–1912",
+        "title": "兩棟房子，一條大道",
+        "text": "巴特婁之家是舊屋改造，屋頂像龍背，陽台像面具。幾百公尺外的米拉之家外牆如海浪起伏，當年被市民取笑為「採石場」（La Pedrera），這個綽號一直用到今天。",
+        "visit": "9/29 巴特婁之家入內，米拉之家外觀；入內最多一座",
+        "photo": "batllo"
+      },
+      {
+        "when": "1883–1926",
+        "title": "聖家堂：蓋不完的一生",
+        "text": "高第 31 歲接手聖家堂，人生最後十多年幾乎只做這一件事。他知道自己看不到完工，仍留下模型讓後人接續。走進室內，柱子像樹幹一樣向上分枝，陽光穿過彩色玻璃，就像站在森林裡。",
+        "visit": "9/28 午後入內聽導覽",
+        "photo": "sagrada"
+      },
+      {
+        "when": "1926 年 6 月",
+        "title": "沒有被認出來的大師",
+        "text": "高第在路上被電車撞倒。他衣著樸素，身上沒有證件，被當成流浪漢，延誤了救治，三天後過世，享年 73 歲。許多市民上街送別，他長眠在聖家堂的地下墓室。"
+      }
+    ]
   }
- ],
- "porto": [
-  {
-   "title": "波多怎麼走",
-   "lead": "市區靠雙腳就夠，但要小心石板路大魔王。",
-   "parts": [
-    {
-     "when": "9/12 抵達",
-     "title": "波多機場（OPO）到市區",
-     "text": "搭地鐵 E 線到 Bolhão 約 30–40 分鐘，不用換車；住 São Bento 就在 Trindade 轉 D 線。單程（Z4）€2.30，第一次另付 Andante 卡 €0.60，每人要有自己的卡，上車前先感應。兩人帶大行李，叫 Uber 或 Bolt 約 20 分鐘、€15–25，直接到門口更輕鬆，通常也比排班計程車便宜。地鐵開到半夜 12 點半左右；更晚抵達就叫車、預約接送（約 €25–50），或搭深夜巴士 3M。"
-    },
-    {
-     "when": "市區移動",
-     "title": "景點集中，走路就能走透透",
-     "text": "聖本篤車站、主教座堂、牧師塔、Ribeira 河畔和路易一世大橋都在步行範圍內，不需要買交通一日券。地鐵只要記兩條：紫色 E 線往機場，黃色 D 線貫穿老城，經過 São Bento，再走路易一世大橋上層到對岸的 Jardim do Morro；兩線在 Trindade 站轉乘。"
-    },
-    {
-     "when": "石板路大魔王",
-     "title": "最殘酷的是腳下",
-     "text": "石板路凹凸不平，加上陡坡和階梯，下雨還會滑。穿好走的防滑鞋，別穿新鞋或高跟鞋。行李箱的輪子也很受考驗，出發前先檢查輪子和拉桿；拖行李時不要硬走，直接叫車到旅宿門口。逛街盡量從高處往河邊走，回程再搭車上坡。"
-    },
-    {
-     "when": "有空再搭",
-     "title": "復古電車：坐著看河景",
-     "text": "波多也有路面電車，觀光成分比交通大，部分車身還有花磚圖樣。1 號線從 Ribeira 旁的 Infante 沿河開到海邊的 Passeio Alegre，約 40 分鐘，去程坐靠河那一側。單程約 €6，上車向司機買票，地鐵的 Andante 卡不能用。中午前後常要排隊，9 點剛開或 17 點後人較少；隊伍太長就改搭 500 號公車，同樣沿河到海邊，約 €2.50。"
-    },
-    {
-     "when": "9/15 離開",
-     "title": "火車到里斯本",
-     "text": "搭葡萄牙國鐵（CP）：高速列車 AP 約 2 小時 50 分，城際列車 IC 約 3 小時 15 分；區域列車 R 很慢，不要買。長途車從 Campanhã 站出發，不是聖本篤；從 Bolhão 搭地鐵、從聖本篤搭區間車都能到。票約提前 60 天開賣，大約 7 月中就能查；早買最多省 65%，優惠票通常不能退。葡萄牙鐵路偶爾罷工，出發前一週和前一天都看一下 CP 官網公告。火車停駛或賣完時，改搭 Rede Expressos 或 FlixBus 巴士，約 3 小時 15 分到 3 小時半，從 Campanhã 旁的轉運站出發。飛機雖然只飛 1 小時，加上機場往返要 3–4 小時，不划算。"
-    }
-   ]
-  },
-  {
-   "title": "一日散步路線",
-   "lead": "9/13 上午走市區線，下午走河岸線，合計約 6.3 公里。",
-   "parts": [
-    {
-     "when": "上午 · 市區線約 2.7 公里",
-     "title": "聖伊德豐索教堂 → 卡爾莫教堂",
-     "text": "聖伊德豐索教堂 → Majestic 咖啡館 → 靈魂禮拜堂 → Bolhão 市場 → 市政廳 → 同盟大道 → 自由廣場 → 牧師塔 → 萊羅書店 → 卡爾莫教堂。牧師塔可以登頂看全城；自由廣場旁有一間裝潢很美的麥當勞，可以進去歇腳。",
-     "photo": "clerigos",
-     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Igreja%20de%20Santo%20Ildefonso%2C%20Porto&destination=Igreja%20do%20Carmo%2C%20Porto&waypoints=Capela%20das%20Almas%2C%20Porto%7CC%C3%A2mara%20Municipal%20do%20Porto%7CTorre%20dos%20Cl%C3%A9rigos%2C%20Porto"
-    },
-    {
-     "when": "下午 · 河岸線約 3.6 公里",
-     "title": "聖本篤車站 → 加亞碼頭",
-     "text": "聖本篤車站 → 花街（Rua das Flores）→ 證券交易所宮 → 里貝拉廣場 → 路易一世大橋下層 → 加亞河岸。到河邊大多是下坡，可以在里貝拉廣場的露天座位吃下午茶、看河景，再過橋。想看主教座堂室內，就從聖本篤先繞過去，別留到晚上。",
-     "photo": "ribeira",
-     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=S%C3%A3o%20Bento%20Station%2C%20Porto&destination=Telef%C3%A9rico%20de%20Gaia%2C%20Cais%20de%20Gaia&waypoints=Rua%20das%20Flores%2C%20Porto%7CPal%C3%A1cio%20da%20Bolsa%2C%20Porto%7CPra%C3%A7a%20da%20Ribeira%2C%20Porto"
-    },
-    {
-     "when": "傍晚到晚上 · 夕陽和夜景",
-     "title": "上山等日落，看大橋亮燈再回來",
-     "text": "從加亞碼頭搭纜車到 Jardim do Morro 花園，單程約 €7，不用爬坡。九月中開到 20:00，建議 19:00 前搭上去。想用走的，從橋下到對岸修道院約 20 分鐘，沿路都是河景，但全程上坡。Serra do Pilar 修道院外的觀景台看大橋和老城最完整，日落約 19:45，多留一小時等大橋亮燈。最後走大橋上層回波多，會經過主教座堂外面；上層有地鐵通過，走在人行道上。走不動就從 Jardim do Morro 站搭地鐵 D 線過橋，住 Bolhão 在 Trindade 轉車。",
-     "photo": "morro",
-     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"
-    },
-    {
-     "when": "付費景點",
-     "title": "萊羅書店、證券交易所宮、酒窖，挑一個",
-     "text": "三個都要先訂時段，全排會太趕。萊羅書店每天 9:00–19:00，剛開門人較少；證券交易所宮只能跟導覽參觀；加亞酒窖可以試喝波特酒。牧師塔登頂另外買票，上午經過時看體力決定。"
-    },
-    {
-     "when": "咖啡 · 上午會經過",
-     "title": "Majestic Café：羅琳真的寫作過的地方",
-     "text": "1920 年代的華麗老咖啡館，木雕、大鏡子和水晶燈都還在，常被列入世界最美咖啡館。J.K. 羅琳說自己在這裡寫過作，哈利波特迷來這裡才對。週一到週六 9:00–23:00，週日休息，9/13 是週一有開。價格比一般咖啡館高，坐下前先看門口菜單；9 點剛開門比較不用等。"
-    },
-    {
-     "when": "購物 · 下午會經過",
-     "title": "花街 Rua das Flores",
-     "text": "從聖本篤車站旁走到底約 500 公尺，不停下來只要 6 分鐘，兩邊都是紀念品和特色小店，建議留 40 分鐘慢慢逛。走到底有蛋塔店 Castro，買一顆再往河邊走。"
-    },
-    {
-     "when": "正餐和法朵",
-     "title": "其他順路選擇",
-     "text": "Café Santiago 的濕答答三明治（Francesinha）份量大，可以兩人分一份。想在波多聽法朵，有 Ideal Clube de Fado、Casa do Fado、Fado na Baixa 和 Fado Maior do Porto，先看最新評價再訂位。"
-    }
-   ]
-  },
-  {
-   "title": "藍白花磚散步",
-   "lead": "三間花磚教堂加一座車站，都在 9/13 的散步路線上。",
-   "parts": [
-    {
-     "when": "第 1 站 · Batalha 廣場",
-     "title": "聖伊德豐索教堂 Igreja de Santo Ildefonso",
-     "text": "正面約有 11,000 片花磚，1932 年由喬治．科拉索（Jorge Colaço）製作。記住這個名字，最後一站也是他的作品。"
-    },
-    {
-     "when": "第 2 站 · Bolhão 地鐵站旁",
-     "title": "靈魂禮拜堂 Capela das Almas",
-     "text": "整面外牆貼滿藍白花磚，1929 年完成，畫的是聖方濟各與聖加大利納的故事。就在熱鬧的 Santa Catarina 街上，人多時要等一下才拍得到整面牆。"
-    },
-    {
-     "when": "第 3 站 · 牧師塔附近",
-     "title": "卡爾莫教堂 Igreja do Carmo",
-     "text": "教堂側面整片都是藍白花磚，20 世紀初貼上，是波多最有名的拍照牆之一。站到對街，才能把整面牆拍進去。"
-    },
-    {
-     "when": "第 4 站 · 河岸線起點",
-     "title": "聖本篤車站 São Bento",
-     "text": "走進大廳，四面牆都是科拉索的花磚畫，描繪葡萄牙的歷史與生活。這裡是使用中的車站，拍照時留意旅客和隨身包包。",
-     "photo": "sao-bento"
-    }
-   ]
-  }
- ],
- "seville": [
-  {
-   "title": "塞維亞佛朗明哥 · 晚間選配",
-   "lead": "9/21 若還有體力再選一場，不排在 9/20 跨境抵達日。",
-   "parts": [
-    {
-     "when": "認識表演",
-     "title": "歌聲、吉他與舞蹈",
-     "text": "佛朗明哥是安達魯西亞的重要表演文化，塞維亞有劇場、tablao 與小酒館等不同形式。比較演出長度、座位、是否含餐飲及費用後，只選一場；原定西班牙廣場若與演出時間衝突，就調整傍晚安排，不硬塞。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
-     "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
-    },
-    {
-     "when": "候選 · 營運待確認",
-     "title": "La Carbonería 小酒館",
-     "text": "你提供的參考是曾以輕鬆小酒館氣氛著名的 La Carbonería。已有暫停營業的相關訊息，尚未核實恢復；2027 年先向店家確認是否營業，再問場次、入場與消費方式。不把舊文章的「免費、每天三場」寫成已確認安排，也不預先專程前往。",
-     "map": "https://www.google.com/maps/search/?api=1&query=La%20Carboneria%20Sevilla",
-     "source": "https://lacarboneria.com"
-    },
-    {
-     "when": "選擇方式",
-     "title": "小酒館或售票表演，擇一",
-     "text": "若 La Carbonería 未確認開放，從塞維亞官方佛朗明哥指南找其他場館，再核對各館當日節目與票價。沒有合適時段就保留晚餐與休息；表演費目前未另加到預算，確定後再更新。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
-     "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
-    }
-   ]
-  },
-  {
-   "title": "塞維亞鬥牛 · 場館與賽事分開看",
-   "lead": "Real Maestranza 鬥牛場與博物館列為候選，實際賽事尚未確認。",
-   "parts": [
-    {
-     "when": "文化與建築",
-     "title": "Real Maestranza 鬥牛場／博物館",
-     "text": "位於舊城西側、瓜達幾維河附近的 El Arenal 區。可透過場館與博物館了解塞維亞鬥牛文化，展覽包含歷史圖像與相關文物；一般參觀票與觀看鬥牛賽事是不同票種。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-     "source": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/museos-y-otros-espacios-expositivos/plaza-de-toros-de-la-real-maestranza"
-    },
-    {
-     "when": "實際比賽 · 尚未安排",
-     "title": "不是每天都有鬥牛",
-     "text": "尚未確認 2027/9/21 有賽事，不把一般場館導覽當成表演。若想看實際鬥牛，先從場館官方入口核對賽程、票種與座位，再決定是否調整 9/21 傍晚；不以代售網站的預售頁當成確認場次。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-     "source": "https://www.realmaestranza.com/"
-    },
-    {
-     "when": "9/21 如何取捨",
-     "title": "維持王宮、大教堂與西班牙廣場優先",
-     "text": "當天已是塞維亞唯一完整日。若特別想入內參觀鬥牛場，應替換部分下午或傍晚安排，不把鬥牛場、鬥牛賽與佛朗明哥全排；9/20 維持純交通、晚餐與休息。",
-     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-     "source": "https://www.realmaestranza.com/"
-    }
-   ]
-  }
- ],
- "madrid": {
-  "title": "馬德里散步筆記 · 水晶宮與太陽門",
-  "lead": "9/25 下午依體力選公園或市中心，不把所有點擠在一起。",
-  "parts": [
-   {
-    "when": "麗池公園 · 選配",
-    "title": "水晶宮 Palacio de Cristal",
-    "text": "水晶宮是麗池公園內的玻璃與鐵構建築。2026/12/15 查核：官方仍有整修閉館資訊，工程預計在 2027 年進行，未確認 9 月已重新開放。行程先以公園散步與可見外觀為主；若出發前確認開放，再依現場規則參觀，不預設能進大廳拍照。",
-    "map": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Madrid",
-    "source": "https://www.museoreinasofia.es/en/visit/retiro-park-galleries/"
-   },
-   {
-    "when": "太陽門廣場 · 市中心選配",
-    "title": "零公里標誌與舊郵政大樓",
-    "text": "太陽門廣場上的零公里標誌，代表西班牙放射狀公路的里程起點，不是西班牙地理中心。標誌在舊郵政大樓 Real Casa de Correos 前的人行道，經過時可短暫拍照，留意人潮與隨身物品。大樓現為馬德里自治區政府所在地；每年跨年夜，大家隨鐘聲吃十二顆葡萄迎接新年，並非每天午夜都有這項活動。",
-    "photo": "sol",
-    "map": "https://www.google.com/maps/search/?api=1&query=Kilometro+Cero+Puerta+del+Sol+Madrid",
-    "source": "https://www.comunidad.madrid/real-casa-correos"
-   }
-  ]
- },
- "barcelona": {
-  "title": "高第的故事",
-  "lead": "出發前花三分鐘認識他，9/28 和 9/29 看到的曲線會更有意思。",
-  "parts": [
-   {
-    "when": "1852–1878",
-    "title": "看著大自然長大的孩子",
-    "text": "安東尼．高第（Antoni Gaudí）出生在加泰隆尼亞南部的銅匠家庭。他小時候受風濕病所苦，不能常和同伴玩，便花很多時間觀察植物、動物與石頭。這些形狀後來都長進了他的建築。相傳他從建築學校畢業時，校長說：不知道這張文憑是給了天才，還是瘋子。"
-   },
-   {
-    "when": "1900–1914",
-    "title": "奎爾公園：賣不出去的社區",
-    "text": "實業家奎爾欣賞高第，成為他最重要的贊助人。兩人原本想在山坡上蓋一座花園住宅區，規劃約 60 塊建地，最後只蓋了兩棟房子。計畫失敗了，卻留下彩色碎瓷磚長椅與像樹林的石柱，後來成為市民的公園。",
-    "visit": "9/28 上午去看",
-    "photo": "guell"
-   },
-   {
-    "when": "1904–1912",
-    "title": "兩棟房子，一條大道",
-    "text": "巴特婁之家是舊屋改造，屋頂像龍背，陽台像面具。幾百公尺外的米拉之家外牆如海浪起伏，當年被市民取笑為「採石場」（La Pedrera），這個綽號一直用到今天。",
-    "visit": "9/29 看外觀，不另訂入內",
-    "photo": "batllo"
-   },
-   {
-    "when": "1883–1926",
-    "title": "聖家堂：蓋不完的一生",
-    "text": "高第 31 歲接手聖家堂，人生最後十多年幾乎只做這一件事。他知道自己看不到完工，仍留下模型讓後人接續。走進室內，柱子像樹幹一樣向上分枝，陽光穿過彩色玻璃，就像站在森林裡。",
-    "visit": "9/28 午後入內聽導覽",
-    "photo": "sagrada"
-   },
-   {
-    "when": "1926 年 6 月",
-    "title": "沒有被認出來的大師",
-    "text": "高第在路上被電車撞倒。他衣著樸素，身上沒有證件，被當成流浪漢，延誤了救治，三天後過世，享年 73 歲。許多市民上街送別，他長眠在聖家堂的地下墓室。"
-   }
-  ]
- }
 };
