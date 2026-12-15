@@ -6,7 +6,7 @@ function optimizedPhoto(p,size=640){return 'assets/places-optimized/'+p.image.sp
 function photoGallery(index){
  if(['transit','return'].includes(plan[index][0]))return '';
  const ids=dayPlaces[index]||[];
- if(!ids.length)return '<p class="travel-day-note">這天留給移動與休息，輕輕鬆鬆就好。</p>';
+ if(!ids.length)return '';
  return `<div class="place-gallery" aria-label="當日景點照片">${ids.map(id=>{
   const p=places[id];if(!p)return '';
   return `<figure class="place-photo"><button type="button" class="photo-open" data-photo="${id}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${optimizedPhoto(p)}" srcset="${optimizedPhoto(p,320)} 320w, ${optimizedPhoto(p,640)} 640w, ${optimizedPhoto(p,960)} 960w" sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 340px" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"><span aria-hidden="true">放大照片 ＋</span></button><figcaption><strong>${escapeHTML(p.name)}</strong><a class="place-map-link map-icon-link" href="${placeMapUrl(p)}" target="_blank" rel="noopener" aria-label="在 Google Maps 查看${escapeHTML(p.name)}" title="Google Maps · 位置與導航"><span class="map-pin-icon" aria-hidden="true"></span></a>${placeNotes[id]?`<span class="place-note">${escapeHTML(placeNotes[id])}</span>`:''}<span class="photo-credit">${escapeHTML(p.author)} · <a href="${escapeHTML(p.source)}" target="_blank" rel="noopener">${escapeHTML(p.license)}／來源 ↗</a></span></figcaption></figure>`;
