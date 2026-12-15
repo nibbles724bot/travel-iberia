@@ -1,17 +1,20 @@
 const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function placeMapUrl(place){
+ return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place.title||place.name);
+}
 function photoGallery(index){
  const ids=dayPlaces[index]||[];
  if(!ids.length)return '<p class="travel-day-note">這天留給移動與休息，輕輕鬆鬆就好。</p>';
  return `<div class="place-gallery" aria-label="當日景點照片">${ids.map(id=>{
   const p=places[id];if(!p)return '';
-  return `<figure class="place-photo"><button type="button" class="photo-open" data-photo="${id}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"><span aria-hidden="true">放大照片 ＋</span></button><figcaption><strong>${escapeHTML(p.name)}</strong>${placeNotes[id]?`<span class="place-note">${escapeHTML(placeNotes[id])}</span>`:''}<span class="photo-credit">${escapeHTML(p.author)} · <a href="${escapeHTML(p.source)}" target="_blank" rel="noopener">${escapeHTML(p.license)}／來源 ↗</a></span></figcaption></figure>`;
+  return `<figure class="place-photo"><button type="button" class="photo-open" data-photo="${id}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"><span aria-hidden="true">放大照片 ＋</span></button><figcaption><strong>${escapeHTML(p.name)}</strong><a class="place-map-link" href="${placeMapUrl(p)}" target="_blank" rel="noopener" aria-label="在 Google Maps 查看${escapeHTML(p.name)}">Google Maps · 位置／導航 ↗</a>${placeNotes[id]?`<span class="place-note">${escapeHTML(placeNotes[id])}</span>`:''}<span class="photo-credit">${escapeHTML(p.author)} · <a href="${escapeHTML(p.source)}" target="_blank" rel="noopener">${escapeHTML(p.license)}／來源 ↗</a></span></figcaption></figure>`;
  }).join('')}</div>`;
 }
 function dayPractical(index){
  const date=new Date(Date.UTC(2027,8,11+index));
  const visitDate=`2027/${date.getUTCMonth()+1}/${date.getUTCDate()}`;
  const effort=dayEffort[index];
- const reservations=bookingDays[index].map(id=>{const [name,url,duration,closed,note,must]=bookingCatalog[id];return `<div class="booking-row">${must?`<span class="must-badge">${escapeHTML(must)}</span>`:''}<a href="${url}" target="_blank" rel="noopener">${escapeHTML(name)} · 官方連結 ↗</a><p>建議預約入場：${visitDate} · 尚未預約 · 停留 ${duration}</p><p>休館／開放：${escapeHTML(closed)}</p><p>${escapeHTML(note)}</p></div>`;}).join('');
+ const reservations=bookingDays[index].map(id=>{const [name,url,duration,closed,note,must]=bookingCatalog[id];return `<div class="booking-row">${must?`<span class="must-badge">${escapeHTML(must)}</span>`:''}<a href="${url}" target="_blank" rel="noopener">${escapeHTML(name)} · 官方連結 ↗</a> <a class="place-map-link" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(name+' '+(cities.find(c=>c.id===plan[index][0])?.en||''))}" target="_blank" rel="noopener">Google Maps ↗</a><p>建議預約入場：${visitDate} · 尚未預約 · 停留 ${duration}</p><p>休館／開放：${escapeHTML(closed)}</p><p>${escapeHTML(note)}</p></div>`;}).join('');
  return `<div class="effort-note"><strong>步行約 ${effort[0]} 公里 · 體力 ${effort[2]}</strong><span>${effort[1]}。為規劃估計，依住宿位置、接駁與參觀範圍調整。</span></div>${reservations?`<section class="day-bookings" aria-label="預約與開放提醒"><h4>預約與停留時間</h4>${reservations}</section>`:''}`;
 }
 function lodgingNote(index){
@@ -32,7 +35,7 @@ function portoTransport(story){
 function cityStory(id){
  return [].concat(cityStories[id]||[]).map(story=>id==='porto'&&story.title==='波多怎麼走'?portoTransport(story):`<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
   const p=places[part.photo];
-  return `<li>${p?`<button type="button" class="photo-open" data-photo="${part.photo}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"></button>`:''}<div><span class="story-when">${escapeHTML(part.when)}</span><h4>${escapeHTML(part.title)}</h4><p>${escapeHTML(part.text)}</p>${part.visit?`<span class="story-visit">${escapeHTML(part.visit)}</span>`:''}${part.map?`<a class="story-map" href="${escapeHTML(part.map)}" target="_blank" rel="noopener">用 Google 地圖導航 ↗</a>`:''}</div></li>`;
+  return `<li>${p?`<button type="button" class="photo-open" data-photo="${part.photo}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"></button>`:''}<div><span class="story-when">${escapeHTML(part.when)}</span><h4>${escapeHTML(part.title)}</h4><p>${escapeHTML(part.text)}</p>${part.visit?`<span class="story-visit">${escapeHTML(part.visit)}</span>`:''}${part.map||p?`<a class="story-map" href="${escapeHTML(part.map||placeMapUrl(p))}" target="_blank" rel="noopener">${part.map?'用 Google 地圖導航':'Google Maps · 景點位置'} ↗</a>`:''}</div></li>`;
  }).join('')}</ol></details>`).join('');
 }
 const flightChapter={id:'transit',name:'台北出發',en:'TAIPEI · FLIGHT DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/11 留給國際飛行，9/12 抵達波多。',stay:'臺灣桃園國際機場'};
@@ -100,7 +103,7 @@ document.querySelector('#days').addEventListener('click',event=>{
  document.querySelector('#photo-author').textContent=p.author;
  const source=document.querySelector('#photo-source');source.href=p.source;source.textContent=p.license+' · 圖片來源';
  const license=document.querySelector('#photo-license');license.href=p.licenseUrl||p.source;license.textContent='授權條款 ↗';
- document.querySelector('#photo-map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(p.title);
+ document.querySelector('#photo-map').href=placeMapUrl(p);
  photoDialog.showModal();
 });
 document.querySelector('#photo-close').addEventListener('click',()=>photoDialog.close());
