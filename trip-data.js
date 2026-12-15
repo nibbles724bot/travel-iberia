@@ -843,7 +843,7 @@ const lodgingGuide = {
   {name: "Grande Hotel do Porto 波爾圖大酒店", query: "Grande Hotel do Porto", note: "優先看這間。到 Bolhão 地鐵站走 3 分鐘，路大多平坦。參考價每晚約 NT$4,954。"},
   {name: "Mercure Porto Centro Aliados 阿利亞多斯美居", query: "Mercure Porto Centro Aliados", note: "近同盟大道，到 Bolhão 走 9 分鐘，路大多平坦。參考價每晚約 NT$4,362。"},
   {name: "262 Boutique Aliados", query: "262 Boutique Aliados Porto", note: "在市政廳旁，到 Trindade 地鐵站走 6 分鐘，去機場不用轉車。參考價每晚約 NT$3,661。"}
- ], alt: "參考價來自網路文章，不是你們日期的房價，訂房前再查。住舊城區，景點都能走路到；住河岸區主要是為了房間看得到杜羅河。下訂前先用 Google 地圖街景，從車站走一遍到旅宿門口，看清楚坡度和階梯。Ribeira 河畔景色最好，但坡陡、石板路多，拖行李辛苦，夜裡也較熱鬧。"},
+ ], alt: "住舊城區，景點都能走路到；住河岸區主要是為了房間看得到杜羅河。下訂前先用 Google 地圖街景，從車站走一遍到旅宿門口，看清楚坡度和階梯。Ribeira 河畔景色最好，但坡陡、石板路多，拖行李辛苦，夜裡也較熱鬧。"},
  lisbon: {area: "Baixa／Chiado", why: "Baixa 是里斯本少數的平地，近 Baixa-Chiado 地鐵站；步行到 Rossio 車站搭火車去辛特拉，往貝倫的電車也在附近。", alt: "Avenida da Liberdade／Restauradores 一樣平坦、近 Rossio；阿爾法瑪氣氛好但坡多，不建議拖大行李入住。"},
  algarve: {area: "Portimão 波爾蒂芒或 Lagos 拉古什", why: "先訂好貝納吉爾船遊，再住出發碼頭附近：Portimão 離貝納吉爾較近，Lagos 老城較有味道。兩地都有往法魯的火車與巴士，9/20 跨境比較順。", alt: "選火車站或巴士站步行可到的旅宿；法魯只轉車、不住宿。"},
  seville: {area: "Santa Cruz／Centro", why: "走路就到王宮與大教堂，趕得上上午最早的入場時段，中午也能回旅宿避暑。", alt: "Santa Cruz 巷弄窄、車子進不去，挑靠 Puerta de Jerez 或 Menéndez Pelayo 大道的旅宿，計程車才停得到門口；Arenal 區是備選。"},
