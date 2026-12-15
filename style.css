@@ -541,3 +541,5 @@ a.map-icon-link,.place-photo figcaption a.map-icon-link{display:inline-flex;alig
 
 /* Only the current disclosure controls its own plus/minus indicator. */
 summary>.expand{font-size:0;transform:none;transition:background .2s}summary>.expand:after{content:"＋";font-size:18px;line-height:1}details[open]>summary>.expand:after{content:"−"}
+
+.lisbon-area-image{display:block;margin:20px 0}.lisbon-area-image img{display:block;width:100%;height:auto}.lisbon-area-image small{font-size:12px}
