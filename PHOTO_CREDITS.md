@@ -400,3 +400,10 @@
 - 作者：Klugschnacker
 - 授權：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
 - [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Praia_da_Marinha_(2012-09-27),_by_Klugschnacker_in_Wikipedia_(86).JPG)
+
+## 加泰隆尼亞音樂宮
+
+- 本地檔案：`assets/places/palau.jpg`（另有 WebP 顯示尺寸）
+- 作者：Cherubino
+- 授權：[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- [原始檔案與完整授權](https://commons.wikimedia.org/wiki/File:Interior_of_Palau_de_la_M%C3%BAsica_Catalana.JPG)

@@ -126,7 +126,7 @@ const plan = [
   "Visit Jerónimos Monastery at your reserved time, then stop for a pastel de Belém.",
   "Depending on energy, choose the Belém waterfront, including the Discoveries Monument and Belém Tower exteriors, OR return to Alfama and the Santa Luzia viewpoint. Both areas are optional, not compulsory.",
   "Rest at your accommodation. For Fado, reserve a small venue where you can dine and listen, and avoid a very late night.",
-  "Stay in Lisbon. Focus on selected sights, leaving time for lunch, transfers and rest. The monastery normally closes on Mondays; this visit is on Thursday, 16 September."
+  "Stay in Lisbon. Focus on selected sights, leaving time for lunch, transfers and rest. The monastery normally closes on Mondays; this visit is on Thursday, 16 September. The National Tile Museum remains closed for works; keep it outside the must-visit itinerary and buy no tickets in advance."
  ],
  [
   "lisbon",
@@ -222,15 +222,15 @@ const plan = [
   "Choose the earliest Park Güell slot available to general visitors; resident-only early access is not a tourist booking option.",
   "Visit Sagrada Família indoors in the afternoon, allowing about 2–3 hours. Leave at least three hours between park entry and basilica entry for the park visit, travel and lunch.",
   "Have an easy dinner and rest.",
-  "Stay in Barcelona. Keep the two timed visits as today’s priorities; add neither Palau de la Música nor Sant Pau Hospital."
+  "Arrive early at Sagrada Família; late arrivals may be refused. Bring your passport and headphones and follow the dress code. Book the park and basilica separately with at least three hours between entry times. Palau de la Música is on 29 September, replacing the Gaudí-house interior visit. Do not add Sant Pau Hospital."
  ],
  [
   "barcelona",
-  "One Gaudí house and a Mediterranean farewell",
-  "Enter either Casa Batlló OR Casa Milà; see the other from outside.",
-  "Stroll along Passeig de Gràcia, then leave time for a break.",
-  "Dinner near the beach if you feel up to it.",
-  "Stay in Barcelona. Three nights are already full; do not add more major architecture visits."
+  "Palau de la Música and a Mediterranean farewell",
+  "Visit Palau de la Música Catalana at your reserved morning time. The official visit lasts about 50 minutes; allow 1–1.5 hours including arrival and entry.",
+  "See the exteriors of Casa Batlló and Casa Milà along Passeig de Gràcia, then rest and pack. Do not book a Gaudí-house interior as well.",
+  "Take an optional Barceloneta beach walk and have a farewell dinner.",
+  "Stay in Barcelona. The Palau replaces the Gaudí-house interior visit; visits and concerts require separate tickets. If tired, shorten the afternoon walk. Keep bags and phones with you at the beach."
  ],
  [
   "barcelona",
@@ -331,6 +331,7 @@ const dayPlaces = [
   "gracia"
  ],
  [
+  "palau",
   "batllo",
   "mila",
   "passeig",
@@ -566,6 +567,14 @@ const bookingCatalog = {
   "The boat trip lasts about 1.5–2 hours, please allow additional time for transfer",
   "Operations and cave access depend on sea conditions and port notices; entry is not guaranteed.",
   "Confirm the departure pier, cave-access conditions and cancellation terms. Use a licensed operator; do not swim into the cave or land on its beach. The link provides official tourism information; book the actual tour with the operator."
+ ],
+ "palau": [
+  "Palau de la Música Catalana",
+  "https://www.palaumusica.cat/en/buy-tickets_1641072/",
+  "50-minute visit; allow 1–1.5 hours including entry",
+  "Visitor access depends on rehearsals, concerts and the official booking calendar.",
+  "Reserve a morning visit on 29 September. A guided or self-guided visit is separate from a concert ticket. This replaces the Gaudí-house interior visit; do not buy both sets of tickets.",
+  "Book ahead"
  ]
 };
 const bookingDays = [
@@ -615,8 +624,7 @@ const bookingDays = [
   "sagrada"
  ],
  [
-  "batllo",
-  "mila"
+  "palau"
  ],
  [],
  []
@@ -853,250 +861,366 @@ const lodgingGuide = {
 };
 // Short introductions shown under a landmark's photo. Key = id in places.
 const placeNotes = {
- lello: "The red curved staircase, stained glass skylights and wood-carved bookshelves are all beautiful, and there are many people. It's often heard that it was the inspiration for Harry Potter, but J.K. Rowling clarified in 2020 that she had never been one. Tickets can be discounted to buy books.",
- clerigos: "Also translated as the Clérigos Tower, it is about 75 meters high and can often be seen when looking up in the old city. An 18th-century Baroque building designed by architect Nicolau Nasoni and completed in 1763. If you buy a ticket, you can climb to the top to see a 360-degree view of the city. You have to climb more than 200 steps.",
- ribeira: "In the small square by the Douro River, colorful old houses surround outdoor seating, and there are many restaurants and shops. It's a good place to order a drink with the river view and sit down to relax.",
- luis: "The double-decker iron bridge across the Douro River is walkable on both the upper and lower levels. It is a classic location for watching river views and sunsets. There are two kinds of scenery during the day and after the lights are turned on. You can see them all at once in the evening of 9/13."
+ "lello": "The red curved staircase, stained glass skylights and wood-carved bookshelves are all beautiful, and there are many people. It's often heard that it was the inspiration for Harry Potter, but J.K. Rowling clarified in 2020 that she had never been one. Tickets can be discounted to buy books.",
+ "clerigos": "Also translated as the Clérigos Tower, it is about 75 meters high and can often be seen when looking up in the old city. An 18th-century Baroque building designed by architect Nicolau Nasoni and completed in 1763. If you buy a ticket, you can climb to the top to see a 360-degree view of the city. You have to climb more than 200 steps.",
+ "ribeira": "In the small square by the Douro River, colorful old houses surround outdoor seating, and there are many restaurants and shops. It's a good place to order a drink with the river view and sit down to relax.",
+ "luis": "The double-decker iron bridge across the Douro River is walkable on both the upper and lower levels. It is a classic location for watching river views and sunsets. There are two kinds of scenery during the day and after the lights are turned on. You can see them all at once in the evening of 9/13.",
+ "palau": "A modernist concert hall with a stained-glass skylight, mosaics and richly decorated interiors. Enter on the morning of 29 September; a concert is a separate booking."
 };
 // A short story shown at the top of a city's chapter. photo = key in places.
 const cityStories = {
- lisbon: [{
-  title: "Fado night",
-  lead: "A guitar, a singing voice, listen to it at dinner on 9/16.",
-  parts: [
-   {when: "Background", title: "Portuguese soul songs", text: "Fado is a traditional Portuguese music that was sung in the old neighborhoods of Lisbon in the 19th century. The singer accompanied the Portuguese guitar and sang about longing, destiny, love and the sea. It was listed as an intangible cultural heritage by UNESCO in 2011."},
-   {when: "9/16 evening", title: "Find a tavern and eat and listen", text: "There are many fado taverns and restaurants in the old alleys of Alfama and Mouraria. Shows usually start after dinner. Make reservations at popular restaurants first and ask about the show time, low consumption and performance fees. I am going to Sintra the next day. After listening to the previous part, I will go back to the hotel. There are many slopes in the old streets, so I can just call a taxi."},
-   {when: "Entrance etiquette", title: "When the lights dim, don't talk", text: "When the singer starts singing, the whole place becomes silent. Please stop chatting and ordering food, mute your cell phone, ask the store before taking pictures, don’t turn on the flash, and applaud after singing."},
-   {when: "Filing", title: "You can also hear it in Porto", text: "Porto also has fado restaurants and small shows. If you still have enough energy after watching the sunset on 9/13, you can listen to it in Porto in advance so that you can rest early on 9/16."}
-  ]
- },
-{
-  "title": "Lisboa Card · Calculate before you buy",
-  "lead": "Transportation + access to designated attractions; not all attractions are free and do not necessarily need to be purchased for 72 hours.",
-  "parts": [
-    {
-      "when": "Usage",
-      "title": "24/48/72 hours, activated for first time use",
-      "text": "Lisbon's official city card includes free or discounted transportation and some attractions. Enabled only on first use; consecutive hours are not calendar days. Prices for 2027/September have yet to be announced. Please check the official website before purchasing and do not regard current fares as travel quotes.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Ask%20Me%20Lisboa",
-      "source": "https://shop.visitlisboa.com/products/lisboa-card"
-    },
-    {
-      "when": "Traffic range",
-      "title": "Urban transportation and Sintra/Cascais suburban trains",
-      "text": "Applicable to the subway, CARRIS designated buses and trams, and CP to suburban routes. The Sintra train does not include Pena Palace tickets, mountain transfers or all transportation; nor does the AP/IC coach from Porto → Lisbon.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Lisboa%20Rossio%20train%20station",
-      "source": "https://www.cp.pt/info/en/w/lisboa-card-benefits"
-    },
-    {
-      "when": "How to choose your current itinerary",
-      "title": "Compare 9/16 Belém days first before deciding on hours",
-      "text": "First add up the actual admission ticket prices and transportation fees, and then compare with the card price. If you are just shopping around the streets, eating egg tarts or looking at building exteriors, you don’t have to go back to the tourist attractions; 9/17 Sintra gives priority to tickets at designated times.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Belem%20Lisboa",
-      "source": "https://shop.visitlisboa.com/products/lisboa-card"
-    },
-    {
-      "when": "Appointment restrictions",
-      "title": "Card holders may still need to make an appointment",
-      "text": "Currently, officials require the Jeronimos Monastery and Belém Tower to reserve a different time slot with a physical card number. The number of cardholders is limited, and buying a card does not guarantee admission. The Sintra Palace discounts and pre-sale ticket restrictions will be checked separately. First confirm whether it can match the tickets, and then decide whether to buy a card. The budget will not add up to the already covered expenses.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
-      "source": "https://shop.visitlisboa.com/products/lisboa-card"
-    }
-  ]
-},
-{
-  "title": "Stroll around Alto, Bica and Chiado",
-  "lead": "In the afternoon of 9/15, choose a small section according to your arrival time; coffee and dinner are candidates, not all reservations.",
-  "parts": [
-    {
-      "when": "city atmosphere",
-      "title": "Bairro Alto Alto",
-      "text": "The upper town is located on the hill northwest of the lower town, connected with the Chiado neighborhood. During the day, you can see the old streets and small shops, and at night, there are bars, restaurants and music culture. When you are tired from walking on the day you arrive, you can go back to the hotel and there is no need to stay up late for nightlife.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Bairro%20Alto%20Lisboa",
-      "source": "https://www.visitlisboa.com/en/places/bairro-alto"
-    },
-    {
-      "when": "Transportation and photography · Optional",
-      "title": "Bica cable car street",
-      "text": "This is a mountain cable car that runs along a sloped street. It is not an ordinary streetcar or an aerial cable car. Check CARRIS on 2026/12/15: Bica, Glória, Lavra and Santa Justa are still listed as suspended services; whether they will be restored in 2027 must be checked before departure. It is optional with street view appearance. It is not preset for riding. Do not walk on the track to take pictures.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica%20Lisboa",
-      "source": "https://carris.pt/viaje/alteracoes-de-servico/ascensores-e-elevador-da-carris-temporariamente-encerrados/"
-    },
-    {
-      "when": "Coffee Stop · Optional",
-      "title": "A Brasileira Brazilian Cafe",
-      "text": "Founded in Chiado in 1905, it is a historical gathering place for Lisbon people and artists. There is a bronze statue of Pessoa outside the door. You can drink coffee and look at the architecture during the walk; look at the menu and wait for a table first, and don’t treat it as a must-have meal.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20A%20Brasileira%20Chiado%20Lisboa",
-      "source": "https://www.visitportugal.com/pt-pt/content/cafe-a-brasileira-lisboa"
-    },
-    {
-      "when": "9/15 Dinner Candidates",
-      "title": "Café Buenos Aires Argentinian Bistro",
-      "text": "Located at Calçada do Duque 31 B, it is suitable for walking around Chiado. If you want to go there, make a reservation first. The official website currently lists it as open from Monday to Saturday evenings, and does not accept credit cards/debit cards. The business and payment methods will be confirmed in 2027. This is a dinner candidate, not a 9/16 Fado show restaurant.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Buenos%20Aires%20Calcada%20do%20Duque%2031%20B%20Lisboa",
-      "source": "https://www.cafebuenosaires.pt/en/"
-    }
-  ]
-},
-{
-  "title": "Half-day in Belém · Monastery, custard tart and river bank",
-  "lead": "9/16 Mainly the monastery + custard tart; the river bank depends on the energy level, and rest and fado are not compressed for the four points.",
-  "parts": [
-    {
-      "when": "Priority · According to admission time",
-      "title": "Jerónimos Monastery",
-      "text": "The core tourist attraction of the Belem district, it was listed as a World Heritage Site in 1983 together with the Belem Tower. According to the confirmed ticket type, time period and opening arrangement of the day, go to the nearby custard tart store after visiting.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
-      "source": "https://whc.unesco.org/en/list/263",
-      "photo": "jeronimos"
-    },
-    {
-      "when": "Desserts along the way",
-      "title": "Pastéis de Belém, a century-old egg tart shop",
-      "text": "The shop has been making Egg Belém tarts since 1837 and is located near the convent. Choose between takeout or dine-in. If the queue is too long, your stay will be shortened and you won’t have to queue for a second branch.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa",
-      "source": "https://pasteisdebelem.pt/en/history/"
-    },
-    {
-      "when": "Riverbank options · Appearance is the main focus",
-      "title": "discoverers monument",
-      "text": "Walk from the monastery towards the river bank to experience Portugal's maritime history; the day will focus on the appearance and river views, and there is no plan to climb to the top. To go to the river bank, you must cross roads and railways according to legal pedestrian passages, and you cannot cross directly according to the diagram.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Padrao%20dos%20Descobrimentos%20Lisboa",
-      "source": "https://www.visitportugal.com/en/content/discovering-lisbon",
-      "photo": "discoveries"
-    },
-    {
-      "when": "Further west · Go only if you have the energy level",
-      "title": "Belém Tower Torre de Belém",
-      "text": "A 16th-century port defense building, it is also a symbol of Portugal's maritime age; it was listed as a World Heritage Site together with the monastery in 1983. Located on the river bank on the west side of the monument, the selection is based on the appearance on the day; the reservation must be confirmed with the card when entering. If you don't have enough time, you can omit it.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa",
-      "source": "https://whc.unesco.org/en/list/263",
-      "photo": "belem"
-    }
-  ]
-}
- ],
-
- porto: [{
-  title: "How to get to Porto",
-  lead: "In the city, your feet are enough, but beware of the monster on the stone road.",
-  parts: [
-   {when: "Arrival 9/12", title: "Porto Airport (OPO) to city", text: "It takes about 30–40 minutes to take the metro line E to Bolhão without changing trains; if you live in São Bento, just take the Trindade and transfer to line D. One-way (Z4) €2.30, plus €0.60 for the first Andante card. Each person must have his or her own card, which must be sensed before getting on the bus. For two people with large luggage, an Uber or Bolt takes about 20 minutes and €15–25, is easier and goes directly to the door, and is usually cheaper than a scheduled taxi. The subway runs until about 12:30 midnight; if you arrive later, call a taxi, reserve a pick-up (approximately €25–50), or take the late-night bus 3M."},
-   {when: "urban mobility", title: "The scenic spots are concentrated and you can walk through them all", text: "São Bento Station, the Cathedral, the Clérigos Tower, the Ribeira River and the Louis I Bridge are all within walking distance, and there is no need to buy a one-day transportation ticket. There are only two subway lines to remember: the purple E line going to the airport, and the yellow D line running through the old city, passing São Bento, and then taking the upper level of Louis I Bridge to Jardim do Morro on the other side; transfer between the two lines at Trindade station."},
-   {when: "Stone Road Demon King", title: "The cruelest thing is the feet", text: "The stone road is uneven, with steep slopes and steps, which can make it slippery if it rains. Wear good walking shoes, not new shoes or high heels. The wheels of the suitcase are also tested. Check the wheels and pull rods before setting off. Don't drag your luggage by force, just call a taxi directly to the hotel door. When shopping, try to walk from a higher place to the river, and then take a ride uphill on the way back."},
-   {when: "Take another ride when you have time", title: "Retro tram: sit and watch the river view", text: "There are also streetcars in Porto, which are more for sightseeing than transportation, and some of the cars have tile patterns on them. Line 1 runs along the river from Infante next to Ribeira to Passeio Alegre on the seaside, which takes about 40 minutes. The outbound journey is on the river side. One way is about €6. Get on the bus and buy a ticket from the driver. The metro's Andante card cannot be used. There is often a queue around noon, and there are fewer people when the bus opens just after 9 o'clock or after 17 o'clock. If the queue is too long, you can take bus No. 500, which also goes along the river to the seaside, about €2.50."},
-   {when: "Leaving 9/15", title: "Train to Lisbon", text: "Take the Portuguese National Railway (CP): the high-speed train AP takes about 2 hours and 50 minutes, the intercity train IC takes about 3 hours and 15 minutes; the regional train R is very slow, so don’t buy it. Long-distance buses depart from Campanhã station, not São Benedict; you can get there by taking the metro from Bolhão or taking the shuttle bus from São Benedict. Tickets go on sale about 60 days in advance and can be checked around mid-July; you can save up to 65% by buying early, and discount tickets are usually non-refundable. Portuguese railways occasionally go on strike, so check the CP official website for announcements a week before departure and the day before departure. When trains are stopped or sold out, take Rede Expressos or FlixBus instead, which takes about 3 hours 15 minutes to 3 hours and a half, departing from the transfer station next to Campanhã. Although the flight only takes 1 hour, plus the round trip to the airport takes 3–4 hours, it is not cost-effective."}
-  ]
- }, {
-  title: "One day walking route",
-  lead: "On 9/13, we took the city line in the morning and the riverside line in the afternoon, totaling about 6.3 kilometers.",
-  parts: [
-   {when: "Morning · City line is about 2.7 kilometers", title: "Church of Santo Ildefonso → Church of Carmo", text: "Church of Sant'Idefonso → Majestic Café → Chapel of the Soul → Bolhão Market → Town Hall → Avenue of the Alliance → Plaza da Liberdade → Tower of Priests → Lello Bookstore → Carmo Church. You can climb to the top of the Clérigos Tower to see the whole city; there is a beautifully decorated McDonald's next to Freedom Square, where you can go in and rest.", photo: "clerigos", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Igreja%20de%20Santo%20Ildefonso%2C%20Porto&destination=Igreja%20do%20Carmo%2C%20Porto&waypoints=Capela%20das%20Almas%2C%20Porto%7CC%C3%A2mara%20Municipal%20do%20Porto%7CTorre%20dos%20Cl%C3%A9rigos%2C%20Porto"},
-   {when: "Afternoon · About 3.6 kilometers of river bank", title: "San Benedict Station → Gaia Marina", text: "São Bento Station → Rua das Flores → Palace of the Stock Exchange → Ribeira Square → Lower Level of Louis I Bridge → Bank of Gaia. It's mostly downhill to get to the river. You can have afternoon tea at the open-air seats in Ribeira Square, watch the river view, and then cross the bridge. If you want to see the interior of the Cathedral, go around St. Benedict first and don’t stay until night.", photo: "ribeira", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=S%C3%A3o%20Bento%20Station%2C%20Porto&destination=Telef%C3%A9rico%20de%20Gaia%2C%20Cais%20de%20Gaia&waypoints=Rua%20das%20Flores%2C%20Porto%7CPal%C3%A1cio%20da%20Bolsa%2C%20Porto%7CPra%C3%A7a%20da%20Ribeira%2C%20Porto"},
-   {when: "Evening to evening·Sunset and night view", title: "Go up the mountain and wait for sunset, watch the bridge light up and then come back", text: "Take the cable car from Gaia Marina to Jardim do Morro Gardens, which costs about €7 one way, without any climbing. It opens until 20:00 in mid-September. It is recommended to get on before 19:00. If you want to walk, it takes about 20 minutes from under the bridge to the monastery on the other side. There are river views along the way, but the whole journey is uphill. The observation deck outside the Serra do Pilar Monastery has the most complete view of the bridge and the old city. The sunset is about 19:45, so stay an extra hour for the bridge to light up. Finally, take the upper level of the bridge, which has more echoes and will pass outside the cathedral. There is a subway passing through the upper level, so you can walk on the sidewalk. If you can’t walk, take metro line D from Jardim do Morro station across the bridge, stay in Bolhão and transfer at Trindade.", photo: "morro", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"},
-   {when: "Paid attractions", title: "Bookstore Lello, Palais des Stock Exchanges, Wine Cellar, pick one", text: "All three must book time slots in advance, it would be too rush to schedule them all. The Lello Bookstore is open every day from 9:00 to 19:00, and there are fewer people when it opens; the Palácio da Bolsa can only be visited with a tour guide; you can try Port wine at the Gaia Wine Cellar. Buy a separate ticket to reach the top of the Clérigos Tower. It will be decided based on your energy level when you pass by in the morning."},
-   {when: "Coffee · Will pass by in the morning", title: "Majestic Café: Where Rowling actually wrote", text: "The gorgeous old cafe from the 1920s, with its wood carvings, large mirrors and crystal chandeliers still there, is often listed among the most beautiful cafes in the world. J.K. Rowling said that she wrote here, so Harry Potter fans should come here. Monday to Saturday 9:00–23:00, closed on Sunday, open on Monday 9/13. The price is higher than that of ordinary cafes, so check the menu at the door before sitting down; it opens at 9 o'clock so you don't have to wait."},
-   {when: "Shopping · Will pass by in the afternoon", title: "Rua das Flores", text: "The walk from São Bento Station to the bottom is about 500 meters, and it only takes 6 minutes without stopping. There are souvenirs and specialty shops on both sides. It is recommended to leave 40 minutes to browse slowly. At the end of the walk there is the egg tart shop Castro, buy one and then walk towards the river."},
-   {when: "Dinner and Fado", title: "Other drop-in options", text: "Café Santiago’s soggy sandwich (Francesinha) is large enough to be shared between two people. If you want to listen to Fado in Porto, there are Ideal Clube de Fado, Casa do Fado, Fado na Baixa and Fado Maior do Porto. Check out the latest reviews before making a reservation."}
-  ]
- }, {
-  title: "Blue and white tiles walk",
-  lead: "Three tiled churches and a station are all on the 9/13 walk.",
-  parts: [
-   {when: "Stop 1 · Batalha Square", title: "Church of Santo Ildefonso", text: "There are about 11,000 tiles on the facade, which was designed in 1932 by George. Produced by Jorge Colaço. Remember this name, the last stop is also his work."},
-   {when: "Stop 2 · Next to Bolhão Metro Station", title: "Chapel of the Soul Capela das Almas", text: "The entire exterior wall is covered with blue and white tiles, completed in 1929, and depicts the story of St. Francis and St. Catalina. Located on the lively Santa Catarina street, when there are many people, you have to wait a while before you can take pictures of the entire wall."},
-   {when: "Stop 3 · Near the Clérigos Tower", title: "Carmo Church Igreja do Carmo", text: "The entire side of the church is covered with blue and white tiles, which were put up in the early 20th century and are one of the most famous photo walls in Porto. You have to stand across the street to take in the entire wall."},
-   {when: "Stop 4·Start of the river bank", title: "São Bento Station", text: "Entering the hall, the four walls are covered with tile paintings by Collazo, depicting the history and life of Portugal. This is a station in use, so keep an eye out for passengers and their bags when taking photos.", photo: "sao-bento"}
-  ]
- }],
- seville: [
+ "lisbon": [
   {
-    "title": "Sevilla Flamenco · Evening Options",
-    "lead": "If you still have the energy to choose another game on 9/21, it will not be scheduled as the cross-border arrival date on 9/20.",
-    "parts": [
-      {
-        "when": "Get to know the show",
-        "title": "Singing, Guitar and Dance",
-        "text": "Flamenco is an important performance culture in Andalusia, and Seville has different forms such as theaters, tablaos and taverns. After comparing the performance length, seats, whether food and beverages are included and the cost, choose only one performance; if the original schedule for Plaza de España conflicts with the performance time, adjust the evening schedule instead of forcing it.",
-        "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
-        "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
-      },
-      {
-        "when": "Candidate · Operation to be confirmed",
-        "title": "La Carbonería Bistro",
-        "text": "The reference you gave was La Carbonería, which was once famous for its relaxed bistro atmosphere. There is information about the suspension of operations, but the resumption has not yet been verified; first confirm with the store whether it will be open in 2027, and then ask about the venue, admission and consumption methods. The \"free, three games a day\" in the old article was not written as a confirmed arrangement, nor was a special trip made in advance.",
-        "map": "https://www.google.com/maps/search/?api=1&query=La%20Carboneria%20Sevilla",
-        "source": "https://lacarboneria.com"
-      },
-      {
-        "when": "Select method",
-        "title": "Bistro or ticketed show, choose one",
-        "text": "If La Carbonería is not confirmed to be open, find other venues from Seville’s official flamenco guide, and then check the day’s programs and ticket prices for each venue. Dinner and rest will be reserved if there is no suitable time slot; the performance fee has not been added to the budget at the moment and will be updated after confirmation.",
-        "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
-        "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
-      }
-    ]
+   "title": "Fado night",
+   "lead": "A guitar, a singing voice, listen to it at dinner on 9/16.",
+   "parts": [
+    {
+     "when": "Background",
+     "title": "Portuguese soul songs",
+     "text": "Fado is a traditional Portuguese music that was sung in the old neighborhoods of Lisbon in the 19th century. The singer accompanied the Portuguese guitar and sang about longing, destiny, love and the sea. It was listed as an intangible cultural heritage by UNESCO in 2011."
+    },
+    {
+     "when": "9/16 evening",
+     "title": "Find a tavern and eat and listen",
+     "text": "There are many fado taverns and restaurants in the old alleys of Alfama and Mouraria. Shows usually start after dinner. Make reservations at popular restaurants first and ask about the show time, low consumption and performance fees. I am going to Sintra the next day. After listening to the previous part, I will go back to the hotel. There are many slopes in the old streets, so I can just call a taxi."
+    },
+    {
+     "when": "Entrance etiquette",
+     "title": "When the lights dim, don't talk",
+     "text": "When the singer starts singing, the whole place becomes silent. Please stop chatting and ordering food, mute your cell phone, ask the store before taking pictures, don’t turn on the flash, and applaud after singing."
+    },
+    {
+     "when": "Filing",
+     "title": "You can also hear it in Porto",
+     "text": "Porto also has fado restaurants and small shows. If you still have enough energy after watching the sunset on 9/13, you can listen to it in Porto in advance so that you can rest early on 9/16."
+    }
+   ]
   },
   {
-    "title": "Bullfighting in Seville · View venues and events separately",
-    "lead": "The Real Maestranza bullring and museum are listed as candidates, but the actual event has not yet been confirmed.",
-    "parts": [
-      {
-        "when": "Culture and Architecture",
-        "title": "Real Maestranza bullring/museum",
-        "text": "It is located in the El Arenal district on the west side of the old city, near the Guadalquivi River. You can learn about Seville's bullfighting culture through venues and museums. The exhibition contains historical images and related cultural relics; general admission tickets and bullfighting events are different types of tickets.",
-        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-        "source": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/museos-y-otros-espacios-expositivos/plaza-de-toros-de-la-real-maestranza"
-      },
-      {
-        "when": "Actual games · Not yet scheduled",
-        "title": "Not every day there is a bullfight",
-        "text": "It has not been confirmed that there will be an event on September 21, 2027. General venue tours will not be regarded as performances. If you want to watch the actual bullfight, first check the schedule, ticket types and seats from the official entrance of the venue, and then decide whether to adjust the evening of 9/21; do not use the pre-sale page of the sales agency website as a confirmation of the event.",
-        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-        "source": "https://www.realmaestranza.com/"
-      },
-      {
-        "when": "9/21 How to choose?",
-        "title": "Maintaining the Royal Palace, Cathedral and Plaza de España is a priority",
-        "text": "Today is the only full day in Seville. If you really want to visit the bullring, you should change part of the afternoon or evening schedule, and do not include the bullring, bullfighting matches, and flamenco; 9/20 should only be reserved for transportation, dinner, and rest.",
-        "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
-        "source": "https://www.realmaestranza.com/"
-      }
-    ]
+   "title": "Lisboa Card · Calculate before you buy",
+   "lead": "Transportation + access to designated attractions; not all attractions are free and do not necessarily need to be purchased for 72 hours.",
+   "parts": [
+    {
+     "when": "Usage",
+     "title": "24/48/72 hours, activated for first time use",
+     "text": "Lisbon's official city card includes free or discounted transportation and some attractions. Enabled only on first use; consecutive hours are not calendar days. Prices for 2027/September have yet to be announced. Please check the official website before purchasing and do not regard current fares as travel quotes.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Ask%20Me%20Lisboa",
+     "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    },
+    {
+     "when": "Traffic range",
+     "title": "Urban transportation and Sintra/Cascais suburban trains",
+     "text": "Applicable to the subway, CARRIS designated buses and trams, and CP to suburban routes. The Sintra train does not include Pena Palace tickets, mountain transfers or all transportation; nor does the AP/IC coach from Porto → Lisbon.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Lisboa%20Rossio%20train%20station",
+     "source": "https://www.cp.pt/info/en/w/lisboa-card-benefits"
+    },
+    {
+     "when": "How to choose your current itinerary",
+     "title": "Compare 9/16 Belém days first before deciding on hours",
+     "text": "First add up the actual admission ticket prices and transportation fees, and then compare with the card price. If you are just shopping around the streets, eating egg tarts or looking at building exteriors, you don’t have to go back to the tourist attractions; 9/17 Sintra gives priority to tickets at designated times.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Belem%20Lisboa",
+     "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    },
+    {
+     "when": "Appointment restrictions",
+     "title": "Card holders may still need to make an appointment",
+     "text": "Currently, officials require the Jeronimos Monastery and Belém Tower to reserve a different time slot with a physical card number. The number of cardholders is limited, and buying a card does not guarantee admission. The Sintra Palace discounts and pre-sale ticket restrictions will be checked separately. First confirm whether it can match the tickets, and then decide whether to buy a card. The budget will not add up to the already covered expenses.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+     "source": "https://shop.visitlisboa.com/products/lisboa-card"
+    }
+   ]
+  },
+  {
+   "title": "Stroll around Alto, Bica and Chiado",
+   "lead": "In the afternoon of 9/15, choose a small section according to your arrival time; coffee and dinner are candidates, not all reservations.",
+   "parts": [
+    {
+     "when": "city atmosphere",
+     "title": "Bairro Alto Alto",
+     "text": "The upper town is located on the hill northwest of the lower town, connected with the Chiado neighborhood. During the day, you can see the old streets and small shops, and at night, there are bars, restaurants and music culture. When you are tired from walking on the day you arrive, you can go back to the hotel and there is no need to stay up late for nightlife.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Bairro%20Alto%20Lisboa",
+     "source": "https://www.visitlisboa.com/en/places/bairro-alto"
+    },
+    {
+     "when": "Transportation and photography · Optional",
+     "title": "Bica cable car street",
+     "text": "This is a mountain cable car that runs along a sloped street. It is not an ordinary streetcar or an aerial cable car. Check CARRIS on 2026/12/15: Bica, Glória, Lavra and Santa Justa are still listed as suspended services; whether they will be restored in 2027 must be checked before departure. It is optional with street view appearance. It is not preset for riding. Do not walk on the track to take pictures.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica%20Lisboa",
+     "source": "https://carris.pt/viaje/alteracoes-de-servico/ascensores-e-elevador-da-carris-temporariamente-encerrados/"
+    },
+    {
+     "when": "Coffee Stop · Optional",
+     "title": "A Brasileira Brazilian Cafe",
+     "text": "Founded in Chiado in 1905, it is a historical gathering place for Lisbon people and artists. There is a bronze statue of Pessoa outside the door. You can drink coffee and look at the architecture during the walk; look at the menu and wait for a table first, and don’t treat it as a must-have meal.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20A%20Brasileira%20Chiado%20Lisboa",
+     "source": "https://www.visitportugal.com/pt-pt/content/cafe-a-brasileira-lisboa"
+    },
+    {
+     "when": "9/15 Dinner Candidates",
+     "title": "Café Buenos Aires Argentinian Bistro",
+     "text": "Located at Calçada do Duque 31 B, it is suitable for walking around Chiado. If you want to go there, make a reservation first. The official website currently lists it as open from Monday to Saturday evenings, and does not accept credit cards/debit cards. The business and payment methods will be confirmed in 2027. This is a dinner candidate, not a 9/16 Fado show restaurant.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Buenos%20Aires%20Calcada%20do%20Duque%2031%20B%20Lisboa",
+     "source": "https://www.cafebuenosaires.pt/en/"
+    }
+   ]
+  },
+  {
+   "title": "Half-day in Belém · Monastery, custard tart and river bank",
+   "lead": "9/16 Mainly the monastery + custard tart; the river bank depends on the energy level, and rest and fado are not compressed for the four points.",
+   "parts": [
+    {
+     "when": "Priority · According to admission time",
+     "title": "Jerónimos Monastery",
+     "text": "The core tourist attraction of the Belem district, it was listed as a World Heritage Site in 1983 together with the Belem Tower. According to the confirmed ticket type, time period and opening arrangement of the day, go to the nearby custard tart store after visiting.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Mosteiro%20dos%20Jeronimos%20Lisboa",
+     "source": "https://whc.unesco.org/en/list/263",
+     "photo": "jeronimos"
+    },
+    {
+     "when": "Desserts along the way",
+     "title": "Pastéis de Belém, a century-old egg tart shop",
+     "text": "The shop has been making Egg Belém tarts since 1837 and is located near the convent. Choose between takeout or dine-in. If the queue is too long, your stay will be shortened and you won’t have to queue for a second branch.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Pasteis%20de%20Belem%20Lisboa",
+     "source": "https://pasteisdebelem.pt/en/history/"
+    },
+    {
+     "when": "Riverbank options · Appearance is the main focus",
+     "title": "discoverers monument",
+     "text": "Walk from the monastery towards the river bank to experience Portugal's maritime history; the day will focus on the appearance and river views, and there is no plan to climb to the top. To go to the river bank, you must cross roads and railways according to legal pedestrian passages, and you cannot cross directly according to the diagram.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Padrao%20dos%20Descobrimentos%20Lisboa",
+     "source": "https://www.visitportugal.com/en/content/discovering-lisbon",
+     "photo": "discoveries"
+    },
+    {
+     "when": "Further west · Go only if you have the energy level",
+     "title": "Belém Tower Torre de Belém",
+     "text": "A 16th-century port defense building, it is also a symbol of Portugal's maritime age; it was listed as a World Heritage Site together with the monastery in 1983. Located on the river bank on the west side of the monument, the selection is based on the appearance on the day; the reservation must be confirmed with the card when entering. If you don't have enough time, you can omit it.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Torre%20de%20Belem%20Lisboa",
+     "source": "https://whc.unesco.org/en/list/263",
+     "photo": "belem"
+    }
+   ]
   }
-],
-
- madrid: {
+ ],
+ "porto": [
+  {
+   "title": "How to get to Porto",
+   "lead": "In the city, your feet are enough, but beware of the monster on the stone road.",
+   "parts": [
+    {
+     "when": "Arrival 9/12",
+     "title": "Porto Airport (OPO) to city",
+     "text": "It takes about 30–40 minutes to take the metro line E to Bolhão without changing trains; if you live in São Bento, just take the Trindade and transfer to line D. One-way (Z4) €2.30, plus €0.60 for the first Andante card. Each person must have his or her own card, which must be sensed before getting on the bus. For two people with large luggage, an Uber or Bolt takes about 20 minutes and €15–25, is easier and goes directly to the door, and is usually cheaper than a scheduled taxi. The subway runs until about 12:30 midnight; if you arrive later, call a taxi, reserve a pick-up (approximately €25–50), or take the late-night bus 3M."
+    },
+    {
+     "when": "urban mobility",
+     "title": "The scenic spots are concentrated and you can walk through them all",
+     "text": "São Bento Station, the Cathedral, the Clérigos Tower, the Ribeira River and the Louis I Bridge are all within walking distance, and there is no need to buy a one-day transportation ticket. There are only two subway lines to remember: the purple E line going to the airport, and the yellow D line running through the old city, passing São Bento, and then taking the upper level of Louis I Bridge to Jardim do Morro on the other side; transfer between the two lines at Trindade station."
+    },
+    {
+     "when": "Stone Road Demon King",
+     "title": "The cruelest thing is the feet",
+     "text": "The stone road is uneven, with steep slopes and steps, which can make it slippery if it rains. Wear good walking shoes, not new shoes or high heels. The wheels of the suitcase are also tested. Check the wheels and pull rods before setting off. Don't drag your luggage by force, just call a taxi directly to the hotel door. When shopping, try to walk from a higher place to the river, and then take a ride uphill on the way back."
+    },
+    {
+     "when": "Take another ride when you have time",
+     "title": "Retro tram: sit and watch the river view",
+     "text": "There are also streetcars in Porto, which are more for sightseeing than transportation, and some of the cars have tile patterns on them. Line 1 runs along the river from Infante next to Ribeira to Passeio Alegre on the seaside, which takes about 40 minutes. The outbound journey is on the river side. One way is about €6. Get on the bus and buy a ticket from the driver. The metro's Andante card cannot be used. There is often a queue around noon, and there are fewer people when the bus opens just after 9 o'clock or after 17 o'clock. If the queue is too long, you can take bus No. 500, which also goes along the river to the seaside, about €2.50."
+    },
+    {
+     "when": "Leaving 9/15",
+     "title": "Train to Lisbon",
+     "text": "Take the Portuguese National Railway (CP): the high-speed train AP takes about 2 hours and 50 minutes, the intercity train IC takes about 3 hours and 15 minutes; the regional train R is very slow, so don’t buy it. Long-distance buses depart from Campanhã station, not São Benedict; you can get there by taking the metro from Bolhão or taking the shuttle bus from São Benedict. Tickets go on sale about 60 days in advance and can be checked around mid-July; you can save up to 65% by buying early, and discount tickets are usually non-refundable. Portuguese railways occasionally go on strike, so check the CP official website for announcements a week before departure and the day before departure. When trains are stopped or sold out, take Rede Expressos or FlixBus instead, which takes about 3 hours 15 minutes to 3 hours and a half, departing from the transfer station next to Campanhã. Although the flight only takes 1 hour, plus the round trip to the airport takes 3–4 hours, it is not cost-effective."
+    }
+   ]
+  },
+  {
+   "title": "One day walking route",
+   "lead": "On 9/13, we took the city line in the morning and the riverside line in the afternoon, totaling about 6.3 kilometers.",
+   "parts": [
+    {
+     "when": "Morning · City line is about 2.7 kilometers",
+     "title": "Church of Santo Ildefonso → Church of Carmo",
+     "text": "Church of Sant'Idefonso → Majestic Café → Chapel of the Soul → Bolhão Market → Town Hall → Avenue of the Alliance → Plaza da Liberdade → Tower of Priests → Lello Bookstore → Carmo Church. You can climb to the top of the Clérigos Tower to see the whole city; there is a beautifully decorated McDonald's next to Freedom Square, where you can go in and rest.",
+     "photo": "clerigos",
+     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Igreja%20de%20Santo%20Ildefonso%2C%20Porto&destination=Igreja%20do%20Carmo%2C%20Porto&waypoints=Capela%20das%20Almas%2C%20Porto%7CC%C3%A2mara%20Municipal%20do%20Porto%7CTorre%20dos%20Cl%C3%A9rigos%2C%20Porto"
+    },
+    {
+     "when": "Afternoon · About 3.6 kilometers of river bank",
+     "title": "San Benedict Station → Gaia Marina",
+     "text": "São Bento Station → Rua das Flores → Palace of the Stock Exchange → Ribeira Square → Lower Level of Louis I Bridge → Bank of Gaia. It's mostly downhill to get to the river. You can have afternoon tea at the open-air seats in Ribeira Square, watch the river view, and then cross the bridge. If you want to see the interior of the Cathedral, go around St. Benedict first and don’t stay until night.",
+     "photo": "ribeira",
+     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=S%C3%A3o%20Bento%20Station%2C%20Porto&destination=Telef%C3%A9rico%20de%20Gaia%2C%20Cais%20de%20Gaia&waypoints=Rua%20das%20Flores%2C%20Porto%7CPal%C3%A1cio%20da%20Bolsa%2C%20Porto%7CPra%C3%A7a%20da%20Ribeira%2C%20Porto"
+    },
+    {
+     "when": "Evening to evening·Sunset and night view",
+     "title": "Go up the mountain and wait for sunset, watch the bridge light up and then come back",
+     "text": "Take the cable car from Gaia Marina to Jardim do Morro Gardens, which costs about €7 one way, without any climbing. It opens until 20:00 in mid-September. It is recommended to get on before 19:00. If you want to walk, it takes about 20 minutes from under the bridge to the monastery on the other side. There are river views along the way, but the whole journey is uphill. The observation deck outside the Serra do Pilar Monastery has the most complete view of the bridge and the old city. The sunset is about 19:45, so stay an extra hour for the bridge to light up. Finally, take the upper level of the bridge, which has more echoes and will pass outside the cathedral. There is a subway passing through the upper level, so you can walk on the sidewalk. If you can’t walk, take metro line D from Jardim do Morro station across the bridge, stay in Bolhão and transfer at Trindade.",
+     "photo": "morro",
+     "map": "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"
+    },
+    {
+     "when": "Paid attractions",
+     "title": "Bookstore Lello, Palais des Stock Exchanges, Wine Cellar, pick one",
+     "text": "All three must book time slots in advance, it would be too rush to schedule them all. The Lello Bookstore is open every day from 9:00 to 19:00, and there are fewer people when it opens; the Palácio da Bolsa can only be visited with a tour guide; you can try Port wine at the Gaia Wine Cellar. Buy a separate ticket to reach the top of the Clérigos Tower. It will be decided based on your energy level when you pass by in the morning."
+    },
+    {
+     "when": "Coffee · Will pass by in the morning",
+     "title": "Majestic Café: Where Rowling actually wrote",
+     "text": "The gorgeous old cafe from the 1920s, with its wood carvings, large mirrors and crystal chandeliers still there, is often listed among the most beautiful cafes in the world. J.K. Rowling said that she wrote here, so Harry Potter fans should come here. Monday to Saturday 9:00–23:00, closed on Sunday, open on Monday 9/13. The price is higher than that of ordinary cafes, so check the menu at the door before sitting down; it opens at 9 o'clock so you don't have to wait."
+    },
+    {
+     "when": "Shopping · Will pass by in the afternoon",
+     "title": "Rua das Flores",
+     "text": "The walk from São Bento Station to the bottom is about 500 meters, and it only takes 6 minutes without stopping. There are souvenirs and specialty shops on both sides. It is recommended to leave 40 minutes to browse slowly. At the end of the walk there is the egg tart shop Castro, buy one and then walk towards the river."
+    },
+    {
+     "when": "Dinner and Fado",
+     "title": "Other drop-in options",
+     "text": "Café Santiago’s soggy sandwich (Francesinha) is large enough to be shared between two people. If you want to listen to Fado in Porto, there are Ideal Clube de Fado, Casa do Fado, Fado na Baixa and Fado Maior do Porto. Check out the latest reviews before making a reservation."
+    }
+   ]
+  },
+  {
+   "title": "Blue and white tiles walk",
+   "lead": "Three tiled churches and a station are all on the 9/13 walk.",
+   "parts": [
+    {
+     "when": "Stop 1 · Batalha Square",
+     "title": "Church of Santo Ildefonso",
+     "text": "There are about 11,000 tiles on the facade, which was designed in 1932 by George. Produced by Jorge Colaço. Remember this name, the last stop is also his work."
+    },
+    {
+     "when": "Stop 2 · Next to Bolhão Metro Station",
+     "title": "Chapel of the Soul Capela das Almas",
+     "text": "The entire exterior wall is covered with blue and white tiles, completed in 1929, and depicts the story of St. Francis and St. Catalina. Located on the lively Santa Catarina street, when there are many people, you have to wait a while before you can take pictures of the entire wall."
+    },
+    {
+     "when": "Stop 3 · Near the Clérigos Tower",
+     "title": "Carmo Church Igreja do Carmo",
+     "text": "The entire side of the church is covered with blue and white tiles, which were put up in the early 20th century and are one of the most famous photo walls in Porto. You have to stand across the street to take in the entire wall."
+    },
+    {
+     "when": "Stop 4·Start of the river bank",
+     "title": "São Bento Station",
+     "text": "Entering the hall, the four walls are covered with tile paintings by Collazo, depicting the history and life of Portugal. This is a station in use, so keep an eye out for passengers and their bags when taking photos.",
+     "photo": "sao-bento"
+    }
+   ]
+  }
+ ],
+ "seville": [
+  {
+   "title": "Sevilla Flamenco · Evening Options",
+   "lead": "If you still have the energy to choose another game on 9/21, it will not be scheduled as the cross-border arrival date on 9/20.",
+   "parts": [
+    {
+     "when": "Get to know the show",
+     "title": "Singing, Guitar and Dance",
+     "text": "Flamenco is an important performance culture in Andalusia, and Seville has different forms such as theaters, tablaos and taverns. After comparing the performance length, seats, whether food and beverages are included and the cost, choose only one performance; if the original schedule for Plaza de España conflicts with the performance time, adjust the evening schedule instead of forcing it.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+     "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+    },
+    {
+     "when": "Candidate · Operation to be confirmed",
+     "title": "La Carbonería Bistro",
+     "text": "The reference you gave was La Carbonería, which was once famous for its relaxed bistro atmosphere. There is information about the suspension of operations, but the resumption has not yet been verified; first confirm with the store whether it will be open in 2027, and then ask about the venue, admission and consumption methods. The \"free, three games a day\" in the old article was not written as a confirmed arrangement, nor was a special trip made in advance.",
+     "map": "https://www.google.com/maps/search/?api=1&query=La%20Carboneria%20Sevilla",
+     "source": "https://lacarboneria.com"
+    },
+    {
+     "when": "Select method",
+     "title": "Bistro or ticketed show, choose one",
+     "text": "If La Carbonería is not confirmed to be open, find other venues from Seville’s official flamenco guide, and then check the day’s programs and ticket prices for each venue. Dinner and rest will be reserved if there is no suitable time slot; the performance fee has not been added to the budget at the moment and will be updated after confirmation.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Flamenco%20Sevilla",
+     "source": "https://visitasevilla.es/en/wp-content/uploads/sites/2/2024/04/Folleto-Flamenco-ENG.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Bullfighting in Seville · View venues and events separately",
+   "lead": "The Real Maestranza bullring and museum are listed as candidates, but the actual event has not yet been confirmed.",
+   "parts": [
+    {
+     "when": "Culture and Architecture",
+     "title": "Real Maestranza bullring/museum",
+     "text": "It is located in the El Arenal district on the west side of the old city, near the Guadalquivi River. You can learn about Seville's bullfighting culture through venues and museums. The exhibition contains historical images and related cultural relics; general admission tickets and bullfighting events are different types of tickets.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+     "source": "https://turismosevilla.org/es/que-ver-y-hacer/patrimonio/museos-y-otros-espacios-expositivos/plaza-de-toros-de-la-real-maestranza"
+    },
+    {
+     "when": "Actual games · Not yet scheduled",
+     "title": "Not every day there is a bullfight",
+     "text": "It has not been confirmed that there will be an event on September 21, 2027. General venue tours will not be regarded as performances. If you want to watch the actual bullfight, first check the schedule, ticket types and seats from the official entrance of the venue, and then decide whether to adjust the evening of 9/21; do not use the pre-sale page of the sales agency website as a confirmation of the event.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+     "source": "https://www.realmaestranza.com/"
+    },
+    {
+     "when": "9/21 How to choose?",
+     "title": "Maintaining the Royal Palace, Cathedral and Plaza de España is a priority",
+     "text": "Today is the only full day in Seville. If you really want to visit the bullring, you should change part of the afternoon or evening schedule, and do not include the bullring, bullfighting matches, and flamenco; 9/20 should only be reserved for transportation, dinner, and rest.",
+     "map": "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20la%20Real%20Maestranza%20Sevilla",
+     "source": "https://www.realmaestranza.com/"
+    }
+   ]
+  }
+ ],
+ "madrid": {
   "title": "Madrid Walking Notes · Crystal Palace and Puerta del Sol",
   "lead": "In the afternoon of 9/25, choose the park or the city center according to your energy level, without crowding all the spots together.",
   "parts": [
-    {
-      "when": "Retiro Park · Optional",
-      "title": "Crystal Palace Palacio de Cristal",
-      "text": "The Crystal Palace is a glass and iron building in Retiro Park. Check on 2026/12/15: There is still official information about renovation and closure. The project is expected to be carried out in 2027, and it has not been confirmed that it has reopened in September. The itinerary will first focus on walking in the park and the visible appearance; if it is confirmed to be open before departure, then visit according to the on-site rules. It is not preset that you can enter the lobby to take pictures.",
-      "map": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Madrid",
-      "source": "https://www.museoreinasofia.es/en/visit/retiro-park-galleries/"
-    },
-    {
-      "when": "Puerta del Sol · City Center Options",
-      "title": "Kilometer zero sign and old postal building",
-      "text": "The zero kilometer sign on the Puerta del Sol represents the starting point of Spain's radial highways, not the geographical center of Spain. The sign is on the sidewalk in front of the old postal building, Real Casa de Correos. You can take a short photo when passing by and pay attention to the crowds and belongings. The building is now the seat of the Madrid Autonomous Region Government. Every New Year's Eve, everyone eats twelve grapes to welcome the New Year. This activity does not happen every midnight.",
-      "photo": "sol",
-      "map": "https://www.google.com/maps/search/?api=1&query=Kilometro+Cero+Puerta+del+Sol+Madrid",
-      "source": "https://www.comunidad.madrid/real-casa-correos"
-    }
+   {
+    "when": "Retiro Park · Optional",
+    "title": "Crystal Palace Palacio de Cristal",
+    "text": "The Crystal Palace is a glass and iron building in Retiro Park. Check on 2026/12/15: There is still official information about renovation and closure. The project is expected to be carried out in 2027, and it has not been confirmed that it has reopened in September. The itinerary will first focus on walking in the park and the visible appearance; if it is confirmed to be open before departure, then visit according to the on-site rules. It is not preset that you can enter the lobby to take pictures.",
+    "map": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Madrid",
+    "source": "https://www.museoreinasofia.es/en/visit/retiro-park-galleries/"
+   },
+   {
+    "when": "Puerta del Sol · City Center Options",
+    "title": "Kilometer zero sign and old postal building",
+    "text": "The zero kilometer sign on the Puerta del Sol represents the starting point of Spain's radial highways, not the geographical center of Spain. The sign is on the sidewalk in front of the old postal building, Real Casa de Correos. You can take a short photo when passing by and pay attention to the crowds and belongings. The building is now the seat of the Madrid Autonomous Region Government. Every New Year's Eve, everyone eats twelve grapes to welcome the New Year. This activity does not happen every midnight.",
+    "photo": "sol",
+    "map": "https://www.google.com/maps/search/?api=1&query=Kilometro+Cero+Puerta+del+Sol+Madrid",
+    "source": "https://www.comunidad.madrid/real-casa-correos"
+   }
   ]
-},
-
- barcelona: {
-  title: "Gaudi's story",
-  lead: "Spend three minutes getting to know him before departure, and the curves you see on 9/28 and 9/29 will be more interesting.",
-  parts: [
-   {when: "1852–1878", title: "Children who grow up watching nature", text: "Anthony. Antoni Gaudí was born into a family of coppersmiths in southern Catalonia. As a child, he suffered from rheumatism and could not play with his friends often, so he spent a lot of time observing plants, animals and stones. These shapes later grew into his buildings. It is said that when he graduated from architecture school, the principal said: I don’t know whether this diploma is given to a genius or a madman."},
-   {when: "1900–1914", title: "Park Guell: a neighborhood that doesn’t sell", text: "Industrialist Quayle admired Gaudí and became his most important patron. The two originally wanted to build a garden residential complex on the hillside, planning about 60 plots of land, but in the end only two houses were built. The plan failed, but the colorful broken tile benches and forest-like stone pillars remained, and later became a public park for citizens.", visit: "Went to see it in the morning on 9/28", photo: "guell"},
-   {when: "1904–1912", title: "Two houses, one avenue", text: "Casa Batllo is an old house renovated, with a roof like a dragon's back and a balcony like a mask. The exterior wall of La Pedrera, a few hundred meters away, resembles waves. It was ridiculed by citizens as \"La Pedrera\" (La Pedrera), a nickname that is still used today.", visit: "Choose one to enter in the morning of 9/29", photo: "batllo"},
-   {when: "1883–1926", title: "Sagrada Familia: an endless life", text: "Gaudi took over the Sagrada Familia at the age of 31 and spent the last ten years of his life almost exclusively doing this. He knew he would never see it finished, but he still left the model behind for future generations to continue. Walking into the interior, the pillars branch upward like tree trunks, and the sunlight shines through the stained glass, making you feel like you are standing in a forest.", visit: "9/28 Enter and listen to the tour guide in the afternoon", photo: "sagrada"},
-   {when: "June 1926", title: "the unrecognized master", text: "Gaudi was hit by a tram on the road. Dressed simply and without papers, he was treated as a homeless man, delayed medical treatment, and died three days later at the age of 73. Many citizens took to the streets to bid farewell, and he was laid to rest in the crypt of the Sagrada Familia."}
+ },
+ "barcelona": {
+  "title": "Gaudi's story",
+  "lead": "Spend three minutes getting to know him before departure, and the curves you see on 9/28 and 9/29 will be more interesting.",
+  "parts": [
+   {
+    "when": "1852–1878",
+    "title": "Children who grow up watching nature",
+    "text": "Anthony. Antoni Gaudí was born into a family of coppersmiths in southern Catalonia. As a child, he suffered from rheumatism and could not play with his friends often, so he spent a lot of time observing plants, animals and stones. These shapes later grew into his buildings. It is said that when he graduated from architecture school, the principal said: I don’t know whether this diploma is given to a genius or a madman."
+   },
+   {
+    "when": "1900–1914",
+    "title": "Park Guell: a neighborhood that doesn’t sell",
+    "text": "Industrialist Quayle admired Gaudí and became his most important patron. The two originally wanted to build a garden residential complex on the hillside, planning about 60 plots of land, but in the end only two houses were built. The plan failed, but the colorful broken tile benches and forest-like stone pillars remained, and later became a public park for citizens.",
+    "visit": "Went to see it in the morning on 9/28",
+    "photo": "guell"
+   },
+   {
+    "when": "1904–1912",
+    "title": "Two houses, one avenue",
+    "text": "Casa Batllo is an old house renovated, with a roof like a dragon's back and a balcony like a mask. The exterior wall of La Pedrera, a few hundred meters away, resembles waves. It was ridiculed by citizens as \"La Pedrera\" (La Pedrera), a nickname that is still used today.",
+    "visit": "29 September: exteriors only",
+    "photo": "batllo"
+   },
+   {
+    "when": "1883–1926",
+    "title": "Sagrada Familia: an endless life",
+    "text": "Gaudi took over the Sagrada Familia at the age of 31 and spent the last ten years of his life almost exclusively doing this. He knew he would never see it finished, but he still left the model behind for future generations to continue. Walking into the interior, the pillars branch upward like tree trunks, and the sunlight shines through the stained glass, making you feel like you are standing in a forest.",
+    "visit": "9/28 Enter and listen to the tour guide in the afternoon",
+    "photo": "sagrada"
+   },
+   {
+    "when": "June 1926",
+    "title": "the unrecognized master",
+    "text": "Gaudi was hit by a tram on the road. Dressed simply and without papers, he was treated as a homeless man, delayed medical treatment, and died three days later at the age of 73. Many citizens took to the streets to bid farewell, and he was laid to rest in the crypt of the Sagrada Familia."
+   }
   ]
  }
 };

@@ -625,5 +625,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Praia_da_Marinha_(2012-09-27),_by_Klugschnacker_in_Wikipedia_(86).JPG",
     "page": "https://en.wikipedia.org/wiki/Praia_da_Marinha"
+  },
+  "palau": {
+    "name": "加泰隆尼亞音樂宮",
+    "title": "Palau de la Música Catalana, Barcelona",
+    "image": "assets/places/palau.jpg",
+    "file": "Interior of Palau de la Música Catalana.JPG",
+    "page": "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+    "author": "Cherubino",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Palau_de_la_M%C3%BAsica_Catalana.JPG"
   }
 }
