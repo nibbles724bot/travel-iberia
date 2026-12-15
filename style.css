@@ -504,3 +504,12 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .place-note{display:block;font-size:14px;line-height:1.7;margin-top:4px;color:var(--ink)}
 .photo-dialog-content .place-note{font-size:16px;color:var(--ink);margin:0 0 8px}
 .place-note:empty{display:none}
+
+/* Flight advice */
+.budget-section .flight-target p,.flight-target li{font-size:14px;line-height:1.8;color:var(--ink)}
+.flight-target a{text-decoration:underline;text-underline-offset:3px}
+.flight-options{list-style:none;margin:10px 0 16px;padding:0;display:grid;gap:10px}
+.flight-options li{border:2px solid var(--line);border-radius:18px;padding:12px 16px}
+.flight-options li.best{background:var(--sun-soft);border-color:#f3d892}
+.flight-options strong{display:block;font-family:var(--round);font-weight:400;font-size:16px;line-height:1.5;margin:4px 0}
+.flight-options p{margin:0!important}
