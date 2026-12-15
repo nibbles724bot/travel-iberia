@@ -295,3 +295,19 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .stay-again p,.stay-away p{margin:0}
 .stay-again strong{font-size:15px}
 @media(max-width:700px){.stay-note{padding:12px 14px 12px 50px}.stay-note:before{left:12px}.stay-note strong{display:block;font-size:16px}}
+
+/* City story */
+.city-chapter .city-story{margin-top:12px;background:var(--sun-soft);border-color:#f3d892}
+.city-chapter .city-story[open]{background:#fffbef;border-color:#f3d892}
+.city-story summary{padding:14px 18px}
+.city-story summary:hover{background:#ffedb8}
+.story-title{font-size:19px}
+.story-title small{display:block;font-family:"Avenir Next","PingFang TC","Microsoft JhengHei",sans-serif;font-size:13px;color:#6d6136}
+.city-story ol{list-style:none;margin:0;padding:4px 22px 10px}
+.city-story li{display:flow-root;padding:18px 0;border-top:2px dotted #f3d892}
+.city-story li .photo-open{float:right;width:220px;margin:2px 0 8px 24px}
+.city-story h4{font-size:18px;margin:2px 0 6px}
+.city-story p{font-size:14px;line-height:1.9;margin:0;max-width:44em}
+.story-when{font-size:13px;font-weight:600;color:#a64a12}
+.story-visit{display:inline-block;margin-top:10px;background:var(--mint-soft);color:#2f6653;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+@media(max-width:700px){.city-story ol{padding:0 14px 8px}.city-story li .photo-open{float:none;width:100%;margin:0 0 12px}}
