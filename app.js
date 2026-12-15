@@ -97,9 +97,6 @@ document.querySelector('#checklist').innerHTML=tasks.map((t,i)=>`<label class="c
 function progress(){document.querySelector('#check-progress').textContent=`已準備 ${document.querySelectorAll('#checklist input:checked').length} / ${tasks.length} 項`;}
 document.querySelector('#checklist').addEventListener('change',()=>{try{localStorage.setItem('iberia-checklist-v8',JSON.stringify([...document.querySelectorAll('#checklist input:checked')].map(i=>Number(i.value))));}catch{}progress();});progress();
 
-let beforePrintCity='all';
-window.addEventListener('beforeprint',()=>{beforePrintCity=document.querySelector('[data-city].active')?.dataset.city||'all';render('all');document.querySelectorAll('details').forEach(d=>d.open=true);});
-window.addEventListener('afterprint',()=>render(beforePrintCity));
 
 const photoDialog=document.querySelector('#photo-dialog');
 document.querySelector('#days').addEventListener('click',event=>{
