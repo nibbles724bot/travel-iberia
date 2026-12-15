@@ -499,3 +499,8 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .name-story dd strong{font-weight:600;background:linear-gradient(transparent 62%,var(--sun-soft) 62%)}
 .name-story>p{margin:14px 20px 20px;padding:12px 16px;background:var(--mint-soft);border-radius:16px;font-size:15px}
 @media(max-width:700px){.name-story summary{padding:14px 16px}.name-story dl{grid-template-columns:1fr;gap:16px;padding:6px 16px 2px}.name-story>p{margin:14px 16px 16px}}
+
+/* Landmark introductions */
+.place-note{display:block;font-size:14px;line-height:1.7;margin-top:4px;color:var(--ink)}
+.photo-dialog-content .place-note{font-size:16px;color:var(--ink);margin:0 0 8px}
+.place-note:empty{display:none}

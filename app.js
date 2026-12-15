@@ -4,7 +4,7 @@ function photoGallery(index){
  if(!ids.length)return '<p class="travel-day-note">這天留給移動與休息，輕輕鬆鬆就好。</p>';
  return `<div class="place-gallery" aria-label="當日景點照片">${ids.map(id=>{
   const p=places[id];if(!p)return '';
-  return `<figure class="place-photo"><button type="button" class="photo-open" data-photo="${id}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"><span aria-hidden="true">放大照片 ＋</span></button><figcaption><strong>${escapeHTML(p.name)}</strong><span class="photo-credit">${escapeHTML(p.author)} · <a href="${escapeHTML(p.source)}" target="_blank" rel="noopener">${escapeHTML(p.license)}／來源 ↗</a></span></figcaption></figure>`;
+  return `<figure class="place-photo"><button type="button" class="photo-open" data-photo="${id}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"><span aria-hidden="true">放大照片 ＋</span></button><figcaption><strong>${escapeHTML(p.name)}</strong>${placeNotes[id]?`<span class="place-note">${escapeHTML(placeNotes[id])}</span>`:''}<span class="photo-credit">${escapeHTML(p.author)} · <a href="${escapeHTML(p.source)}" target="_blank" rel="noopener">${escapeHTML(p.license)}／來源 ↗</a></span></figcaption></figure>`;
  }).join('')}</div>`;
 }
 function dayPractical(index){
@@ -93,6 +93,7 @@ document.querySelector('#days').addEventListener('click',event=>{
  document.querySelector('#photo-large').src=p.image;
  document.querySelector('#photo-large').alt=p.name+'實景照片';
  document.querySelector('#photo-name').textContent=p.name;
+ document.querySelector('#photo-note').textContent=placeNotes[trigger.dataset.photo]||'';
  document.querySelector('#photo-author').textContent=p.author;
  const source=document.querySelector('#photo-source');source.href=p.source;source.textContent=p.license+' · 圖片來源';
  const license=document.querySelector('#photo-license');license.href=p.licenseUrl||p.source;license.textContent='授權條款 ↗';

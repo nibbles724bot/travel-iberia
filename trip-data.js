@@ -9,7 +9,7 @@ const cities = [
   "color": "#e7cb83",
   "symbol": "♡",
   "stay": "Bolhão／Aliados",
-  "intro": "先從杜羅河畔開始，再走進葡萄梯田。"
+  "intro": "波多（Porto，又譯波爾圖）是葡萄牙北部杜羅河出海口的港口城市，也是葡萄牙第二大城。整座城市以起伏山坡、紅瓦屋頂、藍白磁磚建築和悠閒的河畔步調聞名，舊城區於 1996 年列入聯合國教科文組織世界文化遺產。我們先從杜羅河畔開始，再走進葡萄梯田。"
  },
  {
   "id": "lisbon",
@@ -846,6 +846,10 @@ const lodgingGuide = {
  granada: {area: "Centro／大教堂周邊", why: "地勢平坦，往阿爾罕布拉宮的小巴從市中心 Plaza Isabel la Católica 出發，車站接駁與吃飯都方便。", alt: "Albaicín 下段（Paseo de los Tristes 一帶）看得到阿爾罕布拉宮，但上坡多；不建議拖行李住山坡上段。"},
  madrid: {area: "Las Letras／Retiro 周邊", why: "步行可到普拉多美術館與 Retiro 公園；離 Atocha 車站近，往托雷多與巴塞隆納的火車都從這裡出發。", alt: "Sol／Ópera 離皇宮近、餐廳多，但晚上比較吵。"},
  barcelona: {area: "Eixample（Passeig de Gràcia／Diagonal 地鐵站附近）", why: "街道寬、晚上較安靜；走路到巴特婁之家與米拉之家，地鐵直達聖家堂（L2／L5）與奎爾公園一帶（L3），機場巴士停 Plaça Catalunya。", alt: "避開蘭布拉大道沿線：扒手多、夜裡吵；哥德區有氣氛但巷弄窄，拖行李不方便。"}
+};
+// Short introductions shown under a landmark's photo. Key = id in places.
+const placeNotes = {
+ luis: "橫跨杜羅河的雙層鐵橋，上下層都可步行，是看河景與日落的經典位置。"
 };
 // A short story shown at the top of a city's chapter. photo = key in places.
 const cityStories = {
