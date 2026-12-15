@@ -58,7 +58,7 @@ function budget(){
  document.querySelector('#trip-reserve-twd').textContent=rateValid&&airValid?`加計 15% 預備金：約 NT$${money(Math.round(low*1.15))}–${money(Math.round(high*1.15))}`:'';
 }
 ['budget-style','travelers','exchange-rate','airfare','regional-flight','douro-tour','benagil-tour'].forEach(id=>document.getElementById(id).addEventListener(id==='budget-style'?'change':'input',budget));budget();
-const tasks=['確認波多進、巴塞隆納出的機票及 9/12／10/1 抵達日','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 18 晚可免費取消旅宿，核對取消期限與時區','先訂阿爾罕布拉宮，再約聖家堂、奎爾公園、皇宮與其他門票','確認各段火車、科爾多瓦寄放行李、法魯跨境巴士、杜羅一日遊及貝納吉爾船班','準備旅遊保險、網路、轉接頭與好走的鞋','準備可拉鍊的斜背包與護照影本，巴塞隆納留意扒手'];
+const tasks=['確認波多進、巴塞隆納出的機票及 9/12／10/1 抵達日','確認護照效期與申根免簽條件，出發前查 ETIAS／EES 最新規定','預訂 18 晚可免費取消旅宿，核對取消期限與時區','先訂阿爾罕布拉宮，再約聖家堂、奎爾公園、皇宮與其他門票','確認各段火車、科爾多瓦寄放行李、法魯跨境巴士、杜羅一日遊及貝納吉爾船班','準備旅遊保險、網路、轉接頭與好走的鞋','準備可拉鍊的斜背包或隱藏腰包（護照正本貼身帶），手機存護照照片並留影本，巴塞隆納留意扒手'];
 let checked=[];try{const saved=JSON.parse(localStorage.getItem('iberia-checklist-v8')||'[]');if(Array.isArray(saved))checked=saved.filter(v=>Number.isInteger(v)&&v>=0&&v<tasks.length);}catch{}
 document.querySelector('#checklist').innerHTML=tasks.map((t,i)=>`<label class="check"><input type="checkbox" value="${i}" ${checked.includes(i)?'checked':''}><span>${t}</span></label>`).join('');
 function progress(){document.querySelector('#check-progress').textContent=`已準備 ${document.querySelectorAll('#checklist input:checked').length} / ${tasks.length} 項`;}
