@@ -513,3 +513,7 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 .flight-options li.best{background:var(--sun-soft);border-color:#f3d892}
 .flight-options strong{display:block;font-family:var(--round);font-weight:400;font-size:16px;line-height:1.5;margin:4px 0}
 .flight-options p{margin:0!important}
+
+/* Navigation link inside a story */
+.story-map{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 18px;background:#fff;border:2px solid var(--ink);border-radius:999px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none}
+.story-map:hover{background:var(--sun-soft)}

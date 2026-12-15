@@ -99,10 +99,10 @@ const plan = [
  [
   "porto",
   "瓷磚、老城與一座河上的橋",
-  "從 Bolhão 走花磚路線：靈魂禮拜堂、聖伊德豐索教堂、聖本篤車站，接著波多主教座堂。",
-  "卡爾莫教堂花磚牆與牧師塔周邊散步；萊羅書店需另約，與加亞酒窖二擇一，不全部塞入。",
-  "路易一世大橋、Jardim do Morro 花園看夕陽。",
-  "宿波多；坡路與階梯多，搭配叫車。書店／酒窖為互斥選配，主行程以老城為主。"
+  "走市區線：聖伊德豐索教堂、靈魂禮拜堂、同盟大道、牧師塔，到卡爾莫教堂看花磚牆。",
+  "走河岸線：聖本篤車站、波多主教座堂、花街，下坡到里貝拉廣場。萊羅書店、證券交易所宮、加亞酒窖三選一，都要先訂時段。",
+  "過路易一世大橋下層到加亞，搭纜車上 Jardim do Morro 花園看夕陽，等大橋亮燈後走上層回來。",
+  "宿波多；坡路與階梯多，搭配叫車。付費景點三選一，主行程以老城為主。"
  ],
  [
   "porto",
@@ -849,7 +849,8 @@ const lodgingGuide = {
 };
 // Short introductions shown under a landmark's photo. Key = id in places.
 const placeNotes = {
- luis: "橫跨杜羅河的雙層鐵橋，上下層都可步行，是看河景與日落的經典位置。"
+ ribeira: "杜羅河邊的小廣場，彩色老屋圍著露天座位，餐廳和小店很多。適合點杯飲料配河景，坐下來歇歇腳。",
+ luis: "橫跨杜羅河的雙層鐵橋，上下層都可步行，是看河景與日落的經典位置。白天和亮燈後是兩種風景，9/13 傍晚可以一次看到。"
 };
 // A short story shown at the top of a city's chapter. photo = key in places.
 const cityStories = {
@@ -874,13 +875,23 @@ const cityStories = {
    {when: "9/15 離開", title: "火車到里斯本", text: "搭葡萄牙國鐵（CP），最快約 3 小時。長途車從 Campanhã 站出發，不是聖本篤；從 Bolhão 搭地鐵、從聖本篤搭區間車都能到。票約提前 60 天開賣，大約 7 月中就能查；早買最多省 65%，優惠票通常不能退。火車票賣完時，巴士約 3.5 小時，從 Campanhã 旁的轉運站出發。"}
   ]
  }, {
-  title: "藍白花磚散步",
-  lead: "三間花磚教堂加一座車站，9/13 從 Bolhão 一路走過去。",
+  title: "一日散步路線",
+  lead: "9/13 上午走市區線，下午走河岸線，合計約 6.3 公里。",
   parts: [
-   {when: "第 1 站 · Bolhão 地鐵站旁", title: "靈魂禮拜堂 Capela das Almas", text: "整面外牆貼滿藍白花磚，1929 年完成，畫的是聖方濟各與聖加大利納的故事。就在熱鬧的 Santa Catarina 街上，想拍照就早點來。"},
-   {when: "第 2 站 · Batalha 廣場", title: "聖伊德豐索教堂 Igreja de Santo Ildefonso", text: "正面約有 11,000 片花磚，1932 年由喬治．科拉索（Jorge Colaço）製作。記住這個名字，下一站也是他的作品。"},
-   {when: "第 3 站 · 走下坡", title: "聖本篤車站 São Bento", text: "走進大廳，四面牆都是科拉索的花磚畫，描繪葡萄牙的歷史與生活。這裡是使用中的車站，拍照時留意旅客和隨身包包。", photo: "sao-bento"},
-   {when: "第 4 站 · 牧師塔附近", title: "卡爾莫教堂 Igreja do Carmo", text: "先看完主教座堂，再往牧師塔走。教堂側面整片都是藍白花磚，20 世紀初貼上，是波多最有名的拍照牆之一。站到對街，才能把整面牆拍進去。"}
+   {when: "上午 · 市區線約 2.7 公里", title: "聖伊德豐索教堂 → 卡爾莫教堂", text: "聖伊德豐索教堂 → Majestic 咖啡館 → 靈魂禮拜堂 → Bolhão 市場 → 市政廳 → 同盟大道 → 自由廣場 → 牧師塔 → 萊羅書店 → 卡爾莫教堂。牧師塔可以登頂看全城；自由廣場旁有一間裝潢很美的麥當勞，可以進去歇腳。", photo: "clerigos", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Igreja%20de%20Santo%20Ildefonso%2C%20Porto&destination=Igreja%20do%20Carmo%2C%20Porto&waypoints=Capela%20das%20Almas%2C%20Porto%7CC%C3%A2mara%20Municipal%20do%20Porto%7CTorre%20dos%20Cl%C3%A9rigos%2C%20Porto"},
+   {when: "下午 · 河岸線約 3.6 公里", title: "聖本篤車站 → 加亞碼頭", text: "聖本篤車站 → 花街（Rua das Flores）→ 證券交易所宮 → 里貝拉廣場 → 路易一世大橋下層 → 加亞河岸。到河邊大多是下坡，可以在里貝拉廣場的露天座位吃下午茶、看河景，再過橋。想看主教座堂室內，就從聖本篤先繞過去，別留到晚上。", photo: "ribeira", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=S%C3%A3o%20Bento%20Station%2C%20Porto&destination=Telef%C3%A9rico%20de%20Gaia%2C%20Cais%20de%20Gaia&waypoints=Rua%20das%20Flores%2C%20Porto%7CPal%C3%A1cio%20da%20Bolsa%2C%20Porto%7CPra%C3%A7a%20da%20Ribeira%2C%20Porto"},
+   {when: "傍晚到晚上 · 夕陽和夜景", title: "上山等日落，看大橋亮燈再回來", text: "從加亞碼頭搭纜車到 Jardim do Morro 花園，單程約 €7，不用爬坡。九月中開到 20:00，建議 19:00 前搭上去。想用走的，從橋下到對岸修道院約 20 分鐘，沿路都是河景，但全程上坡。Serra do Pilar 修道院外的觀景台看大橋和老城最完整，日落約 19:45，多留一小時等大橋亮燈。最後走大橋上層回波多，會經過主教座堂外面；上層有地鐵通過，走在人行道上。", photo: "morro", map: "https://www.google.com/maps/dir/?api=1&travelmode=walking&origin=Jardim%20do%20Morro%2C%20Vila%20Nova%20de%20Gaia&destination=S%C3%A9%20do%20Porto&waypoints=Miradouro%20da%20Serra%20do%20Pilar%2C%20Vila%20Nova%20de%20Gaia"},
+   {when: "付費景點", title: "萊羅書店、證券交易所宮、酒窖，挑一個", text: "三個都要先訂時段，全排會太趕。書店是哈利波特迷的朝聖點；證券交易所宮只能跟導覽參觀；加亞酒窖可以試喝波特酒。"},
+   {when: "順路吃喝", title: "地圖上的幾個選擇", text: "Café Santiago 的濕答答三明治（Francesinha）、老咖啡館 Majestic Café。想在波多聽法朵，有 Ideal Clube de Fado、Casa do Fado、Fado na Baixa 和 Fado Maior do Porto，先看最新評價再訂位。"}
+  ]
+ }, {
+  title: "藍白花磚散步",
+  lead: "三間花磚教堂加一座車站，都在 9/13 的散步路線上。",
+  parts: [
+   {when: "第 1 站 · Batalha 廣場", title: "聖伊德豐索教堂 Igreja de Santo Ildefonso", text: "正面約有 11,000 片花磚，1932 年由喬治．科拉索（Jorge Colaço）製作。記住這個名字，最後一站也是他的作品。"},
+   {when: "第 2 站 · Bolhão 地鐵站旁", title: "靈魂禮拜堂 Capela das Almas", text: "整面外牆貼滿藍白花磚，1929 年完成，畫的是聖方濟各與聖加大利納的故事。就在熱鬧的 Santa Catarina 街上，人多時要等一下才拍得到整面牆。"},
+   {when: "第 3 站 · 牧師塔附近", title: "卡爾莫教堂 Igreja do Carmo", text: "教堂側面整片都是藍白花磚，20 世紀初貼上，是波多最有名的拍照牆之一。站到對街，才能把整面牆拍進去。"},
+   {when: "第 4 站 · 河岸線起點", title: "聖本篤車站 São Bento", text: "走進大廳，四面牆都是科拉索的花磚畫，描繪葡萄牙的歷史與生活。這裡是使用中的車站，拍照時留意旅客和隨身包包。", photo: "sao-bento"}
   ]
  }],
  barcelona: {
