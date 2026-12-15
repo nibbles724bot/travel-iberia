@@ -517,3 +517,9 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 /* Navigation link inside a story */
 .story-map{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;padding:0 18px;background:#fff;border:2px solid var(--ink);border-radius:999px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none}
 .story-map:hover{background:var(--sun-soft)}
+
+/* Hotel shortlist */
+.stay-hotels{list-style:none;margin:12px 0;padding:0;display:grid;gap:8px}
+.stay-hotels li{background:#fff;border:2px solid #cfdcf6;border-radius:16px;padding:10px 14px}
+.stay-hotels a{display:block;font-size:15px;font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.stay-hotels span{display:block;margin-top:4px;font-size:14px;line-height:1.7}

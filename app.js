@@ -23,7 +23,7 @@ function lodgingNote(index){
  if(night>info.nights)return '<div class="stay-note stay-away"><b>今晚住哪</b><p>今天退房前往機場，不需住宿。</p></div>';
  const count=`第 ${night} 晚／共 ${info.nights} 晚`;
  if(night>1)return `<div class="stay-note stay-again"><b>今晚住哪</b><p><strong>續住 ${escapeHTML(guide.area)}</strong><span>${count}${night===info.nights?' · 明天退房，今晚先整理行李':''}</span></p></div>`;
- return `<div class="stay-note"><b>今晚住哪 · 推薦住宿區</b><p><strong>${escapeHTML(guide.area)}</strong><span>${count}</span></p><p>${escapeHTML(guide.why)}</p><p class="stay-alt">${escapeHTML(guide.alt)}</p></div>`;
+ return `<div class="stay-note"><b>今晚住哪 · 推薦住宿區</b><p><strong>${escapeHTML(guide.area)}</strong><span>${count}</span></p><p>${escapeHTML(guide.why)}</p>${guide.hotels?`<ul class="stay-hotels" aria-label="候選飯店">${guide.hotels.map(h=>`<li><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.query)}" target="_blank" rel="noopener">${escapeHTML(h.name)} ↗</a><span>${escapeHTML(h.note)}</span></li>`).join('')}</ul>`:''}<p class="stay-alt">${escapeHTML(guide.alt)}</p></div>`;
 }
 function cityStory(id){
  return [].concat(cityStories[id]||[]).map(story=>`<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
