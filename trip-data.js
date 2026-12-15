@@ -473,7 +473,7 @@ const bookingCatalog = {
   "https://tickets.alhambra-patronato.es/en/",
   "整園區 4–5 小時",
   "通常每日開放；特殊節日與活動依官方日曆",
-  "旺季開賣即訂；納斯里德宮指定時段，具名票需與護照一致。"
+  "阿爾罕布拉宮門票熱門，納斯里德宮（Nasrid Palaces，亦譯奈斯爾宮殿）尤其搶手。提前準備姓名與護照資料，開放旅期售票後優先訂指定時段；具名票需與護照一致。"
  ],
  "alcazar": [
   "塞維亞王宮",
@@ -1065,6 +1065,28 @@ const cityStories = {
     ]
   }
 ],
+
+ madrid: {
+  "title": "馬德里散步筆記 · 水晶宮與太陽門",
+  "lead": "9/25 下午依體力選公園或市中心，不把所有點擠在一起。",
+  "parts": [
+    {
+      "when": "麗池公園 · 選配",
+      "title": "水晶宮 Palacio de Cristal",
+      "text": "水晶宮是麗池公園內的玻璃與鐵構建築。2026/12/15 查核：官方仍有整修閉館資訊，工程預計在 2027 年進行，未確認 9 月已重新開放。行程先以公園散步與可見外觀為主；若出發前確認開放，再依現場規則參觀，不預設能進大廳拍照。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Palacio+de+Cristal+Madrid",
+      "source": "https://www.museoreinasofia.es/en/visit/retiro-park-galleries/"
+    },
+    {
+      "when": "太陽門廣場 · 市中心選配",
+      "title": "零公里標誌與舊郵政大樓",
+      "text": "太陽門廣場上的零公里標誌，代表西班牙放射狀公路的里程起點，不是西班牙地理中心。標誌在舊郵政大樓 Real Casa de Correos 前的人行道，經過時可短暫拍照，留意人潮與隨身物品。大樓現為馬德里自治區政府所在地；每年跨年夜，大家隨鐘聲吃十二顆葡萄迎接新年，並非每天午夜都有這項活動。",
+      "photo": "sol",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kilometro+Cero+Puerta+del+Sol+Madrid",
+      "source": "https://www.comunidad.madrid/real-casa-correos"
+    }
+  ]
+},
 
  barcelona: {
   title: "高第的故事",

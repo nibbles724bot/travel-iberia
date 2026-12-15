@@ -1,0 +1,26 @@
+{
+  "name": "Bunny’s Iberian Holiday",
+  "short_name": "Iberia",
+  "description": "2027 西班牙與葡萄牙 21 天慢旅行手帳",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7ff",
+  "theme_color": "#f3f7ff",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "../assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/app-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "id": "./"
+}

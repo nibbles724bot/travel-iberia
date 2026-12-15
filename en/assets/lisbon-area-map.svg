@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+<title id="title">Relative location map of Lisbon divisions</title><desc id="desc">The north faces upward, Belém is on the west, and the city center from west to east is Alto Alto, Chiado, Lower City and Alfama; the Tejo River is on the south side. The airport and Parc des Nations are to the north to the northeast, and Sintra is to the northwest. This map is a zoning diagram, not a scale street map.</desc>
+<rect width="1100" height="680" rx="20" fill="#f8f6ef"/>
+<g font-family="sans-serif" fill="#28392f">
+<text x="35" y="48" font-size="28" font-weight="bold">Lisbon: Get to know the city along the river</text><text x="35" y="80" font-size="16">North facing up · Relative position of partitions · Non-proportional</text>
+<path d="M0 537 C220 540 330 548 475 510 S700 455 830 435 S1010 368 1100 345 V680 H0Z" fill="#c7dfeb"/>
+<text x="570" y="590" font-size="28" fill="#356a9b">RIO TEJO</text><text x="570" y="624" font-size="15" fill="#356a9b">River bank direction ≠ flat road throughout; there are often ramps and stairs in the old city</text>
+<g stroke="#b6bcae" stroke-width="2" stroke-dasharray="5 6" fill="none"><path d="M225 444 Q470 420 705 370 L820 365"/><path d="M705 370L720 260"/><path d="M820 365L970 290"/></g>
+<ellipse cx="205" cy="436" rx="160" ry="75" fill="#ead5bc"/><text x="205" y="420" text-anchor="middle" font-size="27" font-weight="bold">Belém</text><text x="205" y="450" text-anchor="middle" font-size="15">Monastery · Custard tart · River Bank</text>
+<ellipse cx="700" cy="242" rx="105" ry="63" fill="#e9dec2"/><text x="700" y="236" text-anchor="middle" font-size="24" font-weight="bold">Shangcheng</text><text x="700" y="263" text-anchor="middle" font-size="16">Bairro Alto</text>
+<ellipse cx="688" cy="357" rx="88" ry="48" fill="#dde3ce"/><text x="688" y="352" text-anchor="middle" font-size="22">Chiado</text><text x="688" y="378" text-anchor="middle" font-size="15">Chiado</text>
+<ellipse cx="832" cy="355" rx="68" ry="76" fill="#f2d9b9"/><text x="832" y="346" text-anchor="middle" font-size="24" font-weight="bold">lower city</text><text x="832" y="374" text-anchor="middle" font-size="16">Baixa</text>
+<ellipse cx="982" cy="278" rx="102" ry="65" fill="#e5d5d4"/><text x="982" y="272" text-anchor="middle" font-size="22" font-weight="bold">Alfama</text><text x="982" y="299" text-anchor="middle" font-size="16">Alfama·Slope Old Street</text>
+<circle cx="833" cy="424" r="7" fill="#b96a2e"/><text x="845" y="454" font-size="15">Commercial Plaza/River Bank</text>
+<path d="M45 205L90 160m-23 3 23-3-3 23" fill="none" stroke="#687068" stroke-width="3"/><text x="40" y="238" font-size="17">Towards Sintra (northwest)</text><text x="40" y="263" font-size="14" fill="#687068">9/17 Schedule another day</text>
+<path d="M830 173L830 112m-9 14 9-14 9 14" fill="none" stroke="#687068" stroke-width="3"/><text x="800" y="101" font-size="16">To the airport</text>
+<path d="M970 177L1023 128m-20 3 20-3-3 20" fill="none" stroke="#687068" stroke-width="3"/><text x="925" y="109" font-size="15">Toward Park of Nations (Northeast)</text>
+<path d="M1050 59V25m-7 10 7-10 7 10" fill="none" stroke="#28392f" stroke-width="2"/><text x="1042" y="80" font-size="16">north</text>
+<text x="35" y="620" font-size="16">Belém ↔ City Center: Transfer by bus</text><text x="35" y="647" font-size="16">Downtown alleys: walk slowly, take a ride when the slopes are steep</text>
+</g></svg>

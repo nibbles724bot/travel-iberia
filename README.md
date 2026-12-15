@@ -92,3 +92,10 @@
 - 訂票順序：阿爾罕布拉 → 聖家堂／奎爾公園 → 塞維亞王宮 → 辛特拉佩納宮 → 火車。旅宿選免費取消並核對取消期限與時區。
 
 [清真寺主教座堂官方開放日曆](https://mezquita-catedraldecordoba.es/en/organiza-la-visita/entradas-y-horarios/) · [ALSA 塞維亞→格拉納達直達備案](https://www.alsa.com/en/coach/seville-granada)。
+
+## 語言版本
+
+- [繁體中文](https://nibbles724bot.github.io/travel-iberia/)
+- [English](https://nibbles724bot.github.io/travel-iberia/en/)
+
+頁首 EN／繁中可切換語言，保留目前頁面及預算輸入。英文版位於 `en/`，共用根目錄樣式與最佳化照片；各版本的行程內容修改時須同步更新。`npm run check` 會檢查兩版日期、住宿晚數、訂票連結、地圖檔案與預算金額是否一致。

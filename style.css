@@ -545,3 +545,7 @@ summary>.expand{font-size:0;transform:none;transition:background .2s}summary>.ex
 .lisbon-area-image{display:block;margin:20px 0}.lisbon-area-image img{display:block;width:100%;height:auto}.lisbon-area-image small{font-size:12px}
 
 .story-source{display:inline-block;font-size:12px;text-decoration:underline;text-underline-offset:4px;margin:10px 14px 8px 0}
+
+.language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;border:1px solid var(--line);border-radius:24px;font-size:13px;font-weight:700;flex-shrink:0}.language-switch:hover{background:var(--sky-soft)}:lang(en) .chapter-heading h3 span{display:none}:lang(en) .day-title{line-height:1.5}:lang(en) .story-title{line-height:1.5}:lang(en) .brand{font-size:16px}:lang(en) .brand>span{font-size:9px}:lang(en) h1{font-size:clamp(34px,4vw,55px);line-height:1.2}:lang(en) .tabbar a{font-size:10px}:lang(en) .ticket-heading h5{font-size:16px}:lang(en) .chapter-heading p{max-width:65ch}
+@media(max-width:700px){header .language-switch{position:absolute;right:12px;bottom:10px;min-width:44px;min-height:36px;font-size:12px}.page-title{max-width:calc(100% - 150px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}:lang(en) header .brand{font-size:0}:lang(en) .day-title{font-size:15px}:lang(en) .metro-route strong{font-size:11px}:lang(en) .transport-visual h4{font-size:17px}:lang(en) .ticket-heading{align-items:flex-start}:lang(en) .ticket-visit{margin-left:36px}}
+@media print{.language-switch{display:none}}

@@ -5,7 +5,7 @@
   "description": "A little rabbit's 21-day Spain and Portugal travel journal",
   "scripts": {
     "dev": "python3 -m http.server 5173",
-    "check": "node --check app.js && node --check trip-data.js && node scripts/check-trip.mjs",
+    "check": "node --check app.js && node --check trip-data.js && node scripts/check-trip.mjs && node --check en/app.js && node --check en/trip-data.js && node --check language-switch.js && node scripts/check-english.mjs",
     "build": "node scripts/build.mjs"
   }
 }
