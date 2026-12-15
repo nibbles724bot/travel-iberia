@@ -487,3 +487,15 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 }
 @media(prefers-reduced-motion:reduce){.check input:checked{animation:none}.tabbar a:before,.tabbar a:after,.next-bar i,.prep-progress i{transition:none}}
 @media print{.home-board,.page-title,.prep-tabs,.budget-mini,.style-picker,.step-btn{display:none}}
+
+/* Why "Iberia" */
+.name-story{grid-column:1/-1;background:#fff;border:2px solid var(--line);border-radius:24px;overflow:hidden}
+.name-story summary{padding:16px 20px}
+.name-story summary:hover{background:var(--sky-soft)}
+.name-story .story-title small{color:var(--muted)}
+.name-story dl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 28px;margin:0;padding:8px 20px 4px}
+.name-story dt{font-family:var(--round);font-size:18px;margin-bottom:4px}
+.name-story dd{margin:0;font-size:15px;line-height:1.85}
+.name-story dd strong{font-weight:600;background:linear-gradient(transparent 62%,var(--sun-soft) 62%)}
+.name-story>p{margin:14px 20px 20px;padding:12px 16px;background:var(--mint-soft);border-radius:16px;font-size:15px}
+@media(max-width:700px){.name-story summary{padding:14px 16px}.name-story dl{grid-template-columns:1fr;gap:16px;padding:6px 16px 2px}.name-story>p{margin:14px 16px 16px}}
