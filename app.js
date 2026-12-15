@@ -26,11 +26,10 @@ function lodgingNote(index){
  return `<div class="stay-note"><b>今晚住哪 · 推薦住宿區</b><p><strong>${escapeHTML(guide.area)}</strong><span>${count}</span></p><p>${escapeHTML(guide.why)}</p><p class="stay-alt">${escapeHTML(guide.alt)}</p></div>`;
 }
 function cityStory(id){
- const story=cityStories[id];if(!story)return '';
- return `<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
+ return [].concat(cityStories[id]||[]).map(story=>`<details class="city-story"><summary><span class="story-title">${escapeHTML(story.title)}<small>${escapeHTML(story.lead)}</small></span><span class="expand" aria-hidden="true">＋</span></summary><ol>${story.parts.map(part=>{
   const p=places[part.photo];
   return `<li>${p?`<button type="button" class="photo-open" data-photo="${part.photo}" aria-label="放大${escapeHTML(p.name)}照片"><img src="${p.image}" width="640" height="440" loading="lazy" decoding="async" alt="${escapeHTML(p.name)}實景照片"></button>`:''}<div><span class="story-when">${escapeHTML(part.when)}</span><h4>${escapeHTML(part.title)}</h4><p>${escapeHTML(part.text)}</p>${part.visit?`<span class="story-visit">${escapeHTML(part.visit)}</span>`:''}</div></li>`;
- }).join('')}</ol></details>`;
+ }).join('')}</ol></details>`).join('');
 }
 const flightChapter={id:'transit',name:'台北出發',en:'TAIPEI · FLIGHT DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/11 留給國際飛行，9/12 抵達波多。',stay:'臺灣桃園國際機場'};
 const returnChapter={id:'return',name:'返抵台北',en:'TAIPEI · RETURN DAY',nights:0,color:'#e7e0cf',symbol:'✈',intro:'9/30 巴塞隆納出發，10/1 預留回程交通與抵台。',stay:'臺灣桃園國際機場'};
