@@ -532,3 +532,5 @@ html{font-synthesis-weight:none;-webkit-font-smoothing:antialiased;-moz-osx-font
 
 /* Compact map links retain accessible names and a comfortable touch target. */
 a.map-icon-link,.place-photo figcaption a.map-icon-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;padding:0;margin:6px 0;border:1px solid currentColor;border-radius:50%;text-decoration:none;vertical-align:middle;gap:0}.map-icon-link:hover{background:#e8edf6}.map-icon-link:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.map-pin-icon{position:relative;display:block;width:17px;height:21px;flex:none}.map-pin-icon:before{content:"";position:absolute;left:1px;top:0;width:14px;height:14px;border:2px solid currentColor;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}.map-pin-icon:after{content:"";position:absolute;left:6px;top:5px;width:5px;height:5px;border:1.5px solid currentColor;border-radius:50%}
+
+.day-city-stories{grid-column:1/-1;min-width:0}.day-city-stories>h4{font-size:16px;margin:12px 0 16px}.day-city-stories .city-story{margin-left:0;margin-right:0}.day-city-stories .city-story:last-child{margin-bottom:12px}
