@@ -122,7 +122,7 @@ function setPrep(name){
 }
 document.querySelectorAll('.prep-tabs button').forEach(b=>b.addEventListener('click',()=>setPrep(b.dataset.prep)));
 document.querySelectorAll('a[href="#booking-guide"]').forEach(a=>a.addEventListener('click',()=>{if(location.hash==='#booking-guide')setPrep('booking');}));
-const pageTitles={home:"Bunny’s travel journal",route:"Route",itinerary:"Daily itinerary",comparison:"Comparison",budget:"Budget",prepare:"Before you go"};
+const pageTitles={flights:"Flight comparison",home:"Bunny’s travel journal",route:"Route",itinerary:"Daily itinerary",comparison:"Comparison",budget:"Budget",prepare:"Before you go"};
 
 // App-style pages: each nav button shows only its own page.
 const pages=[...document.querySelectorAll('[data-page]')];
@@ -137,7 +137,7 @@ function showPage(){
  document.body.dataset.view=page;
  document.querySelector('#page-title').textContent=pageTitles[page]||'';
  if(page==='prepare')setPrep(target?.closest('#booking-guide')?'booking':target?.closest('.entry-section')?'entry':target?.closest('.sources')?'links':'list');
- navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+(page==='comparison'&&a.dataset.tab?'home':page);a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
+ navLinks.forEach(a=>{const on=a.getAttribute('href')==='#'+(a.dataset.tab&&{comparison:'home',flights:'budget'}[page]||page);a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');});
  if(target)requestAnimationFrame(()=>target.scrollIntoView({behavior:'instant'}));else scrollTo({top:0,behavior:'instant'});
 }
 addEventListener('hashchange',showPage);showPage();

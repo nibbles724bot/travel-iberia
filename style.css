@@ -564,3 +564,61 @@ summary>.expand{font-size:0;transform:none;transition:background .2s}summary>.ex
 @media(max-width:700px){header .language-switch{position:absolute;right:12px;bottom:10px;min-width:44px;min-height:36px;font-size:12px}.page-title{max-width:calc(100% - 150px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}:lang(es) header .brand{font-size:0}:lang(es) .day-title{font-size:15px}:lang(es) .metro-route strong{font-size:11px}:lang(es) .transport-visual h4{font-size:17px}:lang(es) .ticket-heading{align-items:flex-start}:lang(es) .ticket-visit{margin-left:36px}}
 
 select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;background-color:var(--card);color:var(--ink);cursor:pointer;max-width:110px}select.language-switch:focus-visible{outline:3px solid var(--pink);outline-offset:3px}@media(max-width:700px){header select.language-switch{max-width:106px;padding:6px 20px 6px 10px}}
+
+/* Flight comparison page */
+.flights-section{max-width:1220px;margin:0 auto;padding:60px 0}
+.flights-section h2{margin:0 0 12px}
+.flights-section h3{font-family:var(--round);font-weight:400;font-size:22px;margin:40px 0 12px}
+.flights-section h4{font-family:var(--round);font-weight:400;font-size:18px;line-height:1.5;margin:8px 0 2px}
+.flights-section p,.flights-section li{font-size:15px;line-height:1.8}
+.flights-section>p,.flights-section>ul:not(.fares){max-width:75ch}
+.flights-section ul{padding-left:20px;margin:8px 0}
+.flights-section a{text-decoration:underline;text-underline-offset:3px}
+.flights-lead,.fare-note{color:var(--muted)}
+.flights-section .fares{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fare{display:flex;flex-direction:column;background:#fff;border:2px solid var(--line);border-radius:22px;padding:20px 22px}
+.fare.best{background:var(--sun-soft);border-color:#f3d892}
+.fare-tag{align-self:flex-start;background:var(--sky-soft);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
+.fare.best .fare-tag{background:var(--sun)}
+.flights-section .fare-price{font-family:var(--round);font-size:28px;line-height:1.3;margin:0}
+.flights-section .fare-links{display:flex;flex-wrap:wrap;gap:8px;margin:auto 0 0;padding-top:10px}
+.flights-section .fare-links a{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;border-radius:999px;border:2px solid var(--ink);background:#fff;text-decoration:none;font-size:14px}
+.flights-section .fare-others{list-style:none;padding:0}
+.fare-others li{margin:0 0 12px}
+.fare-others strong,.fare-others span{display:block}
+.flights-section .fare-conclusion{background:var(--mint-soft);border-radius:18px;padding:14px 18px}
+.flights-section table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.7}
+.flights-section th,.flights-section td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line)}
+.flights-section thead th{background:var(--sky-soft)}
+.flights-section tbody th{font-weight:600;white-space:nowrap}
+.flights-section td b{font-size:16px;margin-right:8px}
+.flights-section td small,.flights-section th small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+.date-fares tr.now>*{background:var(--sun-soft)}
+.flights-section .fare-tips{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.fare-tips p{margin:4px 0}
+.fare-tips .tip-us{background:var(--pink-soft);border-radius:14px;padding:8px 14px;margin-top:8px}
+.fare-market{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.flight-pick{padding:16px 20px}
+.flight-pick h3{font-size:17px;margin:0 0 6px}
+.budget-section .flight-pick p{margin:4px 0}
+.home-tiles{grid-template-columns:repeat(5,1fr)}
+@media(max-width:1300px){.flights-section{margin:0 50px}}
+@media(max-width:850px){.flights-section{margin:0 25px;padding:40px 0}.home-tiles{grid-template-columns:1fr 1fr}.home-tiles .tile-wide{grid-column:1/-1}.flights-section .fare-tips,.fare-market{grid-template-columns:1fr;gap:14px}}
+@media(max-width:700px){
+ .flights-section{margin:0 16px;padding:16px 0 24px}
+ .flights-section h2{font-size:24px}
+ .flights-section h3{font-size:20px;margin-top:30px}
+ .flights-section .fares{grid-template-columns:1fr;gap:12px}
+ .fare{padding:16px 18px}
+ .date-fares thead{display:none}
+ .flights-section .date-fares,.date-fares tbody,.date-fares tr,.date-fares th,.date-fares td{display:block}
+ .date-fares tr{background:#fff;border:2px solid var(--line);border-radius:20px;padding:12px 16px;margin-bottom:10px}
+ .flights-section .date-fares :is(th,td){border:0;padding:4px 0}
+ .flights-section .date-fares th{font-family:var(--round);font-weight:400;font-size:18px}
+ .date-fares td:before{content:attr(data-label);display:block;font-size:13px;color:var(--muted)}
+ .date-fares tr.now{background:var(--sun-soft);border-color:#f3d892}
+ .date-fares tr.now>*{background:none}
+ .flights-section .date-fares td a{display:inline-block;padding:8px 0}
+ .flights-section .hub-fares :is(th,td){padding:10px 6px;white-space:normal}
+}
+@media print{.flights-section{margin:0;padding:20px 0}.fare,.date-fares tr{break-inside:avoid}}
