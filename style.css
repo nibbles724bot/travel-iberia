@@ -575,7 +575,7 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .flights-section ul{padding-left:20px;margin:8px 0}
 .flights-section a{text-decoration:underline;text-underline-offset:3px}
 .fare-note{color:var(--muted)}
-.flights-section .fares{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.flights-section .fares{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .fare{display:flex;flex-direction:column;background:#fff;border:2px solid var(--line);border-radius:22px;padding:20px 22px}
 .fare.best{background:var(--sun-soft);border-color:#f3d892}
 .fare-tag{align-self:flex-start;background:var(--sky-soft);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600}
@@ -603,6 +603,7 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .budget-section .flight-pick p{margin:4px 0}
 .home-tiles{grid-template-columns:repeat(5,1fr)}
 @media(max-width:1300px){.flights-section{margin:0 50px}}
+@media(max-width:1000px){.flights-section .fares{grid-template-columns:1fr}}
 @media(max-width:850px){.flights-section{margin:0 25px;padding:40px 0}.home-tiles{grid-template-columns:1fr 1fr}.home-tiles .tile-wide{grid-column:1/-1}.flights-section .fare-tips,.fare-market{grid-template-columns:1fr;gap:14px}}
 @media(max-width:700px){
  .flights-section{margin:0 16px;padding:16px 0 24px}
