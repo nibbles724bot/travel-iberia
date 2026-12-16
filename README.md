@@ -1,6 +1,6 @@
 # 小兔的伊比利假期
 
-線上網站：[小兔的伊比利假期](https://nibbles724bot.github.io/travel-iberia)
+線上網站：[繁體中文](https://nibbles724bot.github.io/travel-iberia/) · [English](https://nibbles724bot.github.io/travel-iberia/en/) · [Español](https://nibbles724bot.github.io/travel-iberia/es/)
 
 「伊比利」來自伊比利半島（Iberian Peninsula），西班牙與葡萄牙就位於這個半島上。繁體中文旅行手帳，以簡潔配色與原創小兔插畫呈現。
 
@@ -97,12 +97,13 @@
 
 - [繁體中文](https://nibbles724bot.github.io/travel-iberia/)
 - [English](https://nibbles724bot.github.io/travel-iberia/en/)
+- [Español](https://nibbles724bot.github.io/travel-iberia/es/)
 
-頁首 EN／繁中可切換語言，保留目前頁面及預算輸入。英文版位於 `en/`，共用根目錄樣式與最佳化照片；各版本的行程內容修改時須同步更新。`npm run check` 會檢查兩版日期、住宿晚數、訂票連結、地圖檔案與預算金額是否一致。
+頁首語言選單提供繁中、英文、西文，保留目前章節及預算輸入。英文版位於 `en/`，西文版位於 `es/`，共用根目錄樣式與最佳化照片；各版本的行程修改須同步更新。`npm run check` 檢查三版日期、住宿晚數、訂票連結、地圖檔案與預算金額是否一致。
 
 ## 列印版本
 
-點選頁首「列印手帳」可選完整版（含照片、地圖與細節）或簡易版（21 天行程摘要、不含照片）。英文版提供相同功能。使用瀏覽器列印視窗可列印或另存 PDF；取消或完成後，會還原原本城市篩選與展開狀態。
+點選頁首「列印手帳」可選完整版（含照片、地圖與細節）或簡易版（21 天行程摘要、不含照片）。英文版與西文版提供相同功能。使用瀏覽器列印視窗可列印或另存 PDF；取消或完成後，會還原原本城市篩選與展開狀態。
 
 ## 最新散步與查票安排（2026/12/15）
 
@@ -111,3 +112,9 @@
 - 奎爾公園 9/28：目前[官方 FAQ](https://parkguell.barcelona/en/planning-your-visit/faqs)允許提前三個月，約 2027/6/28 開始留意。
 - 聖家堂 9/28：目前[官方 FAQ](https://sagradafamilia.org/en/faqs)約提前兩個月，約 2027/7/28 前後查看；優先上午 09:00–10:30 間可訂場次。
 - Renfe 9/22、9/24、9/27：提前約 60–90 天（六月下旬至七月）開始監看，不保證同一天放票。Básico／Elige 的價格與退改條件依車種，Avant 另查，不保證固定早鳥價差。
+
+## 西班牙文版
+
+新增完整 [Español 西班牙文版](https://nibbles724bot.github.io/travel-iberia/es/)，涵蓋每日行程、景點與預約、住宿、預算、Oscar 比較、行前清單、地圖及完整版／簡易版列印。頁首語言選單提供繁中、英文、西文；切換時保留目前章節與預算設定，清單沿用同一份本機儲存。
+
+`es/` 與 `en/` 使用相同照片與計算規則；西文地圖位於 `es/assets/`。`npm run check` 驗證三語路線／預算一致、九種語言切換路徑及三語列印還原狀態。西文每日行程與列印日期使用日／月格式。

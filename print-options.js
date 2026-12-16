@@ -1,6 +1,13 @@
-// One print chooser for both languages. Ctrl/Cmd+P defaults to the full journal.
+// One print chooser for all three languages. Ctrl/Cmd+P defaults to the full journal.
 const printEnglish=document.documentElement.lang==='en';
-const printLabels=printEnglish?{
+const printSpanish=document.documentElement.lang==='es';
+const printLabels=printSpanish?{
+ title:'Imprimir el diario',intro:'Elige cuánto detalle quieres llevar contigo.',
+ full:'Versión completa',fullNote:'Detalles diarios, fotos, mapas, reservas y presupuesto.',
+ simple:'Versión sencilla',simpleNote:'Resumen de los 21 días con ciudades y lugares destacados, sin fotos.',
+ close:'Cerrar',summary:'Iberia · Itinerario resumido',date:'Fecha',city:'Ciudad',plan:'Lo más destacado del día',
+ note:'Incluye visitas opcionales y sujetas a condiciones. Consulta los horarios de reserva y las restricciones en la versión completa.',budget:'Presupuesto por persona · Configuración actual',people:'Viajeros'
+}:printEnglish?{
  title:'Print your journal',intro:'Choose the amount of detail you want to take with you.',
  full:'Full version',fullNote:'Daily details, photos, maps, booking notes and budgets.',
  simple:'Simple version',simpleNote:'A compact 21-day overview with cities and key sights; no photos.',
@@ -24,13 +31,13 @@ printChooser.querySelectorAll('[data-print-version]').forEach(button=>button.add
  document.body.dataset.printMode=button.dataset.printVersion;printChooser.close();window.print();
 }));
 function buildSimplePrint(){
- const international={transit:printEnglish?'Taipei → Portugal':'台北 → 葡萄牙',return:printEnglish?'Taiwan':'台灣'};
+ const international={transit:printSpanish?'Taipéi → Portugal':printEnglish?'Taipei → Portugal':'台北 → 葡萄牙',return:printSpanish?'Taiwán':printEnglish?'Taiwan':'台灣'};
  const rows=plan.map((day,index)=>{
   const date=new Date(Date.UTC(2027,8,11+index)),city=cities.find(c=>c.id===day[0]);
   const sights=(dayPlaces[index]||[]).map(id=>places[id]?.name).filter(Boolean);
-  return `<tr><th scope="row"><small>DAY ${String(index+1).padStart(2,'0')}</small>${date.getUTCMonth()+1}/${date.getUTCDate()}</th><td>${escapeHTML(city?.name||international[day[0]]||'')}</td><td><strong>${escapeHTML(day[1])}</strong>${sights.length?`<p>${sights.map(escapeHTML).join(' · ')}</p>`:''}</td></tr>`;
+  return `<tr><th scope="row"><small>${printSpanish?'DÍA':'DAY'} ${String(index+1).padStart(2,'0')}</small>${printSpanish?date.getUTCDate()+'/'+(date.getUTCMonth()+1):(date.getUTCMonth()+1)+'/'+date.getUTCDate()}</th><td>${escapeHTML(city?.name||international[day[0]]||'')}</td><td><strong>${escapeHTML(day[1])}</strong>${sights.length?`<p>${sights.map(escapeHTML).join(' · ')}</p>`:''}</td></tr>`;
  }).join('');
- return `<h1>${printLabels.summary}</h1><p>2027/9/11–10/1 · ${cities.map(c=>escapeHTML(c.name)).join(' → ')}</p><p>${printLabels.people}: ${escapeHTML(document.getElementById('travelers').value)} · ${printLabels.budget}: ${escapeHTML(document.getElementById('trip-total-twd').textContent)}</p><table><thead><tr><th scope="col">${printLabels.date}</th><th scope="col">${printLabels.city}</th><th scope="col">${printLabels.plan}</th></tr></thead><tbody>${rows}</tbody></table><p class="simple-print-note">${printLabels.note}</p>`;
+ return `<h1>${printLabels.summary}</h1><p>${printSpanish?'11/9–1/10/2027':'2027/9/11–10/1'} · ${cities.map(c=>escapeHTML(c.name)).join(' → ')}</p><p>${printLabels.people}: ${escapeHTML(document.getElementById('travelers').value)} · ${printLabels.budget}: ${escapeHTML(document.getElementById('trip-total-twd').textContent)}</p><table><thead><tr><th scope="col">${printLabels.date}</th><th scope="col">${printLabels.city}</th><th scope="col">${printLabels.plan}</th></tr></thead><tbody>${rows}</tbody></table><p class="simple-print-note">${printLabels.note}</p>`;
 }
 function printDetailKey(detail){
  const day=detail.dataset.day;

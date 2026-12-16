@@ -1,7 +1,7 @@
 {
   "name": "Bunny’s Iberian Holiday",
   "short_name": "Iberia",
-  "description": "2027 西班牙與葡萄牙 21 天慢旅行手帳",
+  "description": "A 21-day travel journal for Spain and Portugal in 2027",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
