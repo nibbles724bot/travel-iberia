@@ -574,7 +574,7 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .flights-section>p,.flights-section>ul:not(.fares){max-width:75ch}
 .flights-section ul{padding-left:20px;margin:8px 0}
 .flights-section a{text-decoration:underline;text-underline-offset:3px}
-.flights-lead,.fare-note{color:var(--muted)}
+.fare-note{color:var(--muted)}
 .flights-section .fares{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .fare{display:flex;flex-direction:column;background:#fff;border:2px solid var(--line);border-radius:22px;padding:20px 22px}
 .fare.best{background:var(--sun-soft);border-color:#f3d892}
