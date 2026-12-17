@@ -626,3 +626,4 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .fare-facts dt{font-weight:600}
 .fare-facts dd{margin:0}
 :is(:lang(en),:lang(es)) .fare-facts div{grid-template-columns:130px 1fr}
+.flights-section .legs .stop{border-left-style:dashed}
