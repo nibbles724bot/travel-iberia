@@ -612,13 +612,17 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 @media print{.flights-section{margin:0;padding:20px 0}.fare{break-inside:avoid}}
 
 /* Flight cards read like a timetable: date, time, place */
-.fare h5{font-size:15px;font-weight:700;margin:16px 0 4px}
-.fare h5 small{font-size:13px;font-weight:400;color:var(--muted);margin-left:4px}
-.flights-section .legs{list-style:none;margin:0;padding:0}
-.flights-section .legs li{display:grid;grid-template-columns:88px 58px 1fr;align-items:baseline;line-height:1.6}
+.trip{margin-top:14px;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.trip h5{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:0 12px;margin:0;padding:10px 14px;background:var(--sky-soft);font-size:16px}
+.trip.back h5{background:var(--pink-soft)}
+.trip.back{border-color:var(--pink-soft)}
+.trip .dir{grid-row:1/3;background:var(--ink);color:#fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px}
+.trip h5 strong{font-weight:700}
+.trip h5 small{grid-column:2;font-size:13px;font-weight:400;color:var(--ink)}
+.flights-section .legs{list-style:none;margin:0;padding:10px 14px}
+.flights-section .legs li{display:grid;grid-template-columns:82px 58px 1fr;align-items:baseline;line-height:1.6}
 .legs b{font-size:18px;font-variant-numeric:tabular-nums}
-.flights-section .legs .leg-note{display:block;margin:2px 0 2px 88px;padding:2px 0 2px 12px;border-left:2px solid var(--line);font-size:13px;color:var(--muted)}
-.fare.best .legs .leg-note{border-color:#e6c069}
+.flights-section .legs .leg-note{display:block;margin:2px 0 2px 82px;padding:2px 0 2px 12px;border-left:2px solid var(--line);font-size:13px;color:var(--muted)}
 .flights-section .legs .wait{border-left-style:dashed;color:var(--ink);font-weight:600}
 .fare-facts{margin:16px 0 4px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;line-height:1.7}
 .fare.best .fare-facts{border-color:#f3d892}
