@@ -142,7 +142,7 @@ const plan = [
   "Take an early CP Alfa Pendular or Intercidades to Tunes, then a local train or taxi to Lagos or Portimão. The Lisbon–Tunes rail segment alone is estimated at 2.5–3.5 hours.",
   "Allow half a day including connections, hotel transfer and luggage; roughly 3.5–5 hours or more door to door. Choose a nearby beach walk. Only if early and energetic, take a taxi to a short section of the Seven Hanging Valleys Trail.",
   "Leave cliff paths before dark, eat near your hotel and check tomorrow’s pier, sea updates and cancellation terms.",
-  "Stay in Lagos or Portimão, not Faro. No second cave trip today. The trail is optional and requires return transport and daylight. Move the single boat trip to today only if you arrive early, are settled and the operator recommends it for tomorrow’s conditions; do not book both days."
+  "Optional self-drive: rent a car in Lagos or Portimão for two days (pick up on the afternoon of 9/18, return on the morning of 9/20) to link the Seven Hanging Valleys, Benagil and Praia da Marinha without waiting for transfers. Add the electronic motorway toll device when you rent, and bring an International Driving Permit with your Taiwanese licence. Stay in Lagos or Portimão, not Faro. No second cave trip today. The trail is optional and requires return transport and daylight. Move the single boat trip to today only if you arrive early, are settled and the operator recommends it for tomorrow’s conditions; do not book both days."
  ],
  [
   "algarve",
@@ -150,7 +150,7 @@ const plan = [
   "Take the licensed morning boat tour if conditions permit. Morning does not guarantee calmer water or better light. Book only one cave activity.",
   "Allow 1.5–2 hours on the water plus check-in and transfers. Add Praia da Marinha only if the actual pier and your energy allow; Lagos or Portimão piers are not within a short beach walk.",
   "Return to your accommodation, rest and pack for tomorrow’s border crossing.",
-  "A boat tour remains the main plan. A kayak tour is an alternative only if permitted by current rules and led by a licensed operator; confirm weather, meeting point and price. No independent paddling, swimming into the cave or landing on its beach. If cancelled, choose land-based coast time, not a replacement tour on 20 September."
+  "With a rental car, drive to the Benagil or Carvoeiro meeting point and continue to Praia da Marinha after the boat trip; beach car parks are small in September, so arrive early. A boat tour remains the main plan. A kayak tour is an alternative only if permitted by current rules and led by a licensed operator; confirm weather, meeting point and price. No independent paddling, swimming into the cave or landing on its beach. If cancelled, choose land-based coast time, not a replacement tour on 20 September."
  ],
  [
   "seville",
@@ -158,7 +158,7 @@ const plan = [
   "There is no direct cross-border train from southern Portugal to Andalusia. Option A: check morning coaches to Seville from near your accommodation first; otherwise connect via Faro or Albufeira for ALSA or FlixBus.",
   "For Option A, allow roughly 2.5–4 hours on a Faro–Seville coach depending on stops, plus hotel transfers and waiting. Option B is a hotel-to-hotel private transfer: plan about 3–4 hours or longer from Lagos/Portimão, not the shorter Faro estimate.",
   "Check in, take a short local stroll for tapas and rest. No sightseeing tickets or fixed visits today.",
-  "Check connections, luggage and local times: Spain is one hour ahead. Obtain an all-inclusive vehicle quote before choosing a private transfer; divide by the actual passengers. Replace local-connection and border-coach costs rather than adding both options."
+  "If you rent a car, return it in Lagos or Portimão in the morning and take the coach; do not drive into Spain, which avoids a cross-border one-way fee. Check connections, luggage and local times: Spain is one hour ahead. Obtain an all-inclusive vehicle quote before choosing a private transfer; divide by the actual passengers. Replace local-connection and border-coach costs rather than adding both options."
  ],
  [
   "seville",

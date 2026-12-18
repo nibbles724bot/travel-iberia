@@ -141,7 +141,7 @@ const plan = [
     "Tome un temprano CP Alfa Pendular o Intercidades hasta Tunes, luego un tren local o un taxi hasta Lagos o Portimão. Se estima que solo el tramo ferroviario Lisboa-Tunes dura entre 2,5 y 3,5 horas.",
     "Calcular medio día incluyendo conexiones, traslado al hotel y equipaje; aproximadamente de 3,5 a 5 horas o más puerta a puerta. Elija un paseo por la playa cercana. Solo si es temprano y tiene energía, tome un taxi hasta una sección corta del Sendero de los Siete Valles Colgantes.",
     "Deje los senderos de los acantilados antes de que oscurezca, coma cerca de su hotel y consulte las actualizaciones del muelle, el mar y los términos de cancelación de mañana.",
-    "Quédese en Lagos o Portimão, no en Faro. Hoy no habrá un segundo viaje a la cueva. El sendero es opcional y requiere transporte de regreso y luz natural. Pasar el viaje en barco sencillo a hoy sólo si llegas temprano, estás instalado y el operador lo recomienda para las condiciones de mañana; No reservar ambos días."
+    "Opción de coche: alquila un coche en Lagos o Portimão durante dos días (recogida la tarde del 18/9, devolución la mañana del 20/9) para unir los Siete Valles Colgantes, Benagil y la Praia da Marinha sin esperar traslados. Añade el dispositivo de peaje electrónico al alquilar y lleva el permiso internacional de conducir con el carné taiwanés. Quédese en Lagos o Portimão, no en Faro. Hoy no habrá un segundo viaje a la cueva. El sendero es opcional y requiere transporte de regreso y luz natural. Pasar el viaje en barco sencillo a hoy sólo si llegas temprano, estás instalado y el operador lo recomienda para las condiciones de mañana; No reservar ambos días."
   ],
   [
     "algarve",
@@ -149,7 +149,7 @@ const plan = [
     "Realice el recorrido en barco con licencia por la mañana si las condiciones lo permiten. La mañana no garantiza aguas más tranquilas ni mejor luz. Reserva solo una actividad en la cueva.",
     "Espere entre 1,5 y 2 horas en el agua más el check-in y los traslados. Añade Praia da Marinha sólo si el muelle real y tu energía lo permiten; Los muelles de Lagos o Portimão no se encuentran a pocos pasos de la playa.",
     "Regrese a su alojamiento, descanse y haga las maletas para el cruce fronterizo de mañana.",
-    "El plan principal sigue siendo un paseo en barco. Un recorrido en kayak es una alternativa solo si lo permiten las reglas vigentes y está dirigido por un operador autorizado; Confirmar clima, punto de encuentro y precio. No se permite remar de forma independiente, nadar en la cueva o desembarcar en su playa. Si se cancela, elija el horario de costa terrestre, no un recorrido de reemplazo el 20 de septiembre."
+    "Con coche de alquiler, conduce hasta el punto de encuentro de Benagil o Carvoeiro y sigue a la Praia da Marinha después del barco; en septiembre los aparcamientos de las playas son pequeños, así que llega temprano. El plan principal sigue siendo un paseo en barco. Un recorrido en kayak es una alternativa solo si lo permiten las reglas vigentes y está dirigido por un operador autorizado; Confirmar clima, punto de encuentro y precio. No se permite remar de forma independiente, nadar en la cueva o desembarcar en su playa. Si se cancela, elija el horario de costa terrestre, no un recorrido de reemplazo el 20 de septiembre."
   ],
   [
     "seville",
@@ -157,7 +157,7 @@ const plan = [
     "No hay ningún tren transfronterizo directo desde el sur de Portugal a Andalucía. Opción A: consulte primero los autobuses matutinos a Sevilla desde cerca de su alojamiento; de lo contrario, conéctese a través de Faro o Albufeira para ALSA o FlixBus.",
     "Para la opción A, calcule aproximadamente entre 2,5 y 4 horas en el autobús Faro-Sevilla, dependiendo de las paradas, más los traslados al hotel y la espera. La opción B es un traslado privado de hotel a hotel: planifique unas 3 a 4 horas o más desde Lagos/Portimão, no la estimación más corta de Faro.",
     "Regístrese, dé un breve paseo local para tomar tapas y descansar. Hoy no hay entradas turísticas ni visitas fijas.",
-    "Consultar conexiones, equipaje y horarios locales: España va una hora por delante. Obtenga una cotización de vehículo con todo incluido antes de elegir un traslado privado; dividir por los pasajeros reales. Reemplazar los costos de conexión local y autobús fronterizo en lugar de agregar ambas opciones."
+    "Si alquilas coche, devuélvelo por la mañana en Lagos o Portimão y toma el autobús; no entres en España con él, así evitas la tarifa de devolución en otro país. Consultar conexiones, equipaje y horarios locales: España va una hora por delante. Obtenga una cotización de vehículo con todo incluido antes de elegir un traslado privado; dividir por los pasajeros reales. Reemplazar los costos de conexión local y autobús fronterizo en lugar de agregar ambas opciones."
   ],
   [
     "seville",
