@@ -635,3 +635,6 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .city-icon{position:relative}
 .car-badge{position:absolute;right:-10px;bottom:-6px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--ink);color:var(--orange);font-style:normal}
 .car-badge svg{width:17px;height:17px}
+.day-share{grid-column:1/-1;justify-self:start;border:2px solid var(--ink);border-radius:999px;background:#fff;padding:6px 16px;font-size:13px;font-weight:600}
+.day-share:hover{background:var(--ink);color:#fff}
+@media print{.day-share{display:none}}
