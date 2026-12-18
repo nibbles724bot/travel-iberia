@@ -28,6 +28,7 @@ const cities = [
   "en": "ALGARVE",
   "dates": "09.18 — 09.19",
   "nights": 2,
+  "car": true,
   "color": "#b7d5cf",
   "symbol": "≈",
   "stay": "Lagos/Portimão (near the boat tour departure pier)",

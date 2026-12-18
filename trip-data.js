@@ -28,6 +28,7 @@ const cities = [
   "en": "ALGARVE",
   "dates": "09.18 — 09.19",
   "nights": 2,
+  "car": true,
   "color": "#b7d5cf",
   "symbol": "≈",
   "stay": "Lagos 拉古什／Portimão 波爾蒂芒（近船遊出發碼頭）",

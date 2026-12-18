@@ -631,3 +631,7 @@ select.language-switch{font:inherit;font-size:13px;padding:8px 24px 8px 12px;bac
 .fare-facts dd{margin:0}
 :is(:lang(en),:lang(es)) .fare-facts div{grid-template-columns:130px 1fr}
 .flights-section .legs .stop{border-left-style:dashed}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.city-icon{position:relative}
+.car-badge{position:absolute;right:-10px;bottom:-6px;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#fff;border:2px solid var(--ink);color:var(--orange);font-style:normal}
+.car-badge svg{width:17px;height:17px}
